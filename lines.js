@@ -123,7 +123,7 @@ window.VOICE_LINES = [
    {
     "file": "Boss_Next1_03",
     "say": "Everyone gets reviewed. It's just how we look after people.",
-    "note": "New. Hands together, smiling. Kindly, like a reassurance. As recorded 2026-10-13 (\"just\" is the take's; pulled 99C-S6)",
+    "note": "New. Hands together, smiling. Kindly, like a reassurance.",
     "group": "Scene 1: after the diner"
    },
    {
@@ -213,7 +213,7 @@ window.VOICE_LINES = [
    {
     "file": "Boss_Next3_04",
     "say": "Follow the binder and you'll go far.",
-    "note": "He slides the contract across. Plain, as good advice. (2026-11-06: \"I did\" is gone, he was never a temp, docs/ENDING.md; no take existed. The game's text follows in 109F-2)",
+    "note": "He slides the contract across. Plain, as good advice.",
     "group": "Scene 3: after the depot"
    },
    {
@@ -235,6 +235,243 @@ window.VOICE_LINES = [
     "group": "Call centre, evening 5: on the car radio"
    }
   ]
+ },
+ {
+  "key": "boss-2",
+  "name": "The Big Boss (Take 2)",
+  "who": "Second attempt for the head of Brightside Staffing. Saves separately without overwriting your first recordings.",
+  "folder": "Boss_Take2",
+  "lines": [
+   {
+    "file": "Boss_01",
+    "say": "Ah. Come in, come in. Close the door, please.",
+    "note": "The door opens",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_02",
+    "say": "Sit, sit. You're the new temp. Congratulations: you've been selected.",
+    "note": "Needed since 2026-10-11: the camera sits down on it (docs/BOSS_INTRO.md)",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_03",
+    "say": "Welcome to Brightside Staffing. We place people wherever people are needed.",
+    "note": "",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_04",
+    "say": "That's all we do. It keeps us very busy.",
+    "note": "Optional",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_05",
+    "say": "Your first placement is a diner. Customers come in, customers are served.",
+    "note": "Says \"a diner\": a recording cannot know the placement's name",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_06",
+    "say": "You and your crew take the orders, cook, plate and serve.",
+    "note": "",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_07",
+    "say": "Every few days, we'll review what you earned against a target.",
+    "note": "No numbers, so the line survives retuning. \"We'll\" as recorded (2026-10-11)",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_08",
+    "say": "Meet the target, and you stay. Miss it, and your file is updated.",
+    "note": "",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_09",
+    "say": "Don't mind the cameras. They're for your development.",
+    "note": "Optional",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_10",
+    "say": "Crews who finish their placements may be considered for a permanent position.",
+    "note": "The carrot",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_11",
+    "say": "Like mine.",
+    "note": "Optional. Pats his chair. He means the other permanent positions, the placement managers' posts, or he is lying (docs/ENDING.md); his chair is never on offer",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_12",
+    "say": "Now. Your contract. Just sign at the bottom.",
+    "note": "Skipping the scene jumps here. \"Just\" as recorded (2026-10-11)",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_13",
+    "say": "Wonderful. Welcome to the family.",
+    "note": "After the HIRED stamp",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_14",
+    "say": "Your shift starts now. Don't keep the customers waiting.",
+    "note": "Then the diner loads",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_Wait_01",
+    "say": "Take your time. We're timing it.",
+    "note": "No signature after a while",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_Wait_02",
+    "say": "The pen works. I checked.",
+    "note": "Still no signature",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_NotNow",
+    "say": "Of course. The offer stands. It always stands.",
+    "note": "The player picks \"Not now\"",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_Next1_01",
+    "say": "Ah. Come in. Don't mind that. It's just the diner.",
+    "note": "He swivels round and switches off the screen. Light, a little caught out",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_02",
+    "say": "Every review passed. Head office is delighted.",
+    "note": "You sit. Pleased for you",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_03",
+    "say": "Everyone gets reviewed. It's just how we look after people.",
+    "note": "New. Hands together, smiling. Kindly, like a reassurance.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_04",
+    "say": "Your next placement is an office. Lovely place. Nobody there has ever left.",
+    "note": "He slides the contract across. A big smile, as good news",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_05",
+    "say": "Your file's up to date. Lovely photo, by the way.",
+    "note": "New. Taps the crew's folder. Friendly, in passing",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_06",
+    "say": "Same terms as before. Sign, and off you go.",
+    "note": "You sign",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_07",
+    "say": "They're expecting you at half eight.",
+    "note": "New. Already back at his paperwork, not looking up",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_NextWait",
+    "say": "Your next placement isn't ready yet. We'll call you.",
+    "note": "Said instead of _04 when the next placement is not out yet. Polite, closing the meeting",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next2_01",
+    "say": "Come in. Mind the trays, yours are near the top.",
+    "note": "Over his shoulder, before he turns round. Dry, unbothered; he has never opened one",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_02",
+    "say": "The office says you were very thorough. I watched some of it.",
+    "note": "You sit; he turns to you. Warm, meant as praise",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_03",
+    "say": "Your next placement is a security firm. You'll be testing its doors.",
+    "note": "He pushes a tray aside to clear the desk. Plain",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_04",
+    "say": "Take your photos. Anything that isn't on the list stays shut.",
+    "note": "He slides the contract across. Friendly, but the last part is a rule",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_05",
+    "say": "Same terms. You know where to sign by now.",
+    "note": "Taps the line. Routine, a little bored",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_06",
+    "say": "They're expecting you at the gate at eight. They'll know you.",
+    "note": "After the stamp, already back at his paperwork, not looking up. Said as reassurance",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next3_01",
+    "say": "Come in. Your photos arrived. Lovely work.",
+    "note": "Holding one of the crew's prints of the diner. Pleased, like a proud teacher",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_02",
+    "say": "Most crews stop around here. The good ones take the next placement.",
+    "note": "You sit. Friendly advice",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_03",
+    "say": "Your next placement is the call centre. You'll be deciding things.",
+    "note": "He slides the prints aside. Plain, a little proud of it",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_04",
+    "say": "Follow the binder and you'll go far.",
+    "note": "He slides the contract across. Plain, as good advice.",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_05",
+    "say": "Same terms. Initial here, and here.",
+    "note": "Taps two places on the contract. Routine",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_06",
+    "say": "They're expecting you downstairs at nine. Your headset's on the desk.",
+    "note": "After the stamp, already back at his paperwork, not looking up",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_OutOfScope",
+    "say": "Out of scope.",
+    "note": "Through a car radio, after static and a dial tone. Dry, unhurried, a quiet room far away. Then the line hangs up",
+    "group": "Call centre, evening 5: on the car radio"
+   }
+  ],
+  "pull": false
  },
  {
   "key": "diner-manager",
