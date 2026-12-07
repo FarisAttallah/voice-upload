@@ -761,14 +761,14 @@ window.VOICE_LINES = [
    {
     "file": "Office_Fail_First_lift",
     "say": "The lift is coming down for you. Everyone else, wait by the lift.",
-    "note": "The chosen player walks to the lift; the rest of the crew may go and wait at its doors. (Take recorded from the older draft says \"stay put\"; caption keeps 105C's \"wait by the lift\".)",
+    "note": "The chosen player walks to the lift; the rest of the crew may go and wait at its doors.",
     "group": "A failed review (cutscene)",
     "cutscene": true
    },
    {
     "file": "Office_Fail_Stall",
-    "say": "We're holding the lift for you.",
-    "note": "To record (110-FAIL). Only if the chosen player has not stepped into the lift 25 s after the lift line: polite and unhurried, the lift will wait as long as it takes.",
+    "say": "Just to let you know, we're holding the lift for you.",
+    "note": "Only if the chosen player has not stepped into the lift 25 s after the lift line: polite and unhurried, the lift will wait as long as it takes.",
     "group": "A failed review (cutscene)",
     "cutscene": true
    },
@@ -1010,18 +1010,359 @@ window.VOICE_LINES = [
    },
    {
     "file": "Office_Visit_Sit_01",
-    "say": "Seats at the table, please. I'll start when everyone's joined.",
-    "note": "To record (110D). Every review call, right after the gather line, as the lobby opens. Procedural, pleased the system is working.",
+    "say": "Seats at the table, please. We'll start when everyone's joined.",
+    "note": "Every review call, right after the gather line, as the lobby opens. Procedural, pleased the system is working.",
     "group": "Visit"
    },
    {
     "file": "Office_Visit_Sit_02",
-    "say": "We'll start in a minute, with or without the full team.",
-    "note": "To record (110D). About 35 s into the lobby's 60 s, only if a seat is still empty. Flat, not a threat; a fact about the clock.",
+    "say": "We are starting in a minute. We're going to start with or without the full team.",
+    "note": "About 35 s into the lobby's 60 s, only if a seat is still empty. Flat, not a threat; a fact about the clock.",
     "group": "Visit"
    }
   ],
   "freshFrom": "2026-10-26T00:00:00Z"
+ },
+ {
+  "key": "office-manager-2",
+  "name": "The Office Manager (Take 2)",
+  "who": "Second attempt for TaMorgan Group's manager. Saves separately without overwriting your first recordings.",
+  "folder": "OfficeManager_Take2",
+  "lines": [
+   {
+    "file": "Office_Visit_Gather",
+    "say": "Good evening. Review call in Room 1, please. Camera's on.",
+    "note": "Every review call and every failed one: the same take every time, from the office's wall screens as the call opens. On day 6 you say it in person too.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Visit_1a",
+    "say": "First review is in. You passed. Zero flags on any of you.",
+    "note": "Day 2. Camera off. Right after the gather line, so no second greeting.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Visit_3a",
+    "say": "Second review is in. You've passed again.",
+    "note": "Day 4. Your camera is on for the first time: it shows the crew's own meeting room from a corner of its ceiling, the chair at the head of the table empty.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Visit_3c",
+    "say": "Two more days, then we'll circle back on something permanent.",
+    "note": "Day 4. The carrot, the boss's \"permanent position\". One of his two buzzwords.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Visit_4a",
+    "say": "And that's the final review. You've passed.",
+    "note": "Day 6. In person: you are already sitting at the head of the table when the crew comes in, and you do not move. Speak to people across a table.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Visit_4b",
+    "say": "And just a reminder, your next placement is in your inbox.",
+    "note": "Day 6.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Visit_4c",
+    "say": "Leave your desks as they are. Someone comes in for them tonight.",
+    "note": "Day 6. The last thing you say to them.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Fail_First_a",
+    "say": "That review didn't pass.",
+    "note": "Any fail. Right after the gather line.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Fail_First_b",
+    "say": "Per the process, that's a correction, then you go again.",
+    "note": "",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Fail_First_pick",
+    "say": "Head office have selected someone. The name is on your screen.",
+    "note": "The screen shows the chosen player's badge.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Fail_First_lift",
+    "say": "The lift is coming down for you. Everyone else, wait by the lift.",
+    "note": "The chosen player walks to the lift; the rest of the crew may go and wait at its doors.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Fail_Stall",
+    "say": "Just to let you know, we're holding the lift for you.",
+    "note": "Only if the chosen player has not stepped into the lift 25 s after the lift line: polite and unhurried, the lift will wait as long as it takes.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Fail_Retry",
+    "say": "Head office have approved a retry of that review.",
+    "note": "On the screen once the chosen player is back on the floor; then the review is retried.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S1_in",
+    "say": "Come in. Take the chair, please.",
+    "note": "Stage 1: the mouth. The lift doors open on you.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S1_what",
+    "say": "This is the standard. Everyone client-facing has it done.",
+    "note": "",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S1_hold",
+    "say": "Hold still. It takes about four seconds.",
+    "note": "Then you lean in close and wait. Stages 2 and 3 reuse this take.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S1_done",
+    "say": "Done. That's within the standard.",
+    "note": "Checking it, not admiring it.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S1_out",
+    "say": "You can go back down. Tell them it went fine.",
+    "note": "",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S2_in",
+    "say": "You again. Sit down.",
+    "note": "Stage 2: wider, the cheeks.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S2_what",
+    "say": "We're taking it up a level. Head office want it wider.",
+    "note": "",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S2_done",
+    "say": "That is stage two done.",
+    "note": "",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S2_out",
+    "say": "You can go.",
+    "note": "Stage 3 reuses this take.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S3_in",
+    "say": "Sit down. This one's the eyes.",
+    "note": "Stage 3: the eyes open wide, the blinking stops.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S3_hold",
+    "say": "Keep them open. Don't blink until I say.",
+    "note": "Then the wait, close.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S3_done",
+    "say": "All done. Mine is the same, for reference.",
+    "note": "The only time you ever mention your own face. A fact.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_Upkeep",
+    "say": "Noted. It's dropped at the corners, so we'll top it up.",
+    "note": "A fourth time up, past stage 3. You have looked over their grin for three seconds in silence, close; checking a job, not admiring it. Then one cut, sooner.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Hello",
+    "say": "Good morning, everyone. I'm on another call, so camera's off today.",
+    "note": "Day 1, before the first greeting. You say \"today\" every day.",
+    "group": "Day 1 and the practice"
+   },
+   {
+    "file": "Office_Practice_Start",
+    "say": "We'll start with a practice run. Don't worry, it isn't scored.",
+    "note": "Day 0, the practice job starts.",
+    "group": "Day 1 and the practice"
+   },
+   {
+    "file": "Office_Practice_End",
+    "say": "Now that's the practice logged. The real demo's next.",
+    "note": "Day 0, the practice is done; the client is already in Room 1.",
+    "group": "Day 1 and the practice"
+   },
+   {
+    "file": "Office_Start_C1",
+    "say": "Good morning, everyone. Busy day, so we'll get straight into it.",
+    "note": "Day 1.",
+    "group": "Morning greetings (one per day)"
+   },
+   {
+    "file": "Office_Start_K1",
+    "say": "Good morning. Same process as yesterday.",
+    "note": "Day 2.",
+    "group": "Morning greetings (one per day)"
+   },
+   {
+    "file": "Office_Start_S2",
+    "say": "Good morning, everyone. That's day three, so we're halfway.",
+    "note": "Day 3. He has counted.",
+    "group": "Morning greetings (one per day)"
+   },
+   {
+    "file": "Office_Start_D4",
+    "say": "Good morning. Let's begin.",
+    "note": "Day 4, a review day.",
+    "group": "Morning greetings (one per day)"
+   },
+   {
+    "file": "Office_Start_D5",
+    "say": "Good morning. Yesterday's numbers are logged. Thank you.",
+    "note": "Day 5.",
+    "group": "Morning greetings (one per day)"
+   },
+   {
+    "file": "Office_Start_D6",
+    "say": "Good morning, everyone. I've blocked out this evening for your review.",
+    "note": "Day 6. \"Last day\" is the review line's, not his.",
+    "group": "Morning greetings (one per day)"
+   },
+   {
+    "file": "Office_Client_In_01",
+    "say": "Just to loop you in, the client's in Room 1. Someone go ahead and sit beside them.",
+    "note": "Clock-in. One of his two buzzwords.",
+    "group": "The day's client"
+   },
+   {
+    "file": "Office_Client_In_03",
+    "say": "Please don't promise them anything the platform can't do.",
+    "note": "A reminder, meant plainly.",
+    "group": "The day's client"
+   },
+   {
+    "file": "Office_Early_01",
+    "say": "And we finished early. I'll log that for head office.",
+    "note": "",
+    "group": "The demo's result"
+   },
+   {
+    "file": "Office_Pitch_Good_01",
+    "say": "They've signed. Noted.",
+    "note": "The screen shows the money.",
+    "group": "The demo's result"
+   },
+   {
+    "file": "Office_Pitch_Bad_01",
+    "say": "Seems they left without signing. I'll follow up with them tomorrow.",
+    "note": "Not annoyed. Three catches and the client walked out.",
+    "group": "The demo's result"
+   },
+   {
+    "file": "Office_Remark_K2",
+    "say": "By the way, I'm still here. Just listening in.",
+    "note": "",
+    "group": "Quiet moments"
+   },
+   {
+    "file": "Office_Remark_S1",
+    "say": "I've also had my review here too, years ago. Trust me, it's a fair system.",
+    "note": "His only self-disclosure. A fact, not reassurance.",
+    "group": "Quiet moments"
+   },
+   {
+    "file": "Office_NewReview_01",
+    "say": "New review from today. Target and deadline are on your screen.",
+    "note": "Shortened for voice. Screen shows the review number, target and deadline.",
+    "group": "Reviews"
+   },
+   {
+    "file": "Office_ReviewDay_01",
+    "say": "Just a reminder, it's review day. I'll have your numbers this evening.",
+    "note": "",
+    "group": "Reviews"
+   },
+   {
+    "file": "Office_LastDay_03",
+    "say": "This is the last day. Please don't leave anything unfinished. Please.",
+    "note": "",
+    "group": "Reviews"
+   },
+   {
+    "file": "Office_Behind_02",
+    "say": "It seems we're behind schedule. Noted.",
+    "note": "",
+    "group": "Reviews"
+   },
+   {
+    "file": "Office_AllHands_Day6_Call",
+    "say": "All-hands, everyone. Gather at the screen, please.",
+    "note": "The screen lights up.",
+    "group": "Day 6: the all-hands"
+   },
+   {
+    "file": "Office_AllHands_Day6_02",
+    "say": "So, head office asked me to share these. They're better than last month's.",
+    "note": "Reading from a slide. \"Last month's\" is the office's crumb that the crew is not the first.",
+    "group": "Day 6: the all-hands"
+   },
+   {
+    "file": "Office_AllHands_Day6_04",
+    "say": "And that's all. Back to your desks now.",
+    "note": "The call ends.",
+    "group": "Day 6: the all-hands"
+   },
+   {
+    "file": "Office_Visit_Sit_01",
+    "say": "Seats at the table, please. We'll start when everyone's joined.",
+    "note": "Every review call, right after the gather line, as the lobby opens. Procedural, pleased the system is working.",
+    "group": "Visit"
+   },
+   {
+    "file": "Office_Visit_Sit_02",
+    "say": "We are starting in a minute. We're going to start with or without the full team.",
+    "note": "About 35 s into the lobby's 60 s, only if a seat is still empty. Flat, not a threat; a fact about the clock.",
+    "group": "Visit"
+   }
+  ],
+  "pull": false
  },
  {
   "key": "security-manager",
@@ -2496,25 +2837,25 @@ window.VOICE_LINES = [
    {
     "file": "Office_Demo_CaughtSeat",
     "say": "Hello? Did you pop out to get eggs and cheese?",
-    "note": "He looks round and the chair beside him is empty. Dry, a little fed up.",
+    "note": "His question to one of the crew got no answer in 15 seconds (recorded for an empty chair beside him; said to silence since 2026-11-22). Dry, a little fed up.",
     "group": "Catching the crew"
    },
    {
     "file": "Office_Demo_CaughtSeat_2",
     "say": "Am I talking to myself here?",
-    "note": "He looks round and the chair beside him is empty.",
+    "note": "His question got no answer in 15 seconds, another time.",
     "group": "Catching the crew"
    },
    {
     "file": "Office_Demo_CaughtQuestion",
     "say": "Hm. I'll write that down.",
-    "note": "His question got no answer, or a wrong one. Cool, noting it.",
+    "note": "His question got a wrong answer (said after \"Come on, that wasn't it.\"). Cool, noting it.",
     "group": "Catching the crew"
    },
    {
     "file": "Office_Demo_CaughtQuestion_2",
     "say": "Okay. Noted.",
-    "note": "His question got no answer, or a wrong one.",
+    "note": "His question got a wrong answer (said after \"Hm. I don't think so.\").",
     "group": "Catching the crew"
    },
    {
