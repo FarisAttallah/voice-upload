@@ -1197,6 +1197,528 @@ window.VOICE_LINES = [
   ]
  },
  {
+  "key": "diner-manager-ar",
+  "name": "The Diner Manager (Arabic)",
+  "who": "Arabic recording (Modern Standard Arabic / Fus'ha) for the diner's manager, with the English lines underneath for reference. Saves separately without overwriting the English recordings.",
+  "folder": "DinerManager_Arabic",
+  "lines": [
+   {
+    "file": "Diner_Hello",
+    "say": "مرحباً جميعاً، أنا مديركم. أهلاً بكم معنا.",
+    "note": "Day 1, before the first greeting. Bright.",
+    "ref": "Hey, everyone, I'm your manager. Welcome aboard.",
+    "group": "Hello"
+   },
+   {
+    "file": "Diner_Practice_Start",
+    "say": "النوبة الأولى مجرد تدريب. خذوا وقتكم وتعرّفوا على المكان.",
+    "note": "Day 0, the practice shift starts. Easygoing.",
+    "ref": "First shift is just practice. Take your time and find your feet.",
+    "group": "Practice"
+   },
+   {
+    "file": "Diner_Practice_End",
+    "say": "ليس سيئاً كمحاولةٍ أولى. غداً تُفتَح الأبواب للعمل الحقيقي.",
+    "note": "Day 0, the practice shift is done. Proud of them.",
+    "ref": "Not bad for a first go. Tomorrow the doors open for real this time.",
+    "group": "Practice"
+   },
+   {
+    "file": "Diner_Start_C1",
+    "say": "صباح الخير يا فريق! الشواية ساخنة، والقهوة جاهزة. فلنفتح الأبواب.",
+    "note": "",
+    "ref": "Good morning, team! Grill is hot, coffee is on. Let us open up.",
+    "group": "Start"
+   },
+   {
+    "file": "Diner_End_C1",
+    "say": "وهذا وقت الإغلاق. نوبةٌ رائعة جميعاً. خذوا قسطاً من النوم، من فضلكم.",
+    "note": "Warm, tired-happy.",
+    "ref": "And that is closing. Good shift, everyone. Get some sleep, please.",
+    "group": "End"
+   },
+   {
+    "file": "Diner_Remark_C2",
+    "say": "تفوح رائحة مطعمٍ حقيقي هنا. أحبّ هذا.",
+    "note": "To himself, a happy sigh.",
+    "ref": "Smells like a proper diner in here. I love it.",
+    "group": "Remark"
+   },
+   {
+    "file": "Diner_Start_K3",
+    "say": "صباح الخير يا فريق. ارتفعت الأهداف مجدداً، لكننا سنتدبّر الأمر.",
+    "note": "",
+    "ref": "Good morning, team. The targets went up again, but we will manage.",
+    "group": "Start"
+   },
+   {
+    "file": "Diner_End_K3",
+    "say": "وهذا وقت الإغلاق. نوبةٌ جيدة اليوم جميعاً.",
+    "note": "",
+    "ref": "And that is closing. Good shift today, everybody.",
+    "group": "End"
+   },
+   {
+    "file": "Diner_Remark_K3",
+    "say": "يومٌ مزدحم اليوم. أنتم تصمدون بشكلٍ رائع.",
+    "note": "Once on a busy day.",
+    "ref": "Busy one today. You are holding up very well.",
+    "group": "Remark"
+   },
+   {
+    "file": "Diner_Start_S1",
+    "say": "صباح الخير يا فريق. يسعدني رؤية كلّ واحدٍ منكم.",
+    "note": "He means every one of them. The screen may add the day number in front.",
+    "ref": "Good morning, team. Good to see every one of you.",
+    "group": "Start"
+   },
+   {
+    "file": "Diner_End_S1",
+    "say": "هذا وقت الإغلاق. عودوا إلى منازلكم بسلام.",
+    "note": "",
+    "ref": "That is closing. Get home safe.",
+    "group": "End"
+   },
+   {
+    "file": "Diner_Remark_S1",
+    "say": "أنتم تبذلون عملاً رائعاً. واصلوا على هذا المنوال.",
+    "note": "Once on a busy day.",
+    "ref": "You are doing great. Just keep it going.",
+    "group": "Remark"
+   },
+   {
+    "file": "Diner_NewReview_01",
+    "say": "لدينا مراجعةٌ جديدة اليوم. سترون الهدف هناك في الأعلى.",
+    "note": "Screen shows the review number, target and deadline.",
+    "ref": "We have a new review today. You will see the target up there.",
+    "group": "New review"
+   },
+   {
+    "file": "Diner_ReviewDay_01",
+    "say": "اليوم يوم المراجعة، لذا... بلا ضغوط.",
+    "note": "",
+    "ref": "It is review day, so... no pressure.",
+    "group": "Review day"
+   },
+   {
+    "file": "Diner_LastDay_01",
+    "say": "اليوم الأخير في هذا العقد.",
+    "note": "",
+    "ref": "Last day on this contract.",
+    "group": "Last day"
+   },
+   {
+    "file": "Diner_LastDay_04",
+    "say": "الحصّة المطلوبة مستحقّةٌ الليلة، لذا واصلوا العمل.",
+    "note": "",
+    "ref": "The quota is due tonight, so keep at it.",
+    "group": "Last day"
+   },
+   {
+    "file": "Diner_Behind_02",
+    "say": "نحن متأخرون يا رفاق.",
+    "note": "",
+    "ref": "We are behind, guys.",
+    "group": "Behind"
+   },
+   {
+    "file": "Diner_Behind_05",
+    "say": "أحدكم يتباطأ. رتّبوا الأمر بينكم.",
+    "note": "",
+    "ref": "Someone is dragging. Sort it out among you.",
+    "group": "Behind"
+   },
+   {
+    "file": "Diner_BadReview_01",
+    "say": "أحدهم ترك لنا تقييماً بنجمةٍ واحدة.",
+    "note": "Screen also shows the fine.",
+    "ref": "Someone left us a one-star review.",
+    "group": "Bad review"
+   },
+   {
+    "file": "Diner_BadReview_02",
+    "say": "أحدهم لم يحصل على طعامه، والآن الأمر منشورٌ على الإنترنت.",
+    "note": "Screen also shows the fine.",
+    "ref": "Somebody never got their food, and now it is on the internet.",
+    "group": "Bad review"
+   },
+   {
+    "file": "Diner_BadReview_03",
+    "say": "وتقييمٌ سيّئ آخر. هيا يا رفاق.",
+    "note": "Screen also shows the fine.",
+    "ref": "And another bad review. Come on.",
+    "group": "Bad review"
+   },
+   {
+    "file": "Diner_FreeMeal_01",
+    "say": "تأخر ذلك الطلب، فأصبح مجانياً الآن.",
+    "note": "",
+    "ref": "That one was late, so it is free now.",
+    "group": "Free meal"
+   },
+   {
+    "file": "Diner_FreeMeal_02",
+    "say": "وجبةٌ مجانية أخرى. هذا مالٌ يضيع، كما تعلمون.",
+    "note": "",
+    "ref": "Another free meal. That is money, you know.",
+    "group": "Free meal"
+   },
+   {
+    "file": "Diner_FreeMeal_03",
+    "say": "المدير العام سيرى كل تلك الوجبات المجانية.",
+    "note": "",
+    "ref": "The boss is going to see all those free meals.",
+    "group": "Free meal"
+   },
+   {
+    "file": "Diner_Meet_Follow",
+    "say": "حسناً يا فريق، حان وقت المراجعة. اتبعوني إلى الخلف.",
+    "note": "Every meeting, one take. Upbeat.",
+    "ref": "Alright, team, review time. Follow me to the back.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_Sit",
+    "say": "اسحبوا كرسياً واجلسوا جميعاً.",
+    "note": "",
+    "ref": "Grab a chair, everyone.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_SitNudge",
+    "say": "هيا، اجلسوا. أنا لا أعضّ.",
+    "note": "Only when the crew has not sat after a while. Lands differently after the first fail.",
+    "ref": "Come on, sit down. I do not bite.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_1a",
+    "say": "إذاً، هذه مراجعتكم الأولى. كنتُ أتطلع إلى هذا.",
+    "note": "Review 1, tone 1.",
+    "ref": "So, this is your first review. I have been looking forward to this.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_1b",
+    "say": "لقد نجحتم! المدير العام سيُعجَب بهذا كثيراً.",
+    "note": "Pleased, for the boss.",
+    "ref": "You have passed! The boss is going to love this.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_1c",
+    "say": "سأتوقع المستوى نفسه في المرة القادمة، أليس كذلك؟ أراكم في الصباح.",
+    "note": "",
+    "ref": "I will expect the same again next time, yeah? See you in the morning.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_2a",
+    "say": "حسناً. المراجعة رقم اثنان. فلنلقِ نظرة.",
+    "note": "Review 2, tone 2.",
+    "ref": "Okay. Review number two. Let us have a look.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_2b",
+    "say": "آه، رائع! لقد نجحتم!",
+    "note": "Real relief, a little too big.",
+    "ref": "Oh, great! You have passed!",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_2c",
+    "say": "سترتفع الأهداف مجدداً غداً.",
+    "note": "",
+    "ref": "The targets will go up again tomorrow.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_3a",
+    "say": "المراجعة الثالثة. ها نحن ذا.",
+    "note": "Review 3, tone 3. A breath first.",
+    "ref": "Review three. Here we go.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_3b",
+    "say": "لقد نجحتم. آه، الحمد لله.",
+    "note": "",
+    "ref": "You passed. Oh, thank goodness.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_3c",
+    "say": "يومان آخران وتخرجون من هنا.",
+    "note": "",
+    "ref": "Two more days and you are out of here.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_4a",
+    "say": "هذه هي المراجعة الأخيرة. لم أنَم كثيراً الليلة الماضية.",
+    "note": "Review 4, tone 3.",
+    "ref": "This is the last review. I did not sleep much last night.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_4b",
+    "say": "لقد نجحتم. كلكم. لقد فعلتموها حقاً.",
+    "note": "Almost laughing.",
+    "ref": "You passed. All of you. You actually did it.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_4c",
+    "say": "أمر نقلكم في طريقه إليكم. اقبلوه، ولا تعودوا إلى هنا.",
+    "note": "Kind, firm.",
+    "ref": "Your reassignment is coming. Take it, and do not come back.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F1_a",
+    "say": "آه. هذه المراجعة لم تنجح.",
+    "note": "Fail at review 1, tone 1: routine policy to him. Mild, like a late delivery.",
+    "ref": "Ah. This one did not pass.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F1_b",
+    "say": "حين تفشل مراجعة، لا بد أن يتحمّل أحدهم المسؤولية.",
+    "note": "Matter-of-fact.",
+    "ref": "When a review fails, someone ought to answer for it.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F1_pick",
+    "say": "لنرَ من اختاره...",
+    "note": "Reading a card. \"He\" is the boss.",
+    "ref": "Let us see who he picked...",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F1_you",
+    "say": "آه، إنه أنت. هيا، اتبعني. لا تبدُ قلقاً هكذا.",
+    "note": "",
+    "ref": "Ah, it is you. Come on, follow me. Do not look so worried.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F1_desk",
+    "say": "ضع يدك مفرودةً على المكتب. حاول ألّا تتحرك، فالأمر أسرع هكذا.",
+    "note": "Helpful, like showing a new hire the fryer.",
+    "ref": "Hand flat on the desk. Try not to move, it is quicker this way.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F1_done",
+    "say": "ها قد انتهينا. لفَّها بإحكام، سيتوقف بعد قليل.",
+    "note": "",
+    "ref": "There we go. Wrap it up tight, it stops after a while.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F1_retry",
+    "say": "خبرٌ سارّ، المدير العام يمنحكم فرصةً أخرى. اجعلوه فخوراً بكم.",
+    "note": "",
+    "ref": "Good news, the boss is giving you another go. Make him proud.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F2_a",
+    "say": "لم تنجح المراجعة. ظننتُ حقاً أنكم ستحققونها.",
+    "note": "Fail at review 2, tone 2: he no longer enjoys it.",
+    "ref": "It did not pass. I really thought you guys had it.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F2_b",
+    "say": "لا بد أن يتحمّل أحدهم المسؤولية. هكذا تسير الأمور.",
+    "note": "",
+    "ref": "Someone has to answer for it. That is how it works.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F2_pick",
+    "say": "لنرَ من هو هذه المرة...",
+    "note": "Quieter than F1.",
+    "ref": "Let us see who it is this time...",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F2_you",
+    "say": "إنه أنت. هيا. فلننتهِ من هذا.",
+    "note": "",
+    "ref": "It is you. Come on. Let us get it over with.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F2_desk",
+    "say": "ضع يدك على المكتب. سأكون سريعاً، أعدك.",
+    "note": "",
+    "ref": "Hand on the desk. I'll be quick, I promise.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F2_done",
+    "say": "انتهى. تفضّل، دعني ألفّها لك.",
+    "note": "He does the bandage himself.",
+    "ref": "Done. Here, let me wrap that one for you.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F2_retry",
+    "say": "المدير العام يمنحكم فرصةً أخرى. أرجوكم، أرجوكم استغلّوها.",
+    "note": "",
+    "ref": "The boss is giving you another go. Please, please make it count.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F3_a",
+    "say": "يؤسفني أن أخبركم أن المراجعة لم تنجح.",
+    "note": "Fail at reviews 3-4, tone 3: it hurts him, he still does it.",
+    "ref": "I am sorry to report, it did not pass.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F3_b",
+    "say": "لقد أخبرته أنكم حاولتم. إنه لا يكترث.",
+    "note": "",
+    "ref": "I have told him you tried. He does not care.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F3_pick",
+    "say": "لقد اختار أحدكم. لا رأي لي في هذا الأمر.",
+    "note": "",
+    "ref": "He has picked someone. I do not get a say in this.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F3_you",
+    "say": "إنه أنت. أنا آسفٌ جداً. تعال معي.",
+    "note": "Can't look at them.",
+    "ref": "It is you. I am very sorry. Come with me.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F3_desk",
+    "say": "ضع يدك على المكتب، من فضلك. سأعدّ إلى ثلاثة. واحد، اثنان.",
+    "note": "The thunk lands on \"two\", to spare them the wait.",
+    "ref": "Hand on the desk, please. I will count to three. One, two.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F3_done",
+    "say": "لقد انتهى الأمر. تفضّل، ارفعها. أنا ممسكٌ بك.",
+    "note": "",
+    "ref": "It is over. Here, hold it up. I have got you.",
+    "group": "Meet"
+   },
+   {
+    "file": "Diner_Meet_F3_retry",
+    "say": "إنه يمنحكم فرصةً أخرى. أرجوكم لا تجعلوني أفعل ذلك مجدداً.",
+    "note": "",
+    "ref": "He is giving you another go. Please do not make me do that again.",
+    "group": "Meet"
+   },
+   {
+    "file": "CallCentre_Escape_Yard_01",
+    "say": "ها أنتم ذا. اصعدوا، اصعدوا.",
+    "note": "The first player steps out of the yard hut. Relieved, hurried.",
+    "ref": "There you are. Get in, get in.",
+    "group": "The escape, call centre evening 5: in his car"
+   },
+   {
+    "file": "CallCentre_Escape_Yard_02",
+    "say": "قال زياد إنكم ستتكفّلون بالبوابة.",
+    "note": "A player is near the car and the gate is still shut.",
+    "ref": "Ziad said you would sort the gate.",
+    "group": "The escape, call centre evening 5: in his car"
+   },
+   {
+    "file": "CallCentre_Escape_Yard_03",
+    "say": "انتظروا لحظة، هذا المفتاح الخطأ.",
+    "note": "Everyone is in. He tries the ignition and fumbles the keys; his hand shakes.",
+    "ref": "Hang on, this is the wrong key.",
+    "group": "The escape, call centre evening 5: in his car"
+   },
+   {
+    "file": "CallCentre_Escape_Yard_04",
+    "say": "ها قد اشتغلت.",
+    "note": "The engine starts. A breath of relief.",
+    "ref": "There we go.",
+    "group": "The escape, call centre evening 5: in his car"
+   },
+   {
+    "file": "CallCentre_Escape_Drive_01",
+    "say": "حسناً، اربطوا أحزمة الأمان جميعاً.",
+    "note": "The car moves off through the gate. Inside the car from here on.",
+    "ref": "Right, fasten your seatbelts, everybody.",
+    "group": "The escape, call centre evening 5: in his car"
+   },
+   {
+    "file": "CallCentre_Escape_Drive_02",
+    "say": "جئتُ مباشرةً من العمل. ما زلتُ أرتدي ربطة عنقي حتى الآن.",
+    "note": "He touches his bow tie. Almost laughing at himself.",
+    "ref": "I came straight from work. I even still got my tie on.",
+    "group": "The escape, call centre evening 5: in his car"
+   },
+   {
+    "file": "CallCentre_Escape_Drive_03",
+    "say": "قلتُ لكم يا رفاق أن تقبلوا النقل.",
+    "note": "Plain. He says what he did, never what it meant.",
+    "ref": "I told you guys to take the reassignment.",
+    "group": "The escape, call centre evening 5: in his car"
+   },
+   {
+    "file": "CallCentre_Escape_Drive_04",
+    "say": "الكلام نفسه الذي قلتُه لفريق زياد، حرفاً بحرف.",
+    "note": "Plain, once.",
+    "ref": "Same speech I gave Ziad's crew, word for word.",
+    "group": "The escape, call centre evening 5: in his car"
+   },
+   {
+    "file": "CallCentre_Escape_Drive_05",
+    "say": "وما زلتُ أفكّر في يدك.",
+    "note": "Only plays for a player in the car who lost the diner finger: said to them, looking at them in the mirror.",
+    "ref": "And I still think about your hand.",
+    "group": "The escape, call centre evening 5: in his car"
+   },
+   {
+    "file": "CallCentre_Escape_Drive_06",
+    "say": "لدى أختي غرفةٌ إضافية. أما بعد ذلك، فلا فكرة لديّ.",
+    "note": "Lighter. A plan, as far as it goes.",
+    "ref": "My sister has got a spare room. After that, I have no idea.",
+    "group": "The escape, call centre evening 5: in his car"
+   },
+   {
+    "file": "CallCentre_Escape_Drive_07",
+    "say": "وماذا عنكم أنتم إذاً؟ هل لديكم أي فكرة؟",
+    "note": "A real question. Then he waits for their answer.",
+    "ref": "What about you, then? Any idea?",
+    "group": "The escape, call centre evening 5: in his car"
+   },
+   {
+    "file": "CallCentre_Escape_Tablet_01",
+    "say": "هل يُفترَض بهذا الشيء أن يفعل ذلك؟",
+    "note": "The tablet on the dashboard lights up by itself, showing their faces.",
+    "ref": "Is that thing supposed to do that?",
+    "group": "The escape, call centre evening 5: in his car"
+   },
+   {
+    "file": "CallCentre_Escape_Stay_01",
+    "say": "ابقَوا في السيارة، حسناً؟ هذا الأمر عليّ أنا.",
+    "note": "Back in bay two. The car stops; he opens his door. Quiet, kind.",
+    "ref": "Stay in the car, alright? This one is on me.",
+    "group": "The escape, call centre evening 5: in his car"
+   }
+  ],
+  "pull": false,
+  "lang": "ar",
+  "dir": "rtl"
+ },
+ {
   "key": "office-manager",
   "name": "The Office Manager",
   "who": "TaMorgan Group's manager, on the wall screen with the camera off.",
@@ -1877,6 +2399,400 @@ window.VOICE_LINES = [
    }
   ],
   "pull": false
+ },
+ {
+  "key": "office-manager-ar",
+  "name": "The Office Manager (Arabic)",
+  "who": "Arabic recording (Modern Standard Arabic / Fus'ha) for TaMorgan Group's manager, with the English lines underneath for reference. Saves separately without overwriting the English recordings.",
+  "folder": "OfficeManager_Arabic",
+  "lines": [
+   {
+    "file": "Office_Visit_Gather",
+    "say": "مساء الخير. مكالمة المراجعة في الغرفة الأولى، من فضلكم. الكاميرا مفتوحة.",
+    "note": "Every review call and every failed one: the same take every time, from the office's wall screens as the call opens. On day 6 you say it in person too.",
+    "ref": "Good evening. Review call in Room 1, please. Camera's on.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Visit_1a",
+    "say": "صدرت نتائج المراجعة الأولى. لقد نجحتم. صفر مخالفاتٍ على أيٍّ منكم.",
+    "note": "Day 2. Camera off. Right after the gather line, so no second greeting.",
+    "ref": "First review is in. You passed. Zero flags on any of you.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Visit_3a",
+    "say": "صدرت نتائج المراجعة الثانية. لقد نجحتم مجدداً.",
+    "note": "Day 4. Your camera is on for the first time: it shows the crew's own meeting room from a corner of its ceiling, the chair at the head of the table empty.",
+    "ref": "Second review is in. You've passed again.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Visit_3c",
+    "say": "يومان آخران، ثم نعود لمناقشة منصبٍ دائم.",
+    "note": "Day 4. The carrot, the boss's \"permanent position\". One of his two buzzwords.",
+    "ref": "Two more days, then we'll circle back on something permanent.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Visit_4a",
+    "say": "وهذه هي المراجعة النهائية. لقد نجحتم.",
+    "note": "Day 6. In person: you are already sitting at the head of the table when the crew comes in, and you do not move. Speak to people across a table.",
+    "ref": "And that's the final review. You've passed.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Visit_4b",
+    "say": "وتذكيرٌ فحسب، تعيينكم التالي في صندوق الوارد لديكم.",
+    "note": "Day 6.",
+    "ref": "And just a reminder, your next placement is in your inbox.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Visit_4c",
+    "say": "اتركوا مكاتبكم كما هي. سيأتي أحدهم لأجلها الليلة.",
+    "note": "Day 6. The last thing you say to them.",
+    "ref": "Leave your desks as they are. Someone comes in for them tonight.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Fail_First_a",
+    "say": "تلك المراجعة لم تنجح.",
+    "note": "Any fail. Right after the gather line.",
+    "ref": "That review didn't pass.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Fail_First_b",
+    "say": "وفقاً للإجراء، يستدعي ذلك تصحيحاً، ثم تعيدون المحاولة.",
+    "note": "",
+    "ref": "Per the process, that's a correction, then you go again.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Fail_First_pick",
+    "say": "لقد اختارت الإدارة العليا أحدكم. الاسم على شاشتكم.",
+    "note": "The screen shows the chosen player's badge.",
+    "ref": "Head office have selected someone. The name is on your screen.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Fail_First_lift",
+    "say": "المصعد في طريقه إليك. أما البقية، فانتظروا عند المصعد.",
+    "note": "The chosen player walks to the lift; the rest of the crew may go and wait at its doors.",
+    "ref": "The lift is coming down for you. Everyone else, wait by the lift.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Fail_Stall",
+    "say": "للإحاطة فقط، نحن نُبقي المصعد بانتظارك.",
+    "note": "Only if the chosen player has not stepped into the lift 25 s after the lift line: polite and unhurried, the lift will wait as long as it takes.",
+    "ref": "Just to let you know, we're holding the lift for you.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Fail_Retry",
+    "say": "وافقت الإدارة العليا على إعادة تلك المراجعة.",
+    "note": "On the screen once the chosen player is back on the floor; then the review is retried.",
+    "ref": "Head office have approved a retry of that review.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S1_in",
+    "say": "تفضّل بالدخول. اجلس على الكرسي، من فضلك.",
+    "note": "Stage 1: the mouth. The lift doors open on you.",
+    "ref": "Come in. Take the chair, please.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S1_what",
+    "say": "هذا هو المعيار. كل من يتعامل مع العملاء يخضع له.",
+    "note": "",
+    "ref": "This is the standard. Everyone client-facing has it done.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S1_hold",
+    "say": "اثبُتْ مكانك. يستغرق الأمر نحو أربع ثوانٍ.",
+    "note": "Then you lean in close and wait. Stages 2 and 3 reuse this take.",
+    "ref": "Hold still. It takes about four seconds.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S1_done",
+    "say": "انتهينا. هذا ضمن المعيار.",
+    "note": "Checking it, not admiring it.",
+    "ref": "Done. That's within the standard.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S1_out",
+    "say": "يمكنك النزول مجدداً. أخبرهم أن الأمر سار على ما يرام.",
+    "note": "",
+    "ref": "You can go back down. Tell them it went fine.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S2_in",
+    "say": "أنت مجدداً. اجلس.",
+    "note": "Stage 2: wider, the cheeks.",
+    "ref": "You again. Sit down.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S2_what",
+    "say": "نحن ننتقل إلى مستوىً أعلى. الإدارة العليا تريده أوسع.",
+    "note": "",
+    "ref": "We're taking it up a level. Head office want it wider.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S2_done",
+    "say": "هكذا انتهت المرحلة الثانية.",
+    "note": "",
+    "ref": "That is stage two done.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S2_out",
+    "say": "يمكنك المغادرة.",
+    "note": "Stage 3 reuses this take.",
+    "ref": "You can go.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S3_in",
+    "say": "اجلس. هذه المرة للعينين.",
+    "note": "Stage 3: the eyes open wide, the blinking stops.",
+    "ref": "Sit down. This one's the eyes.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S3_hold",
+    "say": "أبقِهما مفتوحتين. لا ترمش حتى أقول لك.",
+    "note": "Then the wait, close.",
+    "ref": "Keep them open. Don't blink until I say.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_S3_done",
+    "say": "انتهى كل شيء. وجهي مماثلٌ تماماً، للعلم فقط.",
+    "note": "The only time you ever mention your own face. A fact.",
+    "ref": "All done. Mine is the same, for reference.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Room_Upkeep",
+    "say": "تمّ التدوين. لقد ارتخت الزاويتان قليلاً، لذا سنعيد ضبطها.",
+    "note": "A fourth time up, past stage 3. You have looked over their grin for three seconds in silence, close; checking a job, not admiring it. Then one cut, sooner.",
+    "ref": "Noted. It's dropped at the corners, so we'll top it up.",
+    "group": "Upstairs, in the room (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "Office_Hello",
+    "say": "صباح الخير جميعاً. أنا في مكالمةٍ أخرى، لذا فالكاميرا مغلقةٌ اليوم.",
+    "note": "Day 1, before the first greeting. You say \"today\" every day.",
+    "ref": "Good morning, everyone. I'm on another call, so camera's off today.",
+    "group": "Day 1 and the practice"
+   },
+   {
+    "file": "Office_Practice_Start",
+    "say": "سنبدأ بتجربةٍ تدريبية. لا تقلقوا، ليست داخلةً في التقييم.",
+    "note": "Day 0, the practice job starts.",
+    "ref": "We'll start with a practice run. Don't worry, it isn't scored.",
+    "group": "Day 1 and the practice"
+   },
+   {
+    "file": "Office_Practice_End",
+    "say": "الآن تمّ تسجيل التدريب. العرض الحقيقي هو التالي.",
+    "note": "Day 0, the practice is done; the client is already in Room 1.",
+    "ref": "Now that's the practice logged. The real demo's next.",
+    "group": "Day 1 and the practice"
+   },
+   {
+    "file": "Office_Start_C1",
+    "say": "صباح الخير جميعاً. يومٌ حافل، لذا سنبدأ مباشرةً.",
+    "note": "Day 1.",
+    "ref": "Good morning, everyone. Busy day, so we'll get straight into it.",
+    "group": "Morning greetings (one per day)"
+   },
+   {
+    "file": "Office_Start_K1",
+    "say": "صباح الخير. الإجراء نفسه كالأمس.",
+    "note": "Day 2.",
+    "ref": "Good morning. Same process as yesterday.",
+    "group": "Morning greetings (one per day)"
+   },
+   {
+    "file": "Office_Start_S2",
+    "say": "صباح الخير جميعاً. هذا هو اليوم الثالث، أي إننا في المنتصف.",
+    "note": "Day 3. He has counted.",
+    "ref": "Good morning, everyone. That's day three, so we're halfway.",
+    "group": "Morning greetings (one per day)"
+   },
+   {
+    "file": "Office_Start_D4",
+    "say": "صباح الخير. فلنبدأ.",
+    "note": "Day 4, a review day.",
+    "ref": "Good morning. Let's begin.",
+    "group": "Morning greetings (one per day)"
+   },
+   {
+    "file": "Office_Start_D5",
+    "say": "صباح الخير. تمّ تسجيل أرقام الأمس. شكراً لكم.",
+    "note": "Day 5.",
+    "ref": "Good morning. Yesterday's numbers are logged. Thank you.",
+    "group": "Morning greetings (one per day)"
+   },
+   {
+    "file": "Office_Start_D6",
+    "say": "صباح الخير جميعاً. لقد حجزتُ هذا المساء لمراجعتكم.",
+    "note": "Day 6. \"Last day\" is the review line's, not his.",
+    "ref": "Good morning, everyone. I've blocked out this evening for your review.",
+    "group": "Morning greetings (one per day)"
+   },
+   {
+    "file": "Office_Client_In_01",
+    "say": "لإطلاعكم على المستجدات فحسب، العميل موجودٌ في الغرفة الأولى. ليتفضّل أحدكم ويجلس بجانبه.",
+    "note": "Clock-in. One of his two buzzwords.",
+    "ref": "Just to loop you in, the client's in Room 1. Someone go ahead and sit beside them.",
+    "group": "The day's client"
+   },
+   {
+    "file": "Office_Client_In_03",
+    "say": "يُرجى ألّا تعدوه بأي شيءٍ لا تستطيع المنصّة فعله.",
+    "note": "A reminder, meant plainly.",
+    "ref": "Please don't promise them anything the platform can't do.",
+    "group": "The day's client"
+   },
+   {
+    "file": "Office_Early_01",
+    "say": "وها قد انتهينا مبكراً. سأُسجّل ذلك للإدارة العليا.",
+    "note": "",
+    "ref": "And we finished early. I'll log that for head office.",
+    "group": "The demo's result"
+   },
+   {
+    "file": "Office_Pitch_Good_01",
+    "say": "لقد وقّعوا. تمّ التدوين.",
+    "note": "The screen shows the money.",
+    "ref": "They've signed. Noted.",
+    "group": "The demo's result"
+   },
+   {
+    "file": "Office_Pitch_Bad_01",
+    "say": "يبدو أنهم غادروا دون توقيع. سأتابع معهم غداً.",
+    "note": "Not annoyed. Three catches and the client walked out.",
+    "ref": "Seems they left without signing. I'll follow up with them tomorrow.",
+    "group": "The demo's result"
+   },
+   {
+    "file": "Office_Remark_K2",
+    "say": "بالمناسبة، ما زلتُ هنا. أستمع فحسب.",
+    "note": "",
+    "ref": "By the way, I'm still here. Just listening in.",
+    "group": "Quiet moments"
+   },
+   {
+    "file": "Office_Remark_S1",
+    "say": "لقد خضعتُ لمراجعتي هنا أيضاً، قبل سنوات. ثقوا بي، إنه نظامٌ عادل.",
+    "note": "His only self-disclosure. A fact, not reassurance.",
+    "ref": "I've also had my review here too, years ago. Trust me, it's a fair system.",
+    "group": "Quiet moments"
+   },
+   {
+    "file": "Office_NewReview_01",
+    "say": "مراجعةٌ جديدة تبدأ اليوم. الهدف والموعد النهائي على شاشتكم.",
+    "note": "Shortened for voice. Screen shows the review number, target and deadline.",
+    "ref": "New review from today. Target and deadline are on your screen.",
+    "group": "Reviews"
+   },
+   {
+    "file": "Office_ReviewDay_01",
+    "say": "تذكيرٌ فحسب، اليوم يوم المراجعة. ستكون أرقامكم لديّ هذا المساء.",
+    "note": "",
+    "ref": "Just a reminder, it's review day. I'll have your numbers this evening.",
+    "group": "Reviews"
+   },
+   {
+    "file": "Office_LastDay_03",
+    "say": "هذا هو اليوم الأخير. يُرجى ألّا تتركوا أي شيءٍ غير مكتمل. أرجوكم.",
+    "note": "",
+    "ref": "This is the last day. Please don't leave anything unfinished. Please.",
+    "group": "Reviews"
+   },
+   {
+    "file": "Office_Behind_02",
+    "say": "يبدو أننا متأخرون عن الجدول. تمّ التدوين.",
+    "note": "",
+    "ref": "It seems we're behind schedule. Noted.",
+    "group": "Reviews"
+   },
+   {
+    "file": "Office_AllHands_Day6_Call",
+    "say": "اجتماعٌ عام للجميع. تجمّعوا أمام الشاشة، من فضلكم.",
+    "note": "The screen lights up.",
+    "ref": "All-hands, everyone. Gather at the screen, please.",
+    "group": "Day 6: the all-hands"
+   },
+   {
+    "file": "Office_AllHands_Day6_02",
+    "say": "حسناً، طلبت منّي الإدارة العليا مشاركة هذه الأرقام معكم. إنها أفضل من أرقام الشهر الماضي.",
+    "note": "Reading from a slide. \"Last month's\" is the office's crumb that the crew is not the first.",
+    "ref": "So, head office asked me to share these. They're better than last month's.",
+    "group": "Day 6: the all-hands"
+   },
+   {
+    "file": "Office_AllHands_Day6_04",
+    "say": "وهذا كل شيء. عودوا إلى مكاتبكم الآن.",
+    "note": "The call ends.",
+    "ref": "And that's all. Back to your desks now.",
+    "group": "Day 6: the all-hands"
+   },
+   {
+    "file": "Office_Visit_Sit_01",
+    "say": "تفضّلوا بالجلوس إلى الطاولة، من فضلكم. سنبدأ حين ينضمّ الجميع.",
+    "note": "Every review call, right after the gather line, as the lobby opens. Procedural, pleased the system is working.",
+    "ref": "Seats at the table, please. We'll start when everyone's joined.",
+    "group": "Visit"
+   },
+   {
+    "file": "Office_Visit_Sit_02",
+    "say": "سنبدأ خلال دقيقة. سنبدأ سواءٌ اكتمل الفريق أم لا.",
+    "note": "About 35 s into the lobby's 60 s, only if a seat is still empty. Flat, not a threat; a fact about the clock.",
+    "ref": "We are starting in a minute. We're going to start with or without the full team.",
+    "group": "Visit"
+   }
+  ],
+  "pull": false,
+  "lang": "ar",
+  "dir": "rtl"
  },
  {
   "key": "security-manager",
@@ -3219,6 +4135,423 @@ window.VOICE_LINES = [
     "group": "Call centre, day 6: his own file"
    }
   ]
+ },
+ {
+  "key": "caller-ar",
+  "name": "The Caller (Ziad, Arabic)",
+  "who": "Arabic recording (Modern Standard Arabic / Fus'ha) for Ziad (The Caller), with the English lines underneath for reference. Saves separately without overwriting the English recordings.",
+  "folder": "Caller_Arabic",
+  "lines": [
+   {
+    "file": "Diner_Call1_01",
+    "say": "ألو؟ هل هذا هو المطعم؟ المطعم الذي عند الزاوية؟",
+    "note": "Someone picked up. Unsure he has the right number.",
+    "ref": "Hello? Is this the diner? The one on the corner?",
+    "group": "Diner, call 1"
+   },
+   {
+    "file": "Diner_Call1_01M",
+    "say": "أجيبوا... حسناً، لا أحد هنا. لا بأس، سأختصر.",
+    "note": "Nobody picked up: this plays on the answering machine instead of 01. A sigh before \"Okay\".",
+    "ref": "Pick up. ...Okay. Nobody's there. Fine. I'll keep it short.",
+    "group": "Diner, call 1"
+   },
+   {
+    "file": "Diner_Call1_02",
+    "say": "أنتم الفريق الجديد. لا تقولوا شيئاً. أعلم أنكم كذلك.",
+    "note": "Quietly. He thinks the line might be listened to.",
+    "ref": "You're the new crew. Don't say anything. I know you are.",
+    "group": "Diner, call 1"
+   },
+   {
+    "file": "Diner_Call1_03",
+    "say": "لقد عملتُ هناك. قبلكم. المطبخ نفسه، ومكبّر الصوت نفسه.",
+    "note": "A small, tired laugh on \"same speaker\".",
+    "ref": "I worked there. Before you. Same kitchen, same speaker.",
+    "group": "Diner, call 1"
+   },
+   {
+    "file": "Diner_Call1_04",
+    "say": "مضت ثلاثة أيام. لا يزال الأمر يبدو طبيعياً، أليس كذلك؟ طبيعياً في معظمه؟",
+    "note": "Light on the first question, careful on \"mostly\".",
+    "ref": "Three days in. It still feels normal, right? Mostly normal?",
+    "group": "Diner, call 1"
+   },
+   {
+    "file": "Diner_Call1_05",
+    "say": "أَسْدوا لي معروفاً غداً. راقبوا الزبائن حين يغادرون.",
+    "note": "The important line. Slow and clear.",
+    "ref": "Do me a favour tomorrow. Watch the customers when they leave.",
+    "group": "Diner, call 1"
+   },
+   {
+    "file": "Diner_Call1_06",
+    "say": "راقبوا فحسب. لا تقولوا شيئاً عن ذلك. ليس بصوتٍ عالٍ.",
+    "note": "Almost a whisper by the end.",
+    "ref": "Just watch. Don't say anything about it. Not out loud.",
+    "group": "Diner, call 1"
+   },
+   {
+    "file": "Diner_Call1_07",
+    "say": "سأتصل مجدداً. ...عليّ أن أذهب.",
+    "note": "Suddenly in a hurry. Then the line clicks off (the game adds the click).",
+    "ref": "I'll call again. ...I have to go.",
+    "group": "Diner, call 1"
+   },
+   {
+    "file": "Diner_Call2_01",
+    "say": "إنه أنا مجدداً. لا تتكلموا. استمعوا فحسب.",
+    "note": "Someone picked up. No greeting this time.",
+    "ref": "It's me again. Don't talk. Just listen.",
+    "group": "Diner, call 2"
+   },
+   {
+    "file": "Diner_Call2_01M",
+    "say": "إنه أنا. لا تجيبون على الهاتف. ...هذا ذكيّ في الواقع.",
+    "note": "Nobody picked up: plays instead of 01. Relieved on the last part.",
+    "ref": "It's me. You're not picking up. ...That's smart, actually.",
+    "group": "Diner, call 2"
+   },
+   {
+    "file": "Diner_Call2_02",
+    "say": "اليوم. هل توقفوا جميعاً؟ هل نظروا إليكم جميعاً؟",
+    "note": "Already knows the answer.",
+    "ref": "Today. Did they all stop? Did they all look at you?",
+    "group": "Diner, call 2"
+   },
+   {
+    "file": "Diner_Call2_03",
+    "say": "نعم. فعلوا ذلك معنا أيضاً.",
+    "note": "Flat. A memory he does not like.",
+    "ref": "Yeah. They did that to us too.",
+    "group": "Diner, call 2"
+   },
+   {
+    "file": "Diner_Call2_04",
+    "say": "أنتم لا تتخيّلون الأمر. أحتاج أن تعلموا ذلك.",
+    "note": "Warm. The one kind thing he says.",
+    "ref": "You're not imagining it. I need you to know that.",
+    "group": "Diner, call 2"
+   },
+   {
+    "file": "Diner_Call2_05",
+    "say": "بقي يومان. أنهوا العمل. ولا تعطوهم أي سبب.",
+    "note": "Firm, like advice from an older brother.",
+    "ref": "Two days left. Finish the job. Don't give them a reason.",
+    "group": "Diner, call 2"
+   },
+   {
+    "file": "Diner_Call2_06",
+    "say": "حين يعرضون عليكم التعيين التالي... اقبلوه. أنا فعلت.",
+    "note": "A pause before \"take it\". \"I did\" almost to himself.",
+    "ref": "When they offer you the next placement... take it. I did.",
+    "group": "Diner, call 2"
+   },
+   {
+    "file": "Diner_Call2_07",
+    "say": "ظننتُ أن التعيين التالي سيكون مختلفاً. لكنه ليس كذلك، إنـ-",
+    "note": "Cut off mid-word, as if the line went dead. Do not finish the word.",
+    "ref": "I thought the next one would be different. It's not, it's-",
+    "group": "Diner, call 2"
+   },
+   {
+    "file": "Office_Call3_01",
+    "say": "مرحباً، نعم، إنه أنا مجدداً. أنتم تعرفون القاعدة، لا تُصدروا أي صوت. لكن هذه المرة، عليكم توخّي حذرٍ أكبر، لأن الغرفة كلّها مراقَبة بالتنصّت. لذا استمعوا فحسب.",
+    "note": "Someone is in the meeting room when the screen answers.",
+    "ref": "Hey, yeah, it's me again. You know the drill. Do not make a sound. But this time, you need to be extra careful, because the whole room is wired. So just listen.",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Office_Call3_01M",
+    "say": "آه، لا أحد هناك إذاً؟ جيد. هذا أكثر أماناً. سأتكلم على أي حال.",
+    "note": "Nobody is in the room: plays instead of 01.",
+    "ref": "Oh. So, no one there? Good. It's safer. I'm gonna talk anyway.",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Office_Call3_02",
+    "say": "لقد نجوتم من المطعم. بصراحة، كانت لديّ شكوك في أنكم ستتمكنون من ذلك. الحمد لله أنكم فعلتم.",
+    "note": "Warm, relieved.",
+    "ref": "You made it out of the diner. I honestly had doubts that you would. Thank God you did.",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Office_Call3_03",
+    "say": "سؤالٌ سريع فقط، استخدموا الشاشة للإجابة. هل صعد أحدٌ بالمصعد حتى الآن؟",
+    "note": "The question. The screen shows YES and NO; then wait.",
+    "ref": "Quick question though, just use the screen to answer. Has anyone gone up the lift yet?",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Office_Call3_Y1",
+    "say": "حسناً. لقد رأيتم ذلك إذاً.",
+    "note": "They answered YES. Flat, a breath.",
+    "ref": "Right. Then you've seen it.",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Office_Call3_Y2",
+    "say": "اسمعوا، لا تعاملوهم بأي شكلٍ مختلف. لا يزالون هم أنفسهم في الداخل. عليكم أن تتذكروا ذلك.",
+    "note": "YES. His one kind thing.",
+    "ref": "Listen, don't treat them any different. It's still them inside. You have to remember that.",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Office_Call3_N1",
+    "say": "جيد. أبقوا الأمر على هذا النحو. كل مراجعة، اجتازوها. مهما كلّف الأمر.",
+    "note": "They answered NO. Firm.",
+    "ref": "Good. Keep it that way. Every review, pass it. Whatever it takes.",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Office_Call3_N2",
+    "say": "اجتازوها فحسب. أرجوكم.",
+    "note": "NO. Quiet.",
+    "ref": "Just pass them. Please.",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Office_Call3_S",
+    "say": "تتظاهرون بالصمت؟ لا بأس، سأخبركم على أي حال.",
+    "note": "Nobody answered. Then the NO lines.",
+    "ref": "Playing dead? Fine, I'll tell you anyway.",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Office_Call3_04",
+    "say": "انظروا، مديركم من المطعم اتصل بي فعلاً، وهذا لا يحدث أبداً. لم يفعل ذلك من قبل قط.",
+    "note": "The diner manager. Puzzled by it.",
+    "ref": "Look, your manager from the diner actually called me, and that never happens. He has never done that before.",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Office_Call3_05",
+    "say": "يبدو أنه يعلم ما نقوم به. لا أدري كيف، لكنه نصحنا بأن نتوقف عن أي تصرّفٍ متهوّر ونصمد فحسب. قال إنه يعمل بالفعل على خطة، وإنه يرتّب بعض الأمور.",
+    "note": "Puzzled, a little relieved. As if he can't quite believe it.",
+    "ref": "Apparently he knows what we're up to. I don't know how, but he advised to stop anything stupid we're doing and to just hold on. He said he's actually working on a plan. He's setting some stuff up.",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Office_Call3_06",
+    "say": "سأشرح أكثر حين أستطيع. ليس على هذا الخط.",
+    "note": "Careful.",
+    "ref": "I'll explain more when I can. Not on this line.",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Office_Call3_07",
+    "say": "لقد ركّبوا كاميرا للتو في مكاني. مضحك، أليس كذلك؟",
+    "note": "A small laugh.",
+    "ref": "They just installed a camera in my space. Funny, right?",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Office_Call3_08",
+    "say": "تباً. الشاحنة وصلت للتو. انتهى وقتي. اسمعوا، أرجوكم، اجتازوا المراجعة القادمة. هل هذا مفهوم؟",
+    "note": "Hurried. Then the line clicks off (the game adds the click).",
+    "ref": "Shit. The van just pulled up. I'm out of time. Look, please, pass the next review. Understand?",
+    "group": "Office, the call on the screen"
+   },
+   {
+    "file": "Depot_Call3_01",
+    "say": "إنه أنا. آسف على الضجيج، الجميع هنا في مكالمات.",
+    "note": "Someone picked up. The floor is loud behind you.",
+    "ref": "It's me. Sorry about the noise, everyone in here is on a call.",
+    "group": "Depot, the phone by the van"
+   },
+   {
+    "file": "Depot_Call3_01M",
+    "say": "جهاز الردّ الآلي. حسناً، سأكون سريعاً، إنهم يتنصّتون في هذا الطابق.",
+    "note": "Nobody picked up: plays instead of 01. A glance over your shoulder.",
+    "ref": "Machine. Okay, I'll be quick, they listen in on this floor.",
+    "group": "Depot, the phone by the van"
+   },
+   {
+    "file": "Depot_Call3_02",
+    "say": "مديركم في المطعم وجد طريقةً لإخراجكم.",
+    "note": "The news. You can hardly believe it yourself.",
+    "ref": "Your manager at the diner, he's found a way to get you out.",
+    "group": "Depot, the phone by the van"
+   },
+   {
+    "file": "Depot_Call3_03",
+    "say": "إنه يحتاج إلى الجهاز اللوحي الخاص بكاميرات الحرّاس من ذلك المستودع.",
+    "note": "Plain. The ask.",
+    "ref": "He needs the guards' camera tablet out of that depot.",
+    "group": "Depot, the phone by the van"
+   },
+   {
+    "file": "Depot_Call3_04",
+    "say": "في اليوم الأخير، سأتواصل معكم عبر جهاز اللاسلكي وأرشدكم خطوةً بخطوة.",
+    "note": "A promise.",
+    "ref": "Last day, I'll get on your radio and talk you through it.",
+    "group": "Depot, the phone by the van"
+   },
+   {
+    "file": "Depot_Call3_05",
+    "say": "حين تكونون في الأرشيف، ابحثوا عمّن وقف عند نافذتكم.",
+    "note": "Slower. You know what they'll find.",
+    "ref": "When you're in the archive, look for who stood at your window.",
+    "group": "Depot, the phone by the van"
+   },
+   {
+    "file": "Depot_Call3_06",
+    "say": "أنتم تبذلون جهداً رائعاً، حقاً.",
+    "note": "Your one kind line. Warm.",
+    "ref": "You're doing fine, really.",
+    "group": "Depot, the phone by the van"
+   },
+   {
+    "file": "Depot_Call3_07",
+    "say": "أحدهم قادمٌ ومعه الدليل. عليّ أن أذهب.",
+    "note": "Hurried. Then the line clicks off (the game adds the click).",
+    "ref": "Someone's coming round with the binder. I've got to go.",
+    "group": "Depot, the phone by the van"
+   },
+   {
+    "file": "Depot_Radio_01",
+    "say": "هل تسمعونني؟ هذا الخط لي لدقيقةٍ واحدة.",
+    "note": "Through radio static. Fast, low.",
+    "ref": "Can you hear me? This line's mine for a minute.",
+    "group": "Depot, day 6: on the crew's radio"
+   },
+   {
+    "file": "Depot_Radio_02",
+    "say": "الجهاز اللوحي للحرّاس موجودٌ على المكتب في غرفة الأمن.",
+    "note": "Clear: they must get this.",
+    "ref": "The guards' tablet is on the desk in the security room.",
+    "group": "Depot, day 6: on the crew's radio"
+   },
+   {
+    "file": "Depot_Radio_03",
+    "say": "افصلوه عن الشاحن وضعوه في أحد الصناديق المكتوب عليها «خارج النطاق».",
+    "note": "Clear.",
+    "ref": "Unplug it and put it in one of the out of scope crates.",
+    "group": "Depot, day 6: on the crew's radio"
+   },
+   {
+    "file": "Depot_Radio_04",
+    "say": "ستضطرب الكاميرات فور فصله، لذا أسرعوا.",
+    "note": "A warning.",
+    "ref": "The cameras will go funny when it comes out, so be quick.",
+    "group": "Depot, day 6: on the crew's radio"
+   },
+   {
+    "file": "Depot_Radio_05",
+    "say": "ذلك الصندوق يُشحَن إلينا. ها هو يعو-",
+    "note": "Cut off mid-word as the line drops. Do not finish the word.",
+    "ref": "That crate gets shipped to us. He's coming back-",
+    "group": "Depot, day 6: on the crew's radio"
+   },
+   {
+    "file": "CallCentre_Low3_01",
+    "say": "لا تنظر إليّ. واصِل الكتابة.",
+    "note": "Day 3, the first time. Low and close, to the player at the next desk; eyes on your own screen, as if you are on your own call.",
+    "ref": "Don't look at me. Keep typing.",
+    "group": "Call centre, day 3: low, to the next desk"
+   },
+   {
+    "file": "CallCentre_Low3_02",
+    "say": "إنه أنا. زياد. أنا من يتصل بكم.",
+    "note": "Low and close, to the player at the next desk; eyes on your own screen, as if you are on your own call. The only time you say your name.",
+    "ref": "It's me. Ziad. I'm the one who rings you.",
+    "group": "Call centre, day 3: low, to the next desk"
+   },
+   {
+    "file": "CallCentre_Low3_03",
+    "say": "الصندوق الذي فيه الجهاز اللوحي للحرّاس يصل عبر النفق الليلة.",
+    "note": "Low and close, to the player at the next desk; eyes on your own screen, as if you are on your own call. The news: they must get it.",
+    "ref": "The crate with the guards' tablet comes down the tunnel tonight.",
+    "group": "Call centre, day 3: low, to the next desk"
+   },
+   {
+    "file": "CallCentre_Low3_04",
+    "say": "خُذوه بعد انتهاء الدوام.",
+    "note": "Low and close, to the player at the next desk; eyes on your own screen, as if you are on your own call.",
+    "ref": "Get it after close.",
+    "group": "Call centre, day 3: low, to the next desk"
+   },
+   {
+    "file": "CallCentre_Low4_01",
+    "say": "مديركم من المطعم قادمٌ لإخراجكم.",
+    "note": "Day 4. Low and close, to the player at the next desk; eyes on your own screen, as if you are on your own call.",
+    "ref": "Your manager from the diner is coming to get you out.",
+    "group": "Call centre, day 4: low, to the next desk"
+   },
+   {
+    "file": "CallCentre_Low4_02",
+    "say": "غداً، بعد النوبة. باب الساحة، تحت لافتة الخروج.",
+    "note": "Low and close, to the player at the next desk; eyes on your own screen, as if you are on your own call. Clear: they must remember it.",
+    "ref": "Tomorrow, after the shift. The yard door, under the EXIT sign.",
+    "group": "Call centre, day 4: low, to the next desk"
+   },
+   {
+    "file": "CallCentre_Low4_03",
+    "say": "سيكون في سيارته، في الموقف الثاني.",
+    "note": "Low and close, to the player at the next desk; eyes on your own screen, as if you are on your own call.",
+    "ref": "He'll be in his car, in bay two.",
+    "group": "Call centre, day 4: low, to the next desk"
+   },
+   {
+    "file": "CallCentre_Low4_04",
+    "say": "أوشكتم على الوصول.",
+    "note": "Last, your one kind line. Low and close, to the player at the next desk; eyes on your own screen, as if you are on your own call.",
+    "ref": "Nearly there.",
+    "group": "Call centre, day 4: low, to the next desk"
+   },
+   {
+    "file": "CallCentre_Low6_01",
+    "say": "أنا آسف.",
+    "note": "Day 6, when the first player sits down beside you. Low, without looking up from your screen.",
+    "ref": "I'm sorry.",
+    "group": "Call centre, day 6: when they sit down"
+   },
+   {
+    "file": "CallCentre_Case_01",
+    "say": "مساء الخير. لديّ ملفّ موظفٍ للمراجعة.",
+    "note": "Opening. Over the desk phone, an ordinary caller.",
+    "ref": "Afternoon. I've got a staff file for review.",
+    "group": "Call centre, day 6: his own file"
+   },
+   {
+    "file": "CallCentre_Case_02",
+    "say": "إنه تحت رقمي، تسعة عشر.",
+    "note": "Plain.",
+    "ref": "It's under my number, nineteen.",
+    "group": "Call centre, day 6: his own file"
+   },
+   {
+    "file": "CallCentre_Case_03",
+    "say": "فيه الكثير من المراجعات الفاشلة. انتقِل مباشرةً إلى الأسفل.",
+    "note": "You only want them to skip your fails.",
+    "ref": "There's a lot of failed reviews on it. Skip to the bottom.",
+    "group": "Call centre, day 6: his own file"
+   },
+   {
+    "file": "CallCentre_Case_04",
+    "say": "اقرأ ما يقوله الدليل فحسب.",
+    "note": "Then wait while they look it up.",
+    "ref": "Just read what the binder says.",
+    "group": "Call centre, day 6: his own file"
+   },
+   {
+    "file": "CallCentre_Case_05",
+    "say": "...حسناً. منصبٌ دائم، إذاً.",
+    "note": "The file is stamped PERMANENT POSITION. The pause is you finding out: you expected CONTINUE.",
+    "ref": "...Right. Permanent, then.",
+    "group": "Call centre, day 6: his own file"
+   },
+   {
+    "file": "CallCentre_Case_05B",
+    "say": "ليس هذا ما يقوله. ...لا عليك.",
+    "note": "Any other stamp. Plays instead of 05.",
+    "ref": "That's not what it says. ...Never mind.",
+    "group": "Call centre, day 6: his own file"
+   }
+  ],
+  "pull": false,
+  "lang": "ar",
+  "dir": "rtl"
  },
  {
   "key": "diner-crew",
