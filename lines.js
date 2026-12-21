@@ -4430,81 +4430,81 @@ window.VOICE_LINES = [
    },
    {
     "file": "Depot_Call3_01",
-    "say": "It's me. Sorry about the noise, everyone in here is on a call.",
-    "note": "Someone picked up. The floor is loud behind you.",
+    "say": "Hello again. It's me. Ignore the noise, please. The whole floor is on call right now.",
+    "note": "Someone picked up. The floor is loud behind you. As recorded (2026-12-21).",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_01M",
-    "say": "Machine. Okay, I'll be quick, they listen in on this floor.",
-    "note": "Nobody picked up: plays instead of 01. A glance over your shoulder.",
+    "say": "Machine again? ...Okay. I'll be quick. They actually do listen in on this floor.",
+    "note": "Nobody picked up: plays instead of 01. A glance over your shoulder. As recorded (2026-12-21).",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_02",
-    "say": "Your manager at the diner, he's found a way to get you out.",
-    "note": "The news. You can hardly believe it yourself.",
+    "say": "Look, I know you won't believe this, but your manager from the diner, yeah, he actually found a way to get you out.",
+    "note": "The news. You can hardly believe it yourself. As recorded (2026-12-21).",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_03",
-    "say": "He needs the guards' camera tablet out of that depot.",
-    "note": "Plain. The ask.",
+    "say": "But unfortunately, he needs the guards' camera tablet. You need to find a way to get it out of that depot somehow, without getting caught.",
+    "note": "Plain. The ask. As recorded (2026-12-21).",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_04",
-    "say": "Last day, I'll get on your radio and talk you through it.",
-    "note": "A promise.",
+    "say": "Look, just do your best and make it to the last day. I promise I'll be there, I'll get on your radio and talk you through it all.",
+    "note": "A promise. As recorded (2026-12-21).",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_05",
-    "say": "When you're in the archive, look for who stood at your window.",
-    "note": "Slower. You know what they'll find.",
+    "say": "Do me a favour, though. When you're in that archive, just check the files for whoever that person was in the window. Please.",
+    "note": "Slower. You know what they'll find. As recorded (2026-12-21).",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_06",
-    "say": "You're doing fine, really.",
-    "note": "Your one kind line. Warm.",
+    "say": "But hey, you're doing so fine. I mean it.",
+    "note": "Your one kind line. Warm. As recorded (2026-12-21).",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_07",
-    "say": "Someone's coming round with the binder. I've got to go.",
-    "note": "Hurried. Then the line clicks off (the game adds the click).",
+    "say": "Shit. Supervisor is coming down the aisle with the binder. I need to go.",
+    "note": "Hurried. Then the line clicks off (the game adds the click). As recorded (2026-12-21).",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Radio_01",
-    "say": "Can you hear me? This line's mine for a minute.",
-    "note": "Through radio static. Fast, low.",
-    "group": "Depot, day 6: on the crew's radio"
+    "say": "Hey, do you copy? This line's mine for a minute. We need to be quick.",
+    "note": "Through radio static. Fast, low. As recorded (2026-12-21).",
+    "group": "Depot, day 5: on the crew's radio"
    },
    {
     "file": "Depot_Radio_02",
-    "say": "The guards' tablet is on the desk in the security room.",
-    "note": "Clear: they must get this.",
-    "group": "Depot, day 6: on the crew's radio"
+    "say": "The guards' tablet is sitting on the desk, in security room.",
+    "note": "Clear: they must get this. As recorded (2026-12-21).",
+    "group": "Depot, day 5: on the crew's radio"
    },
    {
     "file": "Depot_Radio_03",
-    "say": "Unplug it and put it in one of the out of scope crates.",
-    "note": "Clear.",
-    "group": "Depot, day 6: on the crew's radio"
+    "say": "Unplug it carefully, and put it in one of the out of scope crates. Quick.",
+    "note": "Clear. As recorded (2026-12-21).",
+    "group": "Depot, day 5: on the crew's radio"
    },
    {
     "file": "Depot_Radio_04",
-    "say": "The cameras will go funny when it comes out, so be quick.",
-    "note": "A warning.",
-    "group": "Depot, day 6: on the crew's radio"
+    "say": "The feed is going to glitch out the second you unplug it. So, move.",
+    "note": "A warning. As recorded (2026-12-21).",
+    "group": "Depot, day 5: on the crew's radio"
    },
    {
     "file": "Depot_Radio_05",
-    "say": "That crate gets shipped to us. He's coming back-",
-    "note": "Cut off mid-word as the line drops. Do not finish the word.",
-    "group": "Depot, day 6: on the crew's radio"
+    "say": "That crate, it gets shipped to us. Shit, he's back-",
+    "note": "Cut off mid-word as the line drops. Do not finish the word. As recorded (2026-12-21).",
+    "group": "Depot, day 5: on the crew's radio"
    },
    {
     "file": "CallCentre_Low3_01",
@@ -4816,94 +4816,94 @@ window.VOICE_LINES = [
    },
    {
     "file": "Depot_Call3_01",
-    "say": "إنه أنا. آسف على الضجيج، الجميع هنا في مكالمات.",
+    "say": "مرحباً مجدداً. إنه أنا. تجاهلوا الضجيج من فضلكم. الطابق كلّه في مكالماتٍ الآن.",
     "note": "Someone picked up. The floor is loud behind you.",
-    "ref": "It's me. Sorry about the noise, everyone in here is on a call.",
+    "ref": "Hello again. It's me. Ignore the noise, please. The whole floor is on call right now.",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_01M",
-    "say": "جهاز الردّ الآلي. حسناً، سأكون سريعاً، إنهم يتنصّتون في هذا الطابق.",
+    "say": "جهاز الردّ الآلي مجدداً؟ ...حسناً. سأكون سريعاً. إنهم يتنصّتون فعلاً في هذا الطابق.",
     "note": "Nobody picked up: plays instead of 01. A glance over your shoulder.",
-    "ref": "Machine. Okay, I'll be quick, they listen in on this floor.",
+    "ref": "Machine again? ...Okay. I'll be quick. They actually do listen in on this floor.",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_02",
-    "say": "مديركم في المطعم وجد طريقةً لإخراجكم.",
+    "say": "اسمعوا، أعلم أنكم لن تصدّقوا هذا، لكن مديركم من المطعم، نعم، لقد وجد فعلاً طريقةً لإخراجكم.",
     "note": "The news. You can hardly believe it yourself.",
-    "ref": "Your manager at the diner, he's found a way to get you out.",
+    "ref": "Look, I know you won't believe this, but your manager from the diner, yeah, he actually found a way to get you out.",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_03",
-    "say": "إنه يحتاج إلى الجهاز اللوحي الخاص بكاميرات الحرّاس من ذلك المستودع.",
+    "say": "لكن للأسف، هو يحتاج إلى الجهاز اللوحي الخاص بكاميرات الحرّاس. عليكم إيجاد طريقةٍ لإخراجه من ذلك المستودع بطريقةٍ ما، دون أن يمسك بكم أحد.",
     "note": "Plain. The ask.",
-    "ref": "He needs the guards' camera tablet out of that depot.",
+    "ref": "But unfortunately, he needs the guards' camera tablet. You need to find a way to get it out of that depot somehow, without getting caught.",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_04",
-    "say": "في اليوم الأخير، سأتواصل معكم عبر جهاز اللاسلكي وأرشدكم خطوةً بخطوة.",
+    "say": "اسمعوا، ابذلوا قصارى جهدكم وصلوا إلى اليوم الأخير. أعدكم أنني سأكون هناك، سأتواصل معكم عبر جهاز اللاسلكي وأرشدكم في كلّ شيء.",
     "note": "A promise.",
-    "ref": "Last day, I'll get on your radio and talk you through it.",
+    "ref": "Look, just do your best and make it to the last day. I promise I'll be there, I'll get on your radio and talk you through it all.",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_05",
-    "say": "حين تكونون في الأرشيف، ابحثوا عمّن وقف عند نافذتكم.",
+    "say": "اصنعوا لي معروفاً فحسب. حين تكونون في ذلك الأرشيف، تفقّدوا الملفّات لتعرفوا من كان ذلك الشخص عند النافذة. أرجوكم.",
     "note": "Slower. You know what they'll find.",
-    "ref": "When you're in the archive, look for who stood at your window.",
+    "ref": "Do me a favour, though. When you're in that archive, just check the files for whoever that person was in the window. Please.",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_06",
-    "say": "أنتم تبذلون جهداً رائعاً، حقاً.",
+    "say": "لكن مهلاً، أنتم تبذلون جهداً رائعاً حقاً. أعني ذلك.",
     "note": "Your one kind line. Warm.",
-    "ref": "You're doing fine, really.",
+    "ref": "But hey, you're doing so fine. I mean it.",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Call3_07",
-    "say": "أحدهم قادمٌ ومعه الدليل. عليّ أن أذهب.",
+    "say": "تباً. المشرف قادمٌ في الممر ومعه الدليل. عليّ أن أذهب.",
     "note": "Hurried. Then the line clicks off (the game adds the click).",
-    "ref": "Someone's coming round with the binder. I've got to go.",
+    "ref": "Shit. Supervisor is coming down the aisle with the binder. I need to go.",
     "group": "Depot, the phone by the van"
    },
    {
     "file": "Depot_Radio_01",
-    "say": "هل تسمعونني؟ هذا الخط لي لدقيقةٍ واحدة.",
+    "say": "مهلاً، هل تسمعونني؟ هذا الخط لي لدقيقةٍ واحدة. يجب أن نُسرع.",
     "note": "Through radio static. Fast, low.",
-    "ref": "Can you hear me? This line's mine for a minute.",
-    "group": "Depot, day 6: on the crew's radio"
+    "ref": "Hey, do you copy? This line's mine for a minute. We need to be quick.",
+    "group": "Depot, day 5: on the crew's radio"
    },
    {
     "file": "Depot_Radio_02",
-    "say": "الجهاز اللوحي للحرّاس موجودٌ على المكتب في غرفة الأمن.",
+    "say": "الجهاز اللوحي للحرّاس موضوعٌ على المكتب، في غرفة الأمن.",
     "note": "Clear: they must get this.",
-    "ref": "The guards' tablet is on the desk in the security room.",
-    "group": "Depot, day 6: on the crew's radio"
+    "ref": "The guards' tablet is sitting on the desk, in security room.",
+    "group": "Depot, day 5: on the crew's radio"
    },
    {
     "file": "Depot_Radio_03",
-    "say": "افصلوه عن الشاحن وضعوه في أحد الصناديق المكتوب عليها «خارج النطاق».",
+    "say": "افصلوه بحذر، وضعوه في أحد الصناديق المكتوب عليها «خارج النطاق». بسرعة.",
     "note": "Clear.",
-    "ref": "Unplug it and put it in one of the out of scope crates.",
-    "group": "Depot, day 6: on the crew's radio"
+    "ref": "Unplug it carefully, and put it in one of the out of scope crates. Quick.",
+    "group": "Depot, day 5: on the crew's radio"
    },
    {
     "file": "Depot_Radio_04",
-    "say": "ستضطرب الكاميرات فور فصله، لذا أسرعوا.",
+    "say": "سيتعطّل البثّ فور فصله. لذا، تحرّكوا.",
     "note": "A warning.",
-    "ref": "The cameras will go funny when it comes out, so be quick.",
-    "group": "Depot, day 6: on the crew's radio"
+    "ref": "The feed is going to glitch out the second you unplug it. So, move.",
+    "group": "Depot, day 5: on the crew's radio"
    },
    {
     "file": "Depot_Radio_05",
-    "say": "ذلك الصندوق يُشحَن إلينا. ها هو يعو-",
+    "say": "ذلك الصندوق يُشحَن إلينا. تباً، لقد عا-",
     "note": "Cut off mid-word as the line drops. Do not finish the word.",
-    "ref": "That crate gets shipped to us. He's coming back-",
-    "group": "Depot, day 6: on the crew's radio"
+    "ref": "That crate, it gets shipped to us. Shit, he's back-",
+    "group": "Depot, day 5: on the crew's radio"
    },
    {
     "file": "CallCentre_Low3_01",
