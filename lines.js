@@ -4250,97 +4250,97 @@ window.VOICE_LINES = [
   "lines": [
    {
     "file": "Diner_Call1_01",
-    "say": "Hello? Is this the diner? The one on the corner?",
+    "say": "Hello? Is- is this the diner? The one on the corner, right? Listen to me. Very carefully.",
     "note": "Someone picked up. Unsure he has the right number.",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_01M",
-    "say": "Pick up. ...Okay. Nobody's there. Fine. I'll keep it short.",
-    "note": "Nobody picked up: this plays on the answering machine instead of 01. A sigh before \"Okay\".",
+    "say": "Come on, come on. Pick up, pick up, pick up. ...Fine. I just hope no one's actually there.",
+    "note": "Nobody picked up: this plays on the answering machine instead of 01. A sigh before \"Fine\".",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_02",
-    "say": "You're the new crew. Don't say anything. I know you are.",
+    "say": "You are the new crew, right? Actually, no. Don't say anything. I know you are.",
     "note": "Quietly. He thinks the line might be listened to.",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_03",
-    "say": "I worked there. Before you. Same kitchen, same speaker.",
-    "note": "A small, tired laugh on \"same speaker\".",
+    "say": "I was part of the old one. We worked there right before you. That same freezing kitchen. Same static on that damn speaker.",
+    "note": "A small, tired laugh on \"same static on that damn speaker\".",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_04",
-    "say": "Three days in. It still feels normal, right? Mostly normal?",
+    "say": "So you're, what, three days in? It still feels normal, right? Or should I say... mostly normal?",
     "note": "Light on the first question, careful on \"mostly\".",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_05",
-    "say": "Do me a favour tomorrow. Watch the customers when they leave.",
+    "say": "Look, just do me a favour tomorrow. When the shift is ending, watch the customers when they leave. Watch them closely.",
     "note": "The important line. Slow and clear.",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_06",
-    "say": "Just watch. Don't say anything about it. Not out loud.",
+    "say": "Just watch, okay? Do not talk about it. Definitely not out loud. They can hear you.",
     "note": "Almost a whisper by the end.",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_07",
-    "say": "I'll call again. ...I have to go.",
+    "say": "Look, I don't have much time. I'll call you again. I have to go now. Please stay alert.",
     "note": "Suddenly in a hurry. Then the line clicks off (the game adds the click).",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call2_01",
-    "say": "It's me again. Don't talk. Just listen.",
+    "say": "Hey, it's... it's me. Look, just keep your mouth shut, please. Okay? Just listen.",
     "note": "Someone picked up. No greeting this time.",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_01M",
-    "say": "It's me. You're not picking up. ...That's smart, actually.",
+    "say": "Come on, come on. It's me. You're not picking up? Wait. Actually... that's smart.",
     "note": "Nobody picked up: plays instead of 01. Relieved on the last part.",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_02",
-    "say": "Today. Did they all stop? Did they all look at you?",
+    "say": "Look, I know. Probably happened today, didn't it? Did they all just stop? Did they all stare at you?",
     "note": "Already knows the answer.",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_03",
-    "say": "Yeah. They did that to us too.",
+    "say": "I know, I know. Shit. It happened to us too.",
     "note": "Flat. A memory he does not like.",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_04",
-    "say": "You're not imagining it. I need you to know that.",
+    "say": "I just need you to know that you're not going insane. You're not imagining stuff.",
     "note": "Warm. The one kind thing he says.",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_05",
-    "say": "Two days left. Finish the job. Don't give them a reason.",
+    "say": "Please, keep your head down, do the work, and clock out. That's all there is. But whatever you do, do not give them an excuse to pull you off the floor.",
     "note": "Firm, like advice from an older brother.",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_06",
-    "say": "When they offer you the next placement... take it. I did.",
-    "note": "A pause before \"take it\". \"I did\" almost to himself.",
+    "say": "And when they offer you the new placement, you take it. At least, that's what I did.",
+    "note": "A pause before \"take it\". \"At least, that's what I did\" almost to himself.",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_07",
-    "say": "I thought the next one would be different. It's not, it's-",
+    "say": "I thought the next one... would be different. It's not. It's a-",
     "note": "Cut off mid-word, as if the line went dead. Do not finish the word.",
     "group": "Diner, call 2"
    },
@@ -4606,114 +4606,114 @@ window.VOICE_LINES = [
   "lines": [
    {
     "file": "Diner_Call1_01",
-    "say": "ألو؟ هل هذا هو المطعم؟ المطعم الذي عند الزاوية؟",
+    "say": "ألو؟ هـ- هل هذا هو المطعم؟ المطعم الذي عند الزاوية، أليس كذلك؟ استمعوا إليّ. بانتباهٍ شديد.",
     "note": "Someone picked up. Unsure he has the right number.",
-    "ref": "Hello? Is this the diner? The one on the corner?",
+    "ref": "Hello? Is- is this the diner? The one on the corner, right? Listen to me. Very carefully.",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_01M",
-    "say": "أجيبوا... حسناً، لا أحد هنا. لا بأس، سأختصر.",
-    "note": "Nobody picked up: this plays on the answering machine instead of 01. A sigh before \"Okay\".",
-    "ref": "Pick up. ...Okay. Nobody's there. Fine. I'll keep it short.",
+    "say": "هيا، هيا. أجيبوا، أجيبوا، أجيبوا. ...حسناً. آمل فقط ألّا يكون هناك أحدٌ فعلاً.",
+    "note": "Nobody picked up: this plays on the answering machine instead of 01. A sigh before \"Fine\".",
+    "ref": "Come on, come on. Pick up, pick up, pick up. ...Fine. I just hope no one's actually there.",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_02",
-    "say": "أنتم الفريق الجديد. لا تقولوا شيئاً. أعلم أنكم كذلك.",
+    "say": "أنتم الفريق الجديد، أليس كذلك؟ في الواقع، لا. لا تقولوا شيئاً. أعلم أنكم كذلك.",
     "note": "Quietly. He thinks the line might be listened to.",
-    "ref": "You're the new crew. Don't say anything. I know you are.",
+    "ref": "You are the new crew, right? Actually, no. Don't say anything. I know you are.",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_03",
-    "say": "لقد عملتُ هناك. قبلكم. المطبخ نفسه، ومكبّر الصوت نفسه.",
-    "note": "A small, tired laugh on \"same speaker\".",
-    "ref": "I worked there. Before you. Same kitchen, same speaker.",
+    "say": "كنتُ ضمن الفريق القديم. عملنا هناك قبلكم مباشرةً. المطبخ المتجمّد نفسه. والتشويش نفسه في ذلك المكبّر اللعين.",
+    "note": "A small, tired laugh on \"same static on that damn speaker\".",
+    "ref": "I was part of the old one. We worked there right before you. That same freezing kitchen. Same static on that damn speaker.",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_04",
-    "say": "مضت ثلاثة أيام. لا يزال الأمر يبدو طبيعياً، أليس كذلك؟ طبيعياً في معظمه؟",
+    "say": "إذاً مضى عليكم، كم، ثلاثة أيام؟ لا يزال الأمر يبدو طبيعياً، أليس كذلك؟ أم ينبغي أن أقول... طبيعياً في معظمه؟",
     "note": "Light on the first question, careful on \"mostly\".",
-    "ref": "Three days in. It still feels normal, right? Mostly normal?",
+    "ref": "So you're, what, three days in? It still feels normal, right? Or should I say... mostly normal?",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_05",
-    "say": "أَسْدوا لي معروفاً غداً. راقبوا الزبائن حين يغادرون.",
+    "say": "اسمعوا، أَسْدوا لي معروفاً غداً. حين توشك النوبة على الانتهاء، راقبوا الزبائن وهم يغادرون. راقبوهم عن كثب.",
     "note": "The important line. Slow and clear.",
-    "ref": "Do me a favour tomorrow. Watch the customers when they leave.",
+    "ref": "Look, just do me a favour tomorrow. When the shift is ending, watch the customers when they leave. Watch them closely.",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_06",
-    "say": "راقبوا فحسب. لا تقولوا شيئاً عن ذلك. ليس بصوتٍ عالٍ.",
+    "say": "راقبوا فحسب، حسناً؟ لا تتحدثوا عن الأمر. وبالتأكيد ليس بصوتٍ عالٍ. إنهم يسمعونكم.",
     "note": "Almost a whisper by the end.",
-    "ref": "Just watch. Don't say anything about it. Not out loud.",
+    "ref": "Just watch, okay? Do not talk about it. Definitely not out loud. They can hear you.",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call1_07",
-    "say": "سأتصل مجدداً. ...عليّ أن أذهب.",
+    "say": "اسمعوا، ليس لديّ الكثير من الوقت. سأتصل بكم مجدداً. عليّ أن أذهب الآن. أرجوكم ابقَوا متيقّظين.",
     "note": "Suddenly in a hurry. Then the line clicks off (the game adds the click).",
-    "ref": "I'll call again. ...I have to go.",
+    "ref": "Look, I don't have much time. I'll call you again. I have to go now. Please stay alert.",
     "group": "Diner, call 1"
    },
    {
     "file": "Diner_Call2_01",
-    "say": "إنه أنا مجدداً. لا تتكلموا. استمعوا فحسب.",
+    "say": "مهلاً، إنه... إنه أنا. اسمعوا، أبقوا أفواهكم مغلقةً من فضلكم. حسناً؟ استمعوا فحسب.",
     "note": "Someone picked up. No greeting this time.",
-    "ref": "It's me again. Don't talk. Just listen.",
+    "ref": "Hey, it's... it's me. Look, just keep your mouth shut, please. Okay? Just listen.",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_01M",
-    "say": "إنه أنا. لا تجيبون على الهاتف. ...هذا ذكيّ في الواقع.",
+    "say": "هيا، هيا. إنه أنا. لا تجيبون على الهاتف؟ انتظروا. في الواقع... هذا ذكيّ.",
     "note": "Nobody picked up: plays instead of 01. Relieved on the last part.",
-    "ref": "It's me. You're not picking up. ...That's smart, actually.",
+    "ref": "Come on, come on. It's me. You're not picking up? Wait. Actually... that's smart.",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_02",
-    "say": "اليوم. هل توقفوا جميعاً؟ هل نظروا إليكم جميعاً؟",
+    "say": "اسمعوا، أنا أعلم. لا بد أن ذلك حدث اليوم، أليس كذلك؟ هل توقفوا جميعاً فجأة؟ هل حدّقوا فيكم جميعاً؟",
     "note": "Already knows the answer.",
-    "ref": "Today. Did they all stop? Did they all look at you?",
+    "ref": "Look, I know. Probably happened today, didn't it? Did they all just stop? Did they all stare at you?",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_03",
-    "say": "نعم. فعلوا ذلك معنا أيضاً.",
+    "say": "أعلم، أعلم. تباً. لقد حدث ذلك معنا أيضاً.",
     "note": "Flat. A memory he does not like.",
-    "ref": "Yeah. They did that to us too.",
+    "ref": "I know, I know. Shit. It happened to us too.",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_04",
-    "say": "أنتم لا تتخيّلون الأمر. أحتاج أن تعلموا ذلك.",
+    "say": "أحتاج فقط أن تعلموا أنكم لا تفقدون صوابكم. أنتم لا تتخيّلون الأمر.",
     "note": "Warm. The one kind thing he says.",
-    "ref": "You're not imagining it. I need you to know that.",
+    "ref": "I just need you to know that you're not going insane. You're not imagining stuff.",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_05",
-    "say": "بقي يومان. أنهوا العمل. ولا تعطوهم أي سبب.",
+    "say": "أرجوكم، اخفضوا رؤوسكم، وأدّوا العمل، وسجّلوا انصرافكم. هذا كل ما في الأمر. لكن مهما فعلتم، لا تعطوهم أي ذريعةٍ لإخراجكم من الصالة.",
     "note": "Firm, like advice from an older brother.",
-    "ref": "Two days left. Finish the job. Don't give them a reason.",
+    "ref": "Please, keep your head down, do the work, and clock out. That's all there is. But whatever you do, do not give them an excuse to pull you off the floor.",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_06",
-    "say": "حين يعرضون عليكم التعيين التالي... اقبلوه. أنا فعلت.",
-    "note": "A pause before \"take it\". \"I did\" almost to himself.",
-    "ref": "When they offer you the next placement... take it. I did.",
+    "say": "وحين يعرضون عليكم التعيين الجديد، اقبلوه. على الأقل، هذا ما فعلتُه أنا.",
+    "note": "A pause before \"take it\". \"At least, that's what I did\" almost to himself.",
+    "ref": "And when they offer you the new placement, you take it. At least, that's what I did.",
     "group": "Diner, call 2"
    },
    {
     "file": "Diner_Call2_07",
-    "say": "ظننتُ أن التعيين التالي سيكون مختلفاً. لكنه ليس كذلك، إنـ-",
+    "say": "ظننتُ أن التعيين التالي... سيكون مختلفاً. لكنه ليس كذلك. إنهـ-",
     "note": "Cut off mid-word, as if the line went dead. Do not finish the word.",
-    "ref": "I thought the next one would be different. It's not, it's-",
+    "ref": "I thought the next one... would be different. It's not. It's a-",
     "group": "Diner, call 2"
    },
    {
