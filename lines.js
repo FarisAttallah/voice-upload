@@ -3927,7 +3927,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_2b",
-    "say": "مش إشي كبير. بس خلّوهم بعاد عن ساعة الدوام.",
+    "say": "مش إشي كبير. بس خلّوهم بعاد عن جهاز البصمة.",
     "note": "Visit 2. Flat.",
     "ref": "Nothin' major. Just keep 'em off that clock.",
     "group": "Review scenes",
@@ -4019,7 +4019,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Start_C1",
-    "say": "يلا يا شباب. البوابات مسكّرة وساعة الدوام شغّالة. ورجوني همّتكم.",
+    "say": "يلا يا شباب. البوابات مسكّرة وجهاز البصمة شغّال. ورجوني همّتكم.",
     "note": "The screen adds the night number in front.",
     "ref": "Alright, y'all. Gates are locked, clock's runnin'. Let's get after it.",
     "group": "Start"
@@ -4047,7 +4047,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Rise_03",
-    "say": "هيهم جايين. ابعدوهم عن ساعة الدوام، هاد كل الشغل.",
+    "say": "هيهم جايين. ابعدوهم عن جهاز البصمة، هاد كل الشغل.",
     "note": "Dry.",
     "ref": "Here they come now. Keep 'em off that clock, that's the job.",
     "group": "Rise"
@@ -4061,14 +4061,14 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_ClockIn_01",
-    "say": "يا خسارة. واحد سجّل دوام هسا. هاد بينخصم من حساب الليلة.",
+    "say": "يا خسارة. واحد بصّم هسا. هاد بينخصم من حساب الليلة.",
     "note": "The night's first one. The screen shows the pay going down.",
     "ref": "Aw, shoot. One just clocked in. Comes right out of tonight's pay.",
     "group": "Clock in"
    },
    {
     "file": "Graveyard_ClockIn_02",
-    "say": "كمان واحد سجّل دوام. عم بنخسر مصاري يا شباب.",
+    "say": "كمان واحد بصّم. عم بنخسر مصاري يا شباب.",
     "note": "Never the night's first.",
     "ref": "Another one on the clock. We're bleedin' pay here, y'all.",
     "group": "Clock in"
@@ -4208,7 +4208,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Night7_Start",
-    "say": "ساعة الدوام مسكّرة الليلة. فش إشي هون يروحوله غيركم يا شباب.",
+    "say": "جهاز البصمة مطفّي الليلة. فش إشي هون يروحوله غيركم يا شباب.",
     "note": "Night 7, at dusk. Plain, like a schedule change.",
     "ref": "Clock's shut tonight. Nothin' out here to aim for but y'all.",
     "group": "Night 7"
