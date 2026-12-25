@@ -3194,12 +3194,12 @@ window.VOICE_LINES = [
  {
   "key": "security-manager-ar",
   "name": "The Security Manager (Arabic)",
-  "who": "Arabic recording (Modern Standard Arabic / Fus'ha) for Lockwell Security's handler, with the English lines underneath for reference. Saves separately without overwriting the English recordings.",
+  "who": "Spoken Riyadh / Najdi Arabic recording for Lockwell Security's handler (flat, conversational, fed-up tone — subtext over literal wording), with the English lines underneath for reference. Saves separately without overwriting the English recordings.",
   "folder": "SecurityManager_Arabic",
   "lines": [
    {
     "file": "Security_TimeUp_Fail_01",
-    "say": "التقرير ناقص، لذا فالعميل يريد إعادة اليوم بأكمله من جديد.",
+    "say": "التقرير ناقص، فالعميل يبينا نعيد اليوم كله من أول وجديد.",
     "note": "After the debrief, a required item was not handed in, so the same day starts over.",
     "ref": "Report's short, so the client wants the whole damn day again.",
     "group": "A failed review (cutscene)",
@@ -3207,7 +3207,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_Gather",
-    "say": "الجميع إلى الشاحنة، من فضلكم. لن يستغرق هذا طويلاً.",
+    "say": "الكل عند الفان، لو سمحتوا. ما بنطوّل.",
     "note": "Every visit, word for word (one recording, used each time): as you reach your spot.",
     "ref": "Everyone to the van, please. This won't take long.",
     "group": "Review scenes",
@@ -3215,7 +3215,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_1a",
-    "say": "مساء الخير يا فريق. ملخصٌ سريع منّي. صدرت نتائج المراجعة الأولى.",
+    "say": "مساء الخير يا جماعة. كلام سريع بس. نتيجة المراجعة الأولى طلعت.",
     "note": "Visit 1 (evening of day 2). You got out of your car and lean on the crew's van.",
     "ref": "Evening, team. Quick debrief from me. Review one is in.",
     "group": "Review scenes",
@@ -3223,7 +3223,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_1b",
-    "say": "لقد نجحتم. أريدكم هنا غداً. عملٌ جيد.",
+    "say": "عدّيتوا. أبيكم هنا بكرة. يعطيكم العافية.",
     "note": "Visit 1. Reading it off your phone. Your way.",
     "ref": "You passed. I want you back tomorrow. Good job.",
     "group": "Review scenes",
@@ -3231,7 +3231,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_1c",
-    "say": "المكان نفسه غداً، سيكونون قد أصلحوا بعض الأشياء. تصبحون على خير يا رفاق.",
+    "say": "نفس المكان بكرة، بيكونون عدّلوا كم شغلة. تصبحون على خير يا شباب.",
     "note": "Visit 1. Leaving. A wave.",
     "ref": "Same place tomorrow, they'll have fixed some stuff. Night, guys.",
     "group": "Review scenes",
@@ -3239,7 +3239,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_2a",
-    "say": "المراجعة الثانية. الأرقام جيدة، لكنكم تُضبطون أكثر من اللازم بكثير.",
+    "say": "المراجعة الثانية. الأرقام زينة، بس قاعدين تنمسكون واجد.",
     "note": "Visit 2 (evening of day 4). Reading off your phone. You are already sitting in the open back of the crew's van when they come back; nobody saw you arrive.",
     "ref": "Review two. Numbers are fine, but you're getting caught way too much.",
     "group": "Review scenes",
@@ -3247,7 +3247,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_2b",
-    "say": "أبقوا الخطاب معكم، حسناً؟",
+    "say": "خلّوا الخطاب معكم دايم، طيب؟",
     "note": "Visit 2.",
     "ref": "Keep your letter on you, okay?",
     "group": "Review scenes",
@@ -3255,7 +3255,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_2c",
-    "say": "حسناً، لديّ اجتماعٌ آخر.",
+    "say": "طيب، عندي اجتماع ثاني الحين.",
     "note": "Visit 2. You shut the van's doors, then walk off reading your phone, past the guard at the yard door, into the client's building.",
     "ref": "Right, I've got another meeting.",
     "group": "Review scenes",
@@ -3263,7 +3263,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_3a",
-    "say": "المراجعة النهائية. نجحتم. أحسنتم حقاً، تباً. جميعكم. عملٌ في غاية المهنية.",
+    "say": "المراجعة الأخيرة. عدّيتوا. والله كفو عليكم كلكم. شغل محترفين.",
     "note": "Visit 3 (evening of day 6, the placement passed). You come out of the depot's yard door: you were inside all day.",
     "ref": "Final review. Passed. Goddamn well done. Everybody. Very professional.",
     "group": "Review scenes",
@@ -3271,7 +3271,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_3b",
-    "say": "سأرسل هذه الصور إلى الأعلى.",
+    "say": "برفع هالصور فوق.",
     "note": "Visit 3.",
     "ref": "I'm sending these photos up.",
     "group": "Review scenes",
@@ -3279,7 +3279,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_3d",
-    "say": "العميل يتذمّر من جهازٍ لوحي مفقود. وكأنني أهتمّ أصلاً.",
+    "say": "العميل قاعد يتحلطم على تابلت ضايع. أصلاً ما همّني.",
     "note": "Visit 3, after the photos line. Flat. You don't care and you don't ask the crew anything.",
     "ref": "Client's whining about a missing tablet. Like I give a shit.",
     "group": "Review scenes",
@@ -3287,7 +3287,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_3c",
-    "say": "عملٌ ممتاز. سآخذ الكاميرا.",
+    "say": "ما قصّرتوا. بآخذ الكاميرا.",
     "note": "Visit 3. The last line of the placement. You pick up the crew's camera from the van and walk back into the building with it.",
     "ref": "Job well done. I'll get the camera.",
     "group": "Review scenes",
@@ -3295,7 +3295,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_F_a",
-    "say": "نعم. المراجعة لم تنجح.",
+    "say": "إيه. المراجعة ما عدّت.",
     "note": "After the gather line. Flat.",
     "ref": "Yeah. The review didn't pass.",
     "group": "Review scenes",
@@ -3303,7 +3303,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_F_b",
-    "say": "لذا سيحصل أحدكم على عدسة. أنا لا أضع القواعد.",
+    "say": "يعني واحد منكم بياخذ عدسة. مو أنا اللي حطّيت هالقوانين.",
     "note": "Tired.",
     "ref": "So one of you gets a lens. I don't make the rules.",
     "group": "Review scenes",
@@ -3311,7 +3311,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_F_pick",
-    "say": "الهاتف يقول إنه أنت. هيا، اصعد إلى الشاحنة.",
+    "say": "الجوال يقول أنت. يلا، اركب الفان.",
     "note": "Reading the phone, then opening the back doors.",
     "ref": "Phone says it's you. Come on, get in the van.",
     "group": "Review scenes",
@@ -3319,7 +3319,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_F_pick_again",
-    "say": "الهاتف يقول إنه أنت مجدداً. أنت تعرف الإجراء.",
+    "say": "الجوال يقول أنت مرة ثانية. خلاص عارف الوضع.",
     "note": "A repeat pick (the second and third lens).",
     "ref": "Phone says it's you again. You know the drill.",
     "group": "Review scenes",
@@ -3327,7 +3327,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_F_retry",
-    "say": "العميل يسمح لكم بإعادتها. اذهبوا واحصلوا على بعض النوم.",
+    "say": "العميل سمح لكم تعيدونها. روحوا ناموا.",
     "note": "At the van, to everyone, once the chosen player is out.",
     "ref": "The client's letting you redo it. Go get some sleep.",
     "group": "Review scenes",
@@ -3335,315 +3335,315 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Hello",
-    "say": "اختبار اللاسلكي. معكم مشرفكم الميداني. سأراقبكم. بمهنية.",
+    "say": "اللاسلكي شغّال؟ أنا المسؤول عنكم. وبكون أتابعكم... بشكل مهني طبعاً.",
     "note": "Day 1, before the first greeting.",
     "ref": "Radio check. This is your handler. I'll be watching. Professionally.",
     "group": "Hello"
    },
    {
     "file": "Security_Practice_Start",
-    "say": "جولةٌ تدريبية أولاً. القبض عليكم مجاني اليوم. اليوم فقط.",
+    "say": "أول شي تجربة. لو انمسكتوا اليوم عادي، ما عليها شي. اليوم بس.",
     "note": "Day 0, the practice break-in starts (a catch costs nothing in the practice).",
     "ref": "Practice run first. Getting caught is free today. Only today.",
     "group": "Practice"
    },
    {
     "file": "Security_Practice_End",
-    "say": "مقبولٌ بما يكفي. من الآن فصاعداً، القبض عليكم يكلّفكم مخالفة. أيها الأوغاد.",
+    "say": "يمشي الحال. من الحين وطالع، اللي ينمسك تحسب عليه مخالفة. يا خبل.",
     "note": "Day 0, the practice is done.",
     "ref": "Clean enough. From now on, getting caught costs a strike. Bitch.",
     "group": "Practice"
    },
    {
     "file": "Security_Start_C1",
-    "say": "أنتم مجدداً. حسناً يا فريق، الموجز على اللوحة. اقرؤوه مرتين، ثلاثاً، كم مرةً... أنا أمزح فحسب، أيها الحمقى.",
+    "say": "أنتم مرة ثانية؟ طيب يا جماعة، الشغل على اللوحة. اقروه مرتين، ثلاث، عشر... أمزح أمزح، يا دلوخ.",
     "note": "Day 1.",
     "ref": "It's you guys again. Alright team, the brief is on the board. Read it twice, thrice, how many times... I'm just kidding, you goddamn idiots.",
     "group": "Start"
    },
    {
     "file": "Security_Start_K1",
-    "say": "صباح الخير. الموجز على اللوحة. المبنى نفسه. مشاكل جديدة. أكره وظيفتي.",
+    "say": "صباح الخير. الشغل على اللوحة. نفس المبنى، ومشاكل جديدة. والله كاره هالشغلة.",
     "note": "",
     "ref": "Morning. Brief on the board. Same building. New problems. I hate my job.",
     "group": "Start"
    },
    {
     "file": "Security_Start_S1",
-    "say": "صباح الخير. أبقوا أجهزة اللاسلكي مفتوحةً طوال اليوم، من فضلكم.",
+    "say": "صباح الخير. خلّوا اللاسلكي شغّال طول اليوم، لو سمحتوا.",
     "note": "",
     "ref": "Morning. Radios on all day today, please.",
     "group": "Start"
    },
    {
     "file": "Security_Fixed_01",
-    "say": "العميل أصلح ما أبلغتم عنه. هذا يعني أن العمل يؤتي ثماره.",
+    "say": "العميل عدّل اللي بلّغتوا عنه. يعني الشغل ماشي صح.",
     "note": "",
     "ref": "The client fixed what you reported. That's the job working.",
     "group": "Fixed"
    },
    {
     "file": "Security_Fixed_02",
-    "say": "لقد سدّوا بضع ثغراتٍ كنتم تدخلون منها. التفاصيل على اللوحة.",
+    "say": "سكّروا كم مدخل كنتوا تدخلون منه. كل شي مكتوب على اللوحة.",
     "note": "",
     "ref": "They've patched a couple of your ways in. It's on the board.",
     "group": "Fixed"
    },
    {
     "file": "Security_Strike_01",
-    "say": "تمّ إيقاف أحد المختبِرين. أظهِر الخطاب. هذه مخالفة.",
+    "say": "واحد منكم توقّف. ورّه الخطاب. هذي مخالفة.",
     "note": "",
     "ref": "A tester has been stopped. Show the letter. That's a strike.",
     "group": "Strike"
    },
    {
     "file": "Security_Strike_02",
-    "say": "آه، تباً. تمّ القبض على أحدكم. اخرج ببطء، وابتسم للحارس.",
+    "say": "يا ليل... واحد منكم انمسك. اطلع على مهلك، وابتسم للحارس.",
     "note": "",
     "ref": "Ah, shit. Someone's been caught. Walk out slow, smile at the guard.",
     "group": "Strike"
    },
    {
     "file": "Security_Restart_01",
-    "say": "المخالفة الأخيرة. العميل أنهى الاختبار. نعيد من جديد.",
+    "say": "هذي آخر مخالفة. العميل وقّف الاختبار. بنعيد من جديد.",
     "note": "The last strike: the day starts over.",
     "ref": "Last strike. The client has ended the test. We go again.",
     "group": "Restart"
    },
    {
     "file": "Security_Alert_01",
-    "say": "تمّ رفع حالة التأهب في الموقع. خفّفوا سرعتكم. تظاهروا بأنكم من المكان.",
+    "say": "الموقع مشدّد الحين. هدّوا، وامشوا كأنكم من أهل المكان.",
     "note": "",
     "ref": "Site alert is up. Slow down. Look like you belong.",
     "group": "Alert"
    },
    {
     "file": "Security_Lockdown_01",
-    "say": "إغلاقٌ كامل. الأبواب موصدة. لم يعد هناك أي زائرٍ الآن.",
+    "say": "قفلوا الموقع. الأبواب تسكّرت. محد يقدر يمشيها كزائر الحين.",
     "note": "",
     "ref": "Lockdown. The doors are shut. Nobody is a visitor now.",
     "group": "Lockdown"
    },
    {
     "file": "Security_End_C1",
-    "say": "انتهى الوقت. الجميع إلى الشاحنة. أحضروا. الأدلّة.",
+    "say": "خلص الوقت. الكل يرجع للفان. وجيبوا. معكم. الأدلة.",
     "note": "",
     "ref": "That's time. Everybody back to the van. Bring. The. Proof.",
     "group": "End"
    },
    {
     "file": "Security_End_K1",
-    "say": "انتهى الوقت. اخرجوا من هناك.",
+    "say": "خلص الوقت. اطلعوا من هناك.",
     "note": "",
     "ref": "Time. Get out of there.",
     "group": "End"
    },
    {
     "file": "Security_End_S1",
-    "say": "انتهى الوقت. عودوا الآن، جميعكم.",
+    "say": "خلص الوقت. يلا ارجعوا الحين، كلكم.",
     "note": "",
     "ref": "That's time. Come on back now, all of you.",
     "group": "End"
    },
    {
     "file": "Security_Early_01",
-    "say": "همم. عدتم جميعاً مبكراً. حسناً.",
+    "say": "أوه... راجعين بدري اليوم؟ طيب، زين.",
     "note": "Your way.",
     "ref": "Huh. You're all back early. Okay.",
     "group": "Early"
    },
    {
     "file": "Security_Debrief_Good_01",
-    "say": "تقريرٌ نظيف. العميل دفع. ولم يبدُ سعيداً بذلك.",
+    "say": "تقرير نظيف. العميل دفع، بس باين ما كان مبسوط أبد.",
     "note": "The screen shows the money.",
     "ref": "Clean report. The client paid. They didn't look happy about it.",
     "group": "Debrief"
    },
    {
     "file": "Security_Promise_Missed",
-    "say": "وعدتم بهدفٍ إضافي، وأخفقتم فيه. العميل دوّن ذلك. يا لك من أحمق.",
+    "say": "وعدتوا بشغلة زيادة وما جبتوها، والعميل سجّلها عليكم. وش هالدلاخة.",
     "note": "A promised stretch finding was not done.",
     "ref": "You promised a stretch, and missed it. The client wrote that down. You dumb motherfucker.",
     "group": "Promise"
    },
    {
     "file": "Security_Remark_C1",
-    "say": "كم مرةً يجب أن أقولها، تصوّرونه وتتركونه مكانه.",
+    "say": "كم مرة أقول لكم، تصوّرونه وتخلّونه بمكانه.",
     "note": "Days 1-2.",
     "ref": "How many times, you photograph it, you leave it there.",
     "group": "Remark"
    },
    {
     "file": "Security_Remark_K4",
-    "say": "مكتوبٌ هنا أن الموظفين الجالسين خارج النطاق. لا تصوّروهم.",
+    "say": "مكتوب هنا إن الموظفين اللي جالسين خارج النطاق. لا تصوّرونهم.",
     "note": "Days 3-4, read off the clipboard like any other rule. Never say who seated staff are.",
     "ref": "Says here seated staff are out of scope. Don't photograph them.",
     "group": "Remark"
    },
    {
     "file": "Security_Remark_S1",
-    "say": "الجميع تحت المراقبة. لا بد لأحدهم أن يتولّى المراقبة.",
+    "say": "الناس تحسب محد درى عنهم، بس كل شي مكشوف.",
     "note": "Days 5-6. Almost to yourself.",
     "ref": "Everyone gets watched. Someone has to do the watching.",
     "group": "Remark"
    },
    {
     "file": "Security_CutIn_Back",
-    "say": "...فقلتُ له، أصلح طابعتك السخيفة بنفسك. على كل حال. واصلوا التحرك.",
+    "say": "...فقلت له صلح طابعتك بنفسك وفكّني. المهم، كمّلوا شغلكم.",
     "note": "You come back on the radio mid-story, as if nothing happened (someone else was on your channel for a minute; you never knew). Start in the middle of a rant.",
     "ref": "...so I said, fix your own damn printer. Anyway. Keep moving.",
     "group": "Cut in"
    },
    {
     "file": "Security_PhotoReminder",
-    "say": "ما زلتُ لم أستلم صورة المطعم. اقرؤوا تلك القائمة، تباً.",
+    "say": "للحين ما جتني صورة المطعم. اقروا هالقائمة ياخي.",
     "note": "Once, when time is running low and nobody has taken the photo of the diner across the alley.",
     "ref": "I still don't have the diner photo. Read the goddamn list.",
     "group": "Photo reminder"
    },
    {
     "file": "Security_NewReview_01",
-    "say": "مراجعةٌ جديدة تبدأ اليوم.",
+    "say": "فيه مراجعة جديدة تبدأ اليوم.",
     "note": "Screen shows the review number, target and deadline.",
     "ref": "New review from today.",
     "group": "New review"
    },
    {
     "file": "Security_ReviewDay_01",
-    "say": "يوم المراجعة. سيُقرَأ تقريركم الليلة. وستُقرَؤون أنتم أيضاً.",
+    "say": "اليوم يوم المراجعة. تقريركم بينقري الليلة... وأنتم بعد.",
     "note": "",
     "ref": "Review day. Your report gets read tonight. So do you.",
     "group": "Review day"
    },
    {
     "file": "Security_LastDay_02",
-    "say": "حسناً، اليوم الأخير في هذا الموقع.",
+    "say": "طيب، آخر يوم لنا بهالموقع.",
     "note": "Your way.",
     "ref": "Okay, last day on this site.",
     "group": "Last day"
    },
    {
     "file": "Security_LastDay_04",
-    "say": "الحصّة المطلوبة مستحقّةٌ الليلة. أرجوكم لا تجعلوني أكتب ذلك التقرير.",
+    "say": "المطلوب يتسلّم الليلة. تكفون لا تخلّوني أكتب هالتقرير.",
     "note": "",
     "ref": "The quota is due tonight. Please don't make me write that report.",
     "group": "Last day"
    },
    {
     "file": "Security_Behind_02",
-    "say": "أنتم متأخرون عن الجدول. يُرجى أن تسبقوا الجدول. سأقدّر ذلك كثيراً حقاً.",
+    "say": "أنتم متأخرين عن الوقت. يا ليت تسبقون الوقت، بكون شاكر لكم كثير يعني.",
     "note": "",
     "ref": "You are behind schedule. Please be ahead of schedule. I'd sure appreciate that very much.",
     "group": "Behind"
    },
    {
     "file": "Security_Behind_05",
-    "say": "أحدكم لا يتوقف عن الوقوع في قبضتهم. أنت تعرف نفسك جيداً.",
+    "say": "فيه واحد منكم كل شوي ينمسك. وأنت داري إن الكلام عليك.",
     "note": "",
     "ref": "One of you keeps getting caught. You know who you are.",
     "group": "Behind"
    },
    {
     "file": "Security_NewThing_01",
-    "say": "إجراءٌ جديد، سارٍ من اليوم. التفاصيل في المذكّرة.",
+    "say": "فيه إجراء جديد يبدأ من اليوم. التفاصيل كلها بالمذكرة.",
     "note": "",
     "ref": "New procedure, effective today. Details are in your memo.",
     "group": "New thing"
    },
    {
     "file": "Security_NewThing_02",
-    "say": "أضاف العميل إجراءً آخر. إنه في المذكّرة.",
+    "say": "العميل زاد إجراء ثاني. بتلقونه بالمذكرة.",
     "note": "",
     "ref": "The client's added another procedure. It's in the memo.",
     "group": "New thing"
    },
    {
     "file": "Security_EventToday_02",
-    "say": "انتبهوا. الموقع لديه خططٌ اليوم. ولم يخبرونا. أولئك الأوغاد.",
+    "say": "انتبهوا، الموقع عندهم شي اليوم وما علمونا. ناس ما تستحي.",
     "note": "",
     "ref": "Heads up. The site has plans today. They didn't tell us. Them motherfuckers.",
     "group": "Event today"
    },
    {
     "file": "Security_FireDrill",
-    "say": "تدريب إخلاءٍ للحريق. الجميع إلى الخارج. قفوا مع الموظفين وتظاهروا بالملل.",
+    "say": "تجربة إخلاء حريق. الكل يطلع برّا. وقفوا مع الموظفين وسوّوا نفسكم طفشانين.",
     "note": "Everyone in the building walks to the car park for a short while.",
     "ref": "Fire drill. Everyone outside. Stand with the staff and look bored.",
     "group": "Fire drill"
    },
    {
     "file": "Security_VipVisit",
-    "say": "هناك شخصيةٌ مهمّة هنا، لذا كل الحرّاس في الواجهة الأمامية.",
+    "say": "فيه واحد مهم جاي، فكل الحراس واقفين قدّام.",
     "note": "Every guard walks the front of the building for a while, so the back is unwatched.",
     "ref": "Some VIP's here, so the guards are all out front.",
     "group": "Vip visit"
    },
    {
     "file": "Security_PowerCut",
-    "say": "تباً! انقطعت الكهرباء. الكاميرات معطّلة. ولوحات الأرقام أيضاً معطّلة. تحرّكوا!",
+    "say": "يا ليل، الكهربا طفت! الكاميرات طافية، وحتى أقفال الأرقام طافية. تحركوا يلا!",
     "note": "Cameras and keypads are dead for a short while.",
     "ref": "God damn it. Power's down. Cameras are down. So are the fucking keypads. Move!",
     "group": "Power cut"
    },
    {
     "file": "Security_Lens_S1_in",
-    "say": "اجلس هناك. أرجِع رأسك إلى الباب.",
+    "say": "اقعد هناك. ورجّع راسك على الباب.",
     "note": "The first lens, in the van.",
     "ref": "Sit there. Head back against the door.",
     "group": "Lens"
    },
    {
     "file": "Security_Lens_hold",
-    "say": "اثبُتْ، تباً لك. إن تحرّكت، ستدخل مائلة.",
+    "say": "اثبت ياخي. لو تحركت بتدخل مايلة.",
     "note": "Then the click. Every lens reuses this take.",
     "ref": "Hold still, god damn it. If you move, it goes in crooked.",
     "group": "Lens"
    },
    {
     "file": "Security_Lens_fight",
-    "say": "توقف عن مقاومتي. ستتلف التسنين.",
+    "say": "لا تقاومني. بتخرب سنّتها.",
     "note": "Only if the player pulls away during the hold.",
     "ref": "Quit fighting me. You're gonna cross-thread it.",
     "group": "Lens"
    },
    {
     "file": "Security_Lens_still",
-    "say": "شكراً لك.",
+    "say": "شكراً.",
     "note": "Only if the player keeps still for two seconds.",
     "ref": "Thank you.",
     "group": "Lens"
    },
    {
     "file": "Security_Lens_done",
-    "say": "ها قد انتهينا. اضغط بهذه عليها حتى يتوقف.",
+    "say": "خلاص. اضغط بهذي عليها لين يوقف.",
     "note": "You hand them a napkin. Every lens.",
     "ref": "There. Press that on it till it stops.",
     "group": "Lens"
    },
    {
     "file": "Security_Lens_out",
-    "say": "حسناً، انزل. عليّ أن أنظّف هذا.",
+    "say": "يلا انزل. لازم أنظّف هنا.",
     "note": "Every lens.",
     "ref": "Alright, get out. I've got to clean this.",
     "group": "Lens"
    },
    {
     "file": "Security_Lens_S2_in",
-    "say": "اجلس. العين الأخرى هذه المرة.",
+    "say": "اقعد. العين الثانية هالمرة.",
     "note": "The second lens.",
     "ref": "Sit down. Other eye this time.",
     "group": "Lens"
    },
    {
     "file": "Security_Lens_S3_in",
-    "say": "اجلس. هذه المرة سأشغّلها.",
+    "say": "اقعد. هالمرة بشغّلها.",
     "note": "The third lens: its red light.",
     "ref": "Sit. This time I'm switching it on.",
     "group": "Lens"
    },
    {
     "file": "Security_Lens_S3_done",
-    "say": "إنها تسجّل الآن. لا تغطّها.",
+    "say": "الحين صارت تسجّل. لا تغطّيها.",
     "note": "The third lens, after the done line.",
     "ref": "It's recording now. Don't cover it.",
     "group": "Lens"
