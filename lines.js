@@ -5932,7 +5932,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Office_Demo_CaughtSeat",
-    "say": "ألو؟ طلعت تجيب قهوة؟",
+    "say": "ألو؟ طلعت تجيب مقاضي البيت؟",
     "note": "His question to one of the crew got no answer in time. Dry, a little fed up.",
     "ref": "Hello? Did you pop out to get eggs and cheese?",
     "group": "Catching the crew"
