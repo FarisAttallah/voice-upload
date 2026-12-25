@@ -3279,7 +3279,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Visit_3d",
-    "say": "العميل قاعد يتحلطم على تابلت ضايع. أصلاً ما همّني.",
+    "say": "العميل قاعد يشتكي على تابلت ضايع. مدري عنه.",
     "note": "Visit 3, after the photos line. Flat. You don't care and you don't ask the crew anything.",
     "ref": "Client's whining about a missing tablet. Like I give a shit.",
     "group": "Review scenes",
@@ -3342,7 +3342,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Practice_Start",
-    "say": "أول شي تجربة. لو انمسكتوا اليوم عادي، ما عليها شي. اليوم بس.",
+    "say": "أول جولة تجربة. لو انمسكتوا اليوم عادي، ما عليها شي.",
     "note": "Day 0, the practice break-in starts (a catch costs nothing in the practice).",
     "ref": "Practice run first. Getting caught is free today. Only today.",
     "group": "Practice"
@@ -3416,13 +3416,6 @@ window.VOICE_LINES = [
     "note": "",
     "ref": "Site alert is up. Slow down. Look like you belong.",
     "group": "Alert"
-   },
-   {
-    "file": "Security_Lockdown_01",
-    "say": "قفلوا الموقع. الأبواب تسكّرت. محد يقدر يمشيها كزائر الحين.",
-    "note": "",
-    "ref": "Lockdown. The doors are shut. Nobody is a visitor now.",
-    "group": "Lockdown"
    },
    {
     "file": "Security_End_C1",
@@ -3563,13 +3556,6 @@ window.VOICE_LINES = [
     "note": "",
     "ref": "Heads up. The site has plans today. They didn't tell us. Them motherfuckers.",
     "group": "Event today"
-   },
-   {
-    "file": "Security_FireDrill",
-    "say": "تجربة إخلاء حريق. الكل يطلع برّا. وقفوا مع الموظفين وسوّوا نفسكم طفشانين.",
-    "note": "Everyone in the building walks to the car park for a short while.",
-    "ref": "Fire drill. Everyone outside. Stand with the staff and look bored.",
-    "group": "Fire drill"
    },
    {
     "file": "Security_VipVisit",
