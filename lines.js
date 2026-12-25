@@ -3951,7 +3951,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_3b",
-    "say": "وكمان هاد كان آخر تعيين بقائمتكم.",
+    "say": "وهيك بتكونوا خلّصتوا آخر تعيين بقائمتكم.",
     "note": "Visit 3. As good news.",
     "ref": "That was the last placement on y'all's list, too.",
     "group": "Review scenes",
