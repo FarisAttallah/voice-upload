@@ -3376,20 +3376,6 @@ window.VOICE_LINES = [
     "group": "Start"
    },
    {
-    "file": "Security_Fixed_01",
-    "say": "العميل عدّل اللي بلّغتوا عنه. يعني الشغل ماشي صح.",
-    "note": "",
-    "ref": "The client fixed what you reported. That's the job working.",
-    "group": "Fixed"
-   },
-   {
-    "file": "Security_Fixed_02",
-    "say": "سكّروا كم مدخل كنتوا تدخلون منه. كل شي مكتوب على اللوحة.",
-    "note": "",
-    "ref": "They've patched a couple of your ways in. It's on the board.",
-    "group": "Fixed"
-   },
-   {
     "file": "Security_Strike_01",
     "say": "واحد منكم توقّف. ورّه الخطاب. هذي مخالفة.",
     "note": "",
@@ -3409,13 +3395,6 @@ window.VOICE_LINES = [
     "note": "The last strike: the day starts over.",
     "ref": "Last strike. The client has ended the test. We go again.",
     "group": "Restart"
-   },
-   {
-    "file": "Security_Alert_01",
-    "say": "الموقع مشدّد الحين. هدّوا، وامشوا كأنكم من أهل المكان.",
-    "note": "",
-    "ref": "Site alert is up. Slow down. Look like you belong.",
-    "group": "Alert"
    },
    {
     "file": "Security_End_C1",
@@ -3451,13 +3430,6 @@ window.VOICE_LINES = [
     "note": "The screen shows the money.",
     "ref": "Clean report. The client paid. They didn't look happy about it.",
     "group": "Debrief"
-   },
-   {
-    "file": "Security_Promise_Missed",
-    "say": "وعدتوا بشغلة زيادة وما جبتوها، والعميل سجّلها عليكم. وش هالدلاخة.",
-    "note": "A promised stretch finding was not done.",
-    "ref": "You promised a stretch, and missed it. The client wrote that down. You dumb motherfucker.",
-    "group": "Promise"
    },
    {
     "file": "Security_Remark_C1",
@@ -3549,27 +3521,6 @@ window.VOICE_LINES = [
     "note": "",
     "ref": "The client's added another procedure. It's in the memo.",
     "group": "New thing"
-   },
-   {
-    "file": "Security_EventToday_02",
-    "say": "انتبهوا، الموقع عندهم شي اليوم وما علمونا. ناس ما تستحي.",
-    "note": "",
-    "ref": "Heads up. The site has plans today. They didn't tell us. Them motherfuckers.",
-    "group": "Event today"
-   },
-   {
-    "file": "Security_VipVisit",
-    "say": "فيه واحد مهم جاي، فكل الحراس واقفين قدّام.",
-    "note": "Every guard walks the front of the building for a while, so the back is unwatched.",
-    "ref": "Some VIP's here, so the guards are all out front.",
-    "group": "Vip visit"
-   },
-   {
-    "file": "Security_PowerCut",
-    "say": "يا ليل، الكهربا طفت! الكاميرات طافية، وحتى أقفال الأرقام طافية. تحركوا يلا!",
-    "note": "Cameras and keypads are dead for a short while.",
-    "ref": "God damn it. Power's down. Cameras are down. So are the fucking keypads. Move!",
-    "group": "Power cut"
    },
    {
     "file": "Security_Lens_S1_in",
