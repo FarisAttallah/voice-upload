@@ -3901,7 +3901,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_2a",
-    "say": "التقييم التاني تمام، بس في كم ملاحظة عالحفر.",
+    "say": "التقييم التاني تمام، بس في كم ملاحظة عالدفن.",
     "note": "Visit 2 (dawn after night 4). Tired. You came up the path from among the stones, not from the gate, and on the way you stopped at one stone and rubbed its number with your thumb.",
     "ref": "Second review. Numbers look fine. Got a couple notes on the diggin'.",
     "group": "Review scenes",
@@ -3909,7 +3909,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_2b",
-    "say": "كلها شغلات بسيطة والمهم تبعّدوهم عن جهاز البصمة.",
+    "say": "كلها ملاحظات بسيطة والمهم تبعّدوهم عن جهاز البصمة.",
     "note": "Visit 2. Flat.",
     "ref": "Nothin' major. Just keep 'em off that clock.",
     "group": "Review scenes",
@@ -3949,7 +3949,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_F_a",
-    "say": "صباح الخير، بصراحة التقييم ما زبط.",
+    "say": "صباح الخير، بصراحة التقييم ما مشي.",
     "note": "Any failed review. Quiet, not angry.",
     "ref": "Mornin'. Not gonna sugarcoat it, y'all. Review didn't pass.",
     "group": "Review scenes",
@@ -3957,7 +3957,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_F_b",
-    "say": "بنعيد هالليلتين على نفس القطع من أول وجديد.",
+    "say": "بنعيد هالليلتين على نفس الأماكن من أول وجديد.",
     "note": "Any failed review.",
     "ref": "We're runnin' those two nights back. Same plots, right from the top.",
     "group": "Review scenes",
@@ -4008,7 +4008,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Start_K1",
-    "say": "مسا الخير. شوفوا كشف الليلة عالسجل.",
+    "say": "مسا الخير. شوفوا جدول الليلة عالسجل.",
     "note": "The screen adds the night number in front.",
     "ref": "Evenin', y'all. Roster's on the register. Give it a look, alright?",
     "group": "Start"
@@ -4071,7 +4071,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_End_C1",
-    "say": "طلع الفجر، حلو الحكي. رجّعوا الكريكات مكانها.",
+    "say": "طلع الفجر، حلو الحكي. رجّعوا المجارف مكانها.",
     "note": "",
     "ref": "And there's dawn. Good deal, y'all. Shovels back on the rack.",
     "group": "End"
@@ -4113,7 +4113,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Remark_S1",
-    "say": "الكل بالأخير بينزل اسمه بالكشف، وأنا تقبّلت الموضوع.",
+    "say": "الكل بالأخير بينزل اسمه بالجدول، وأنا تقبّلت الموضوع.",
     "note": "Forced cheer. Almost to yourself.",
     "ref": "Well, everybody winds up on that roster eventually. Made my peace with it.",
     "group": "Remark"
@@ -4162,7 +4162,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Behind_05",
-    "say": "بدون ما أحكي أسامي، في واحد راجع بالكريك على مهله.",
+    "say": "بدون ما أحكي أسامي، في واحد راجع بالمجرفة على مهله.",
     "note": "Dry.",
     "ref": "Not namin' names, now. But somebody's walkin' that shovel back real slow.",
     "group": "Behind"
