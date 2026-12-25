@@ -63,6 +63,7 @@ button.quiet { border-color: var(--rule); }
 .dot { width: 10px; height: 10px; border-radius: 50%; background: currentColor; flex: none; }
 .banner { border: 2px solid var(--warn); background: var(--warn-soft); padding: 12px 14px; font-size: 15px; }
 .banner b { font-family: var(--display); letter-spacing: .04em; }
+.banner.subset { border-color: var(--ink); background: var(--sheet); display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 
 /* Home: one row per voice */
 .voices { display: grid; gap: 10px; }
@@ -184,7 +185,7 @@ kbd { font: 600 12px/1 var(--display); border: 1px solid var(--rule); padding: 2
 </div>
 
 <script src="config.js?v=ff94e5d983"></script>
-<script src="lines.js?v=04535011d1"></script>
+<script src="lines.js?v=427d9d7279"></script>
 <script>
 "use strict";
 const ACTORS = window.VOICE_LINES || [];
@@ -296,15 +297,34 @@ function play(url) {
 }
 
 /* ---------- State ---------- */
-const state = { actor: null, takes: new Map(), filter: "all", status: "", busy: new Set() };
+const state = { actor: null, visibleLines: [], subset: false, takes: new Map(), filter: "all", status: "", busy: new Set() };
 const blobCache = new Map(); // file@version -> object URL
 
 /* ---------- Pages ---------- */
+function parseHash() {
+  const raw = decodeURIComponent(location.hash.slice(1));
+  if (!raw) return { key: "", only: null };
+  let key = raw, onlyStr = "";
+  const q = raw.indexOf("?");
+  if (q >= 0) {
+    key = raw.slice(0, q);
+    const params = new URLSearchParams(raw.slice(q + 1));
+    onlyStr = params.get("lines") || params.get("only") || "";
+  } else {
+    const s = raw.indexOf("/");
+    if (s >= 0) {
+      key = raw.slice(0, s);
+      onlyStr = raw.slice(s + 1);
+    }
+  }
+  const only = onlyStr ? onlyStr.split(",").map((x) => x.trim()).filter(Boolean) : null;
+  return { key, only: only && only.length ? only : null };
+}
 function route() {
-  const key = decodeURIComponent(location.hash.slice(1));
+  const { key, only } = parseHash();
   const actor = ACTORS.find((a) => a.key === key);
   if (player) player.pause();
-  if (actor) showActor(actor); else showHome();
+  if (actor) showActor(actor, only); else showHome();
   window.scrollTo(0, 0);
 }
 window.addEventListener("hashchange", route);
@@ -340,17 +360,35 @@ function showHome() {
   }
 }
 
-function showActor(a) {
+function showActor(a, only) {
   state.actor = a;
   state.takes = new Map();
   state.status = CONNECTED ? "Loading what you've saved…" : "";
+  let lines = a.lines;
+  let subset = false;
+  if (only && only.length) {
+    const byLower = new Map(a.lines.map((l) => [l.file.toLowerCase(), l]));
+    const picked = [];
+    const seen = new Set();
+    for (const id of only) {
+      const m = byLower.get(id.toLowerCase());
+      if (m && !seen.has(m.file)) { picked.push(m); seen.add(m.file); }
+    }
+    if (picked.length) { lines = picked; subset = true; }
+  }
+  state.visibleLines = lines;
+  state.subset = subset;
+  state.filter = "all";
   document.title = a.name.replace(/^The /, "") + " · Voice desk";
   const groups = [];
-  for (const l of a.lines) {
+  for (const l of lines) {
     let g = groups[groups.length - 1];
     if (!g || g.name !== l.group) groups.push(g = { name: l.group, lines: [], cutscene: !!l.cutscene });
     g.lines.push(l);
   }
+  const subsetBanner = subset
+    ? `<div class="banner subset"><span><b>Selected lines only</b> — showing ${lines.length} ${lines.length === 1 ? "line" : "lines"} requested for recording.</span><a class="btn" href="#${esc(a.key)}">Show all ${a.lines.length} lines</a></div>`
+    : "";
   $("app").innerHTML = `
     <header class="page">
       <div class="letterhead"><a href="#">← All voices</a><span>Brightside Staffing · Voice recording</span></div>
@@ -358,17 +396,18 @@ function showActor(a) {
       <p class="sub">${esc(a.who)}</p>
     </header>
     ${banner()}
+    ${subsetBanner}
     <section class="progress" aria-live="polite">
       <div class="nums"><b id="pCount"></b><span id="pTime"></span></div>
       <div class="bar"><i id="pBar"></i></div>
       <p class="msg" id="pMsg"></p>
     </section>
     <div class="actions">
-      <button class="primary" id="session" type="button"><span class="dot" style="color:var(--red)"></span>Record the lines in order</button>
+      <button class="primary" id="session" type="button"><span class="dot" style="color:var(--red)"></span>Record ${lines.length === 1 ? "this line" : "the lines in order"}</button>
       <label class="btn" for="bulk">Upload files</label>
       <input id="bulk" type="file" accept="audio/*,.wav,.mp3,.m4a,.ogg,.aac,.flac,.webm" multiple hidden>
     </div>
-    <div class="drop" id="drop">Already recorded your lines? Name each file like the line, for example <b class="file">${esc(a.lines[0].file)}.wav</b>, then drop them all here (or press Upload files). Each one finds its own line.</div>
+    <div class="drop" id="drop">Already recorded your lines? Name each file like the line, for example <b class="file">${esc(lines[0].file)}.wav</b>, then drop them all here (or press Upload files). Each one finds its own line.</div>
     <div class="results" id="results" aria-live="polite"></div>
     <details class="how">
       <summary>How to get a good recording</summary>
@@ -380,7 +419,7 @@ function showActor(a) {
         <li>Headphones help you hear the playback clearly. Turn off music and fans.</li>
       </ul>
     </details>
-    <div class="filters" role="group" aria-label="Show">
+    <div class="filters" role="group" aria-label="Show"${subset && lines.length === 1 ? " hidden" : ""}>
       <button type="button" data-f="all">All</button><button type="button" data-f="todo">Still to do</button><button type="button" data-f="saved">Saved</button>
     </div>
     <div id="lines">${groups.map((g) => `
@@ -392,8 +431,8 @@ function showActor(a) {
       <p class="empty" id="noneLeft" hidden>Nothing here.</p>
     </div>
     <footer>Lines and directions come from your recording script. Each saved take replaces the one before it.</footer>`;
-  for (const l of a.lines) renderLine(l);
-  $("session").onclick = () => openBooth(a.lines.filter((l) => !state.takes.has(l.file)), "session");
+  for (const l of lines) renderLine(l);
+  $("session").onclick = () => openBooth(lines.filter((l) => !state.takes.has(l.file)), lines.length === 1 ? "single" : "session");
   $("bulk").onchange = (e) => { bulkUpload([...e.target.files]); e.target.value = ""; };
   document.querySelectorAll(".filters button").forEach((b) => b.onclick = () => { state.filter = b.dataset.f; applyFilter(); });
   const drop = $("drop");
@@ -413,22 +452,22 @@ async function refreshTakes() {
     state.takes = t;
     state.status = "";
   } catch (e) { state.status = e.message; }
-  for (const l of a.lines) renderLine(l);
+  for (const l of state.visibleLines) renderLine(l);
   applyFilter();
 }
 
 function updateProgress() {
-  const a = state.actor;
-  const saved = a.lines.filter((l) => state.takes.has(l.file));
+  const lines = state.visibleLines;
+  const saved = lines.filter((l) => state.takes.has(l.file));
   const secs = saved.reduce((s, l) => s + secsOf(state.takes.get(l.file).size), 0);
-  $("pCount").textContent = `${saved.length} of ${a.lines.length} lines saved`;
+  $("pCount").textContent = `${saved.length} of ${lines.length} ${lines.length === 1 ? "line" : "lines"} saved`;
   $("pTime").textContent = saved.length ? `${Math.floor(secs / 60)} min ${Math.round(secs % 60)} s recorded` : "";
-  $("pBar").style.width = (saved.length / a.lines.length * 100) + "%";
+  $("pBar").style.width = (saved.length / lines.length * 100) + "%";
   const m = $("pMsg");
-  m.textContent = state.status || (saved.length === a.lines.length ? "Every line is saved. Thank you!" : "");
-  m.className = "msg " + (state.status && state.status !== "Loading what you've saved…" ? "bad" : saved.length === a.lines.length ? "good" : "");
-  $("session").lastChild.textContent = saved.length ? "Record the rest in order" : "Record the lines in order";
-  $("session").disabled = saved.length === a.lines.length;
+  m.textContent = state.status || (saved.length === lines.length ? (lines.length === 1 ? "Line saved. Thank you!" : "Every line is saved. Thank you!") : "");
+  m.className = "msg " + (state.status && state.status !== "Loading what you've saved…" ? "bad" : saved.length === lines.length ? "good" : "");
+  $("session").lastChild.textContent = lines.length === 1 ? "Record this line" : (saved.length ? "Record the rest in order" : "Record the lines in order");
+  $("session").disabled = saved.length === lines.length;
 }
 
 function applyFilter() {
