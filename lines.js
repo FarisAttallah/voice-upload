@@ -3668,7 +3668,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_F_b",
-    "say": "We'll run those two nights back. Same plots, right from the top.",
+    "say": "We're runnin' those two nights back. Same plots, right from the top.",
     "note": "Any failed review.",
     "group": "Review scenes",
     "cutscene": true
@@ -3688,7 +3688,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Practice_Start",
-    "say": "Warm-up round first. Just one late arrival, nice and easy.",
+    "say": "Warm-up round first, folks. Just one late arrival, nice and easy.",
     "note": "Night 0, the practice starts (one late arrival: knock down, carry, bury).",
     "group": "Practice"
    },
@@ -3730,7 +3730,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Rise_03",
-    "say": "Here they come. Keep 'em off the clock, that's the job.",
+    "say": "Here they come now. Keep 'em off that clock, that's the job.",
     "note": "Dry.",
     "group": "Rise"
    },
@@ -3802,7 +3802,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Remark_S1",
-    "say": "Everybody lands on the roster eventually. I've made my peace with it.",
+    "say": "Well, everybody winds up on that roster eventually. Made my peace with it.",
     "note": "Forced cheer. Almost to yourself.",
     "group": "Remark"
    },
@@ -3856,7 +3856,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_NewThing_03",
-    "say": "Memo's posted up. Give it a full read before the first section.",
+    "say": "Memo's posted up, y'all. Give it a good read before that first section.",
     "note": "",
     "group": "New thing"
    },
@@ -3874,7 +3874,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Night7_Fall",
-    "say": "That's one completed. Appreciate everything you did out here.",
+    "say": "Well, that's one completed. Sure appreciate everything you did out here.",
     "note": "A player goes down; the lamp post's screen shows their staff number. Sincere.",
     "group": "Night 7"
    },
@@ -3977,7 +3977,7 @@ window.VOICE_LINES = [
     "file": "Graveyard_Visit_F_b",
     "say": "سنعيد هاتين الليلتين مجدداً. القبور نفسها، من البداية.",
     "note": "Any failed review.",
-    "ref": "We'll run those two nights back. Same plots, right from the top.",
+    "ref": "We're runnin' those two nights back. Same plots, right from the top.",
     "group": "Review scenes",
     "cutscene": true
    },
@@ -4000,7 +4000,7 @@ window.VOICE_LINES = [
     "file": "Graveyard_Practice_Start",
     "say": "جولة إحماء أولاً. متأخّرٌ واحد فقط، بهدوء وبساطة.",
     "note": "Night 0, the practice starts (one late arrival: knock down, carry, bury).",
-    "ref": "Warm-up round first. Just one late arrival, nice and easy.",
+    "ref": "Warm-up round first, folks. Just one late arrival, nice and easy.",
     "group": "Practice"
    },
    {
@@ -4049,7 +4049,7 @@ window.VOICE_LINES = [
     "file": "Graveyard_Rise_03",
     "say": "ها هم قادمون. أبعدوهم عن ساعة الدوام، هذه هي المهمة كلها.",
     "note": "Dry.",
-    "ref": "Here they come. Keep 'em off the clock, that's the job.",
+    "ref": "Here they come now. Keep 'em off that clock, that's the job.",
     "group": "Rise"
    },
    {
@@ -4133,7 +4133,7 @@ window.VOICE_LINES = [
     "file": "Graveyard_Remark_S1",
     "say": "الجميع ينتهي بهم المطاف في السجل في النهاية. لقد تصالحتُ مع الأمر.",
     "note": "Forced cheer. Almost to yourself.",
-    "ref": "Everybody lands on the roster eventually. I've made my peace with it.",
+    "ref": "Well, everybody winds up on that roster eventually. Made my peace with it.",
     "group": "Remark"
    },
    {
@@ -4196,7 +4196,7 @@ window.VOICE_LINES = [
     "file": "Graveyard_NewThing_03",
     "say": "المذكرة معلّقة. اقرؤوها كاملةً قبل القسم الأول.",
     "note": "",
-    "ref": "Memo's posted up. Give it a full read before the first section.",
+    "ref": "Memo's posted up, y'all. Give it a good read before that first section.",
     "group": "New thing"
    },
    {
@@ -4217,7 +4217,7 @@ window.VOICE_LINES = [
     "file": "Graveyard_Night7_Fall",
     "say": "هذا واحدٌ قد اكتمل. شكراً على كلّ شيء، بصدق.",
     "note": "A player goes down; the lamp post's screen shows their staff number. Sincere.",
-    "ref": "That's one completed. Appreciate everything you did out here.",
+    "ref": "Well, that's one completed. Sure appreciate everything you did out here.",
     "group": "Night 7"
    },
    {
