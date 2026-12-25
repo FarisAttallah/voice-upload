@@ -4243,6 +4243,345 @@ window.VOICE_LINES = [
   ]
  },
  {
+  "key": "callcentre-manager-ar",
+  "name": "The Call Centre Team Leader (Arabic)",
+  "who": "Arabic recording (Modern Standard Arabic / Fus'ha) for the call centre's team leader, up in his glass booth over the floor, with the English lines underneath for reference. Saves separately without overwriting the English recordings.",
+  "folder": "CallCentreManager_Arabic",
+  "lines": [
+   {
+    "file": "CallCentre_Visit_Gather",
+    "say": "دقيقتان من فضلكم جميعاً. تفضّلوا بنزع السمّاعات.",
+    "note": "Every review evening, failed included: one take, played every time, word for word.",
+    "ref": "Two minutes, everyone. Kindly take your headsets off.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_1a",
+    "say": "حسناً، إذن. نتيجة تقييمكم الأول وصلت.",
+    "note": "Evening 2.",
+    "ref": "Okay, so. Your first review has come back.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_1b",
+    "say": "لقد نجحتم. الإدارة العامة استمعت إلى بعض مكالماتكم. جيدٌ جداً.",
+    "note": "Evening 2.",
+    "ref": "You have passed. Head office listened to some of your calls. Very good.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_1c",
+    "say": "بالطريقة نفسها غداً، من فضلكم. أيّ شيءٍ آخر، أخبروني. ...لا؟ تصبحون على خير.",
+    "note": "Evening 2, leaving.",
+    "ref": "Same way tomorrow, please. Anything else, tell me. ...No? Good night.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_2a",
+    "say": "التقييم الثاني. ...ناجح.",
+    "note": "Evening 4. He touches his headset first and waits a beat, as if listening; leave a short silence before you speak.",
+    "ref": "Review two. ...Passed.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_2b",
+    "say": "مدة مكالماتكم جيدة. لا توجد شكاوى مسجّلة على هذا الفريق.",
+    "note": "Evening 4.",
+    "ref": "Your handle times are fine. No complaints on file about this team.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_2c",
+    "say": "سأعود إليكم بخصوص الأهداف. تصبحون على خير.",
+    "note": "Evening 4, leaving.",
+    "ref": "I will revert on the targets. Good night.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_3a",
+    "say": "التقييم الأخير. دقيقةً واحدة، يجب أن أتحقّق.",
+    "note": "Evening 6.",
+    "ref": "Final review. One minute, I have to check.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_3b",
+    "say": "ناجح. المجلّد يقول «استمرار». تهانينا لكم جميعاً.",
+    "note": "Evening 6. A line rings behind him; he does not turn round.",
+    "ref": "Passed. The binder says continue. Congratulations, everyone.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_3b_Alt",
+    "say": "ناجح. المجلّد يقول «مكتمل». تهانينا لكم جميعاً.",
+    "note": "Optional. Spare, for the park. Record it; the owner picks it only once the ending is decided. Same delivery as 3b.",
+    "ref": "Passed. The binder says complete. Congratulations, everyone.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_3c",
+    "say": "ملفّكم يصعد إلى الطابق العلوي الليلة.",
+    "note": "Evening 6.",
+    "ref": "Your file goes upstairs tonight.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_3d",
+    "say": "أيّ شيءٍ آخر، أخبروني.",
+    "note": "Evening 6, at the mezzanine door. He leaves before anyone can answer.",
+    "ref": "Anything else, tell me.",
+    "group": "Review scenes",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_F_a",
+    "say": "التقييم لم ينجح. راجعتُ المجلّد مرّتين.",
+    "note": "Failed review, at the foot of the booth stair.",
+    "ref": "The review has not passed. I checked the binder two times.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_F_pick",
+    "say": "اصعد إلى الكابينة، من فضلك.",
+    "note": "To the picked player, their screen amber.",
+    "ref": "Come up to the booth, please.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_F_pick_again",
+    "say": "اصعد مرةً أخرى، من فضلك.",
+    "note": "A repeat pick.",
+    "ref": "Come up again, please.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_F_b",
+    "say": "تفضّل بالجلوس هنا. أسند رأسك إلى الزجاج، من فضلك.",
+    "note": "In the booth.",
+    "ref": "Kindly sit here. Head back against the glass, please.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Fail_Tape",
+    "say": "شكراً لانتظارك. يُرجى البقاء على الخط.",
+    "note": "In the headset: his younger recording. Flat, like a recorded phone message.",
+    "ref": "Thank you for holding. Kindly stay on the line.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Fail_Ext",
+    "say": "تمّ تخصيص الرقم الداخلي.",
+    "note": "In the headset, after the click: the same tape voice.",
+    "ref": "Extension assigned.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_F_done",
+    "say": "حسناً. يمكنك النزول الآن.",
+    "note": "Lifting the headset off.",
+    "ref": "Okay. You can go down now.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Review_F_d",
+    "say": "غداً سنعيد التقييم. أراكم الساعة التاسعة.",
+    "note": "Leaving.",
+    "ref": "Tomorrow we will redo the review. See you at nine.",
+    "group": "A failed review (cutscene)",
+    "cutscene": true
+   },
+   {
+    "file": "CallCentre_Hello",
+    "say": "صباح الخير جميعاً. أنا قائد فريقكم. أيّ استفسار، تجدونني فوق في الكابينة.",
+    "note": "Day 1, first.",
+    "ref": "Morning, everyone. I'm your team leader. Any doubt, I'm up in the booth.",
+    "group": "Hello"
+   },
+   {
+    "file": "CallCentre_Practice_Start",
+    "say": "أول مكالمةٍ للتدريب. المتّصل واحدٌ منّا.",
+    "note": "Practice.",
+    "ref": "First call is a practice. The caller is one of ours.",
+    "group": "Practice"
+   },
+   {
+    "file": "CallCentre_Practice_End",
+    "say": "حسناً، انتهى التدريب. الخطوط الحقيقية تُفتح الساعة التاسعة.",
+    "note": "Practice.",
+    "ref": "Okay, practice is done. The real lines open at nine.",
+    "group": "Practice"
+   },
+   {
+    "file": "CallCentre_Start_C1",
+    "say": "صباح الخير. تفضّلوا بارتداء السمّاعات، الخطوط تُفتح بعد دقيقةٍ واحدة.",
+    "note": "Mornings, days 1-2.",
+    "ref": "Good morning. Kindly put your headsets on, lines open in one minute.",
+    "group": "Start"
+   },
+   {
+    "file": "CallCentre_Start_K1",
+    "say": "صباح الخير. المكالمات تنتظر من الآن، فارتدوا السمّاعات، من فضلكم.",
+    "note": "Mornings, days 3-4. The screen adds the day number in front.",
+    "ref": "Morning. Calls are already waiting, so headsets on, please.",
+    "group": "Start"
+   },
+   {
+    "file": "CallCentre_Start_S1",
+    "say": "صباح الخير. الخطوط مفتوحة، رجاءً قوموا باللازم.",
+    "note": "Mornings, days 5-6. The screen adds the day number in front.",
+    "ref": "Good morning. Lines are open, please do the needful.",
+    "group": "Start"
+   },
+   {
+    "file": "CallCentre_End_C2",
+    "say": "وهكذا أُغلقت الخطوط. شكراً لاتصالكم... عفواً. شكراً لكم جميعاً.",
+    "note": "Shift end, days 1-2. A habit: he thanks them like callers, then corrects himself.",
+    "ref": "That's the lines closed. Thank you for calling... sorry. Thank you, everyone.",
+    "group": "End"
+   },
+   {
+    "file": "CallCentre_End_K2",
+    "say": "انتهى الوقت. المكالمات الفائتة تُسجَّل في السجلّ قبل أن تغادروا.",
+    "note": "Shift end, days 3-4.",
+    "ref": "Time. Missed calls go in the log before you leave.",
+    "group": "End"
+   },
+   {
+    "file": "CallCentre_End_S1",
+    "say": "أُغلقت الخطوط. رجاءً ابقوا على مكاتبكم حتى ننتهي من عدّ الحاضرين.",
+    "note": "Shift end, days 5-6.",
+    "ref": "Lines closed. Please stay at your desks until the floor is counted.",
+    "group": "End"
+   },
+   {
+    "file": "CallCentre_Remark_C2",
+    "say": "اللوحة تبدو جيدةً جداً هذا الصباح. شكراً لكم.",
+    "note": "Quiet moment, days 1-2.",
+    "ref": "The board is looking very good this morning. Thank you.",
+    "group": "Remark"
+   },
+   {
+    "file": "CallCentre_Remark_K1",
+    "say": "عندما تنتهون من أيّ مجلّد، أعيدوه إلى الطاولة الوسطى.",
+    "note": "Quiet moment, days 3-4.",
+    "ref": "When you finish with a binder, put it back on the island.",
+    "group": "Remark"
+   },
+   {
+    "file": "CallCentre_Remark_S1",
+    "say": "اقرؤوا السطر كاملاً قبل الختم، من فضلكم. عليّ أن أوقّع كلّ واحدٍ منها.",
+    "note": "Quiet moment, days 5-6.",
+    "ref": "Read the whole line before stamping, please. I have to sign each one.",
+    "group": "Remark"
+   },
+   {
+    "file": "CallCentre_NewReview_01",
+    "say": "يبدأ تقييمٌ جديد اليوم. الهدف مكتوبٌ على اللوحة.",
+    "note": "A review starts. The board shows the review number, target and deadline.",
+    "ref": "A new review starts today. The target is up on the board.",
+    "group": "New review"
+   },
+   {
+    "file": "CallCentre_ReviewDay_01",
+    "say": "اليوم يوم التقييم. الإدارة العامة ستستمع إلى بعض المكالمات الليلة.",
+    "note": "Review day.",
+    "ref": "Today is review day. Head office will listen to some calls tonight.",
+    "group": "Review day"
+   },
+   {
+    "file": "CallCentre_Behind_02",
+    "say": "نحن متأخرون قليلاً. ردّوا على التي ترنّ أولاً، من فضلكم.",
+    "note": "Behind target.",
+    "ref": "We are a little behind. Pick up the ringing ones first, please.",
+    "group": "Behind"
+   },
+   {
+    "file": "CallCentre_Behind_05",
+    "say": "مكالماتٌ كثيرة تنقطع قبل أن يردّ أحد. ردّوا أولاً، ثم اذهبوا إلى المجلّد.",
+    "note": "Behind target.",
+    "ref": "Too many calls are ringing out. Answer first, then go for the binder.",
+    "group": "Behind"
+   },
+   {
+    "file": "CallCentre_LastDay_03",
+    "say": "آخر يوم. كلّ الملفات يجب أن تُنجَز اليوم نفسه.",
+    "note": "Day 6.",
+    "ref": "Last day. All the files have to be done today itself.",
+    "group": "Last day"
+   },
+   {
+    "file": "CallCentre_LastDay_04",
+    "say": "الملفات فقط اليوم. قوموا باللازم، وأحضروا إليّ ما خُتم «مكتمل».",
+    "note": "Day 6.",
+    "ref": "Files only today. Do the needful, and bring the COMPLETE ones to me.",
+    "group": "Last day"
+   },
+   {
+    "file": "CallCentre_NewThing_01",
+    "say": "مكالماتٌ جديدة من اليوم. مجلّدها على الطاولة الوسطى.",
+    "note": "A new kind of call.",
+    "ref": "New calls from today. Their binder is on the island.",
+    "group": "New thing"
+   },
+   {
+    "file": "CallCentre_NewThing_03",
+    "say": "في كلّ مجلّدٍ ورقةٌ جديدة هذا الصباح. رموز الأمس لن تعمل.",
+    "note": "The morning refresh.",
+    "ref": "Every binder has a new sheet this morning. Yesterday's codes won't work.",
+    "group": "New thing"
+   },
+   {
+    "file": "CallCentre_Edition_01",
+    "say": "وصلت ورقة الملفات الحمراء. النسخ القديمة في السلّة، من فضلكم.",
+    "note": "Day 6, the midday refresh.",
+    "ref": "Red files sheet has come. Old copies in the bin, please.",
+    "group": "Edition"
+   },
+   {
+    "file": "CallCentre_Doorway",
+    "say": "من هنا، تفضّل. انتبه للدرجة.",
+    "note": "Evening 5, the yard hut's doorway, to the diner manager (one man).",
+    "ref": "This way, please. Mind the step.",
+    "group": "Doorway"
+   },
+   {
+    "file": "CallCentre_Whisper_01",
+    "say": "متّصلٌ ينتظر.",
+    "note": "Stage 3, at most once an evening, in quiet, never in a shift.",
+    "ref": "Caller waiting.",
+    "group": "Whisper"
+   },
+   {
+    "file": "CallCentre_Whisper_02",
+    "say": "يُرجى الانتظار.",
+    "note": "Stage 3, at most once an evening, in quiet, never in a shift.",
+    "ref": "Kindly hold.",
+    "group": "Whisper"
+   }
+  ],
+  "pull": false,
+  "lang": "ar",
+  "dir": "rtl"
+ },
+ {
   "key": "caller",
   "name": "The Caller (Ziad)",
   "who": "Ziad, a former temp who rang the crew at every placement and now sits in their pod at the call centre.",
