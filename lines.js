@@ -5815,201 +5815,201 @@ window.VOICE_LINES = [
  {
   "key": "office-client-ar",
   "name": "The Office Client: Mr. Malaeb (Arabic)",
-  "who": "Arabic recording (Modern Standard Arabic / Fus'ha) for Mr. Malaeb (the client at TaMorgan Group), with the English lines underneath for reference. Saves separately without overwriting the English recordings.",
+  "who": "Spoken Damascene Syrian (شامي دمشقي) Arabic for Mr. Malaeb (the client at TaMorgan Group): busy, slightly impatient businessman, polite on the surface with dry sarcasm when annoyed. English lines underneath for reference. Saves separately without overwriting the English recordings.",
   "folder": "OfficeClient_Arabic",
   "lines": [
    {
     "file": "Office_Demo_Greet",
-    "say": "حسناً، دعونا نرى. لديّ اجتماعٌ آخر عند العاشرة.",
+    "say": "تمام، فرجوني شو عاملين لإنّو عندي اجتماع تاني عالعشرة.",
     "note": "Starting the demo, sitting down across the table. Busy, not rude.",
     "ref": "Okay, let's see it. I've got another meeting at ten.",
     "group": "Starting the demo"
    },
    {
     "file": "Office_Demo_Greet_2",
-    "say": "صباح الخير. هل يمكننا البدء؟ أنا مضغوطٌ بعض الشيء اليوم.",
+    "say": "صباح الخير، فينا نبلّش؟ وقتي ضيّق اليوم.",
     "note": "Starting the demo, another day.",
     "ref": "Morning. Can we start? I'm a bit pressed today.",
     "group": "Starting the demo"
    },
    {
     "file": "Office_Demo_Greet_3",
-    "say": "كما في الأمس. فلننطلق.",
+    "say": "متل مبارح، يلا نفوت بالموضوع.",
     "note": "Starting the demo, day 2 onward.",
     "ref": "Same as yesterday. Let's get going.",
     "group": "Starting the demo"
    },
    {
     "file": "Office_Demo_LogIn",
-    "say": "فلنسجّل الدخول.",
+    "say": "خلّينا نسجّل دخول.",
     "note": "His first click of the day, half to himself, eyes on the screen.",
     "ref": "Let's log in.",
     "group": "His clicks"
    },
    {
     "file": "Office_Demo_LogIn_2",
-    "say": "حسناً، تسجيل الدخول.",
+    "say": "طيب، عم سجّل دخول.",
     "note": "His first click of the day, another take.",
     "ref": "Okay, logging in.",
     "group": "His clicks"
    },
    {
     "file": "Office_Demo_LogIn_3",
-    "say": "تسجيل الدخول أولاً، على ما أفترض.",
+    "say": "المفروض نسجّل دخول بالأول.",
     "note": "His first click of the day, another take.",
     "ref": "Log in first, I suppose.",
     "group": "His clicks"
    },
    {
     "file": "Office_Demo_Report",
-    "say": "وماذا إن أردتُ تقريراً؟",
-    "note": "Asking the person sitting beside him.",
+    "say": "وإذا بدّي تقرير؟",
+    "note": "Asking the team during the demo.",
     "ref": "And if I want a report?",
     "group": "His clicks"
    },
    {
     "file": "Office_Demo_Report_2",
-    "say": "أرِني تقريراً.",
-    "note": "Asking the person sitting beside him.",
+    "say": "طلّعولي تقرير لشوف.",
+    "note": "Asking the team during the demo.",
     "ref": "Show me a report.",
     "group": "His clicks"
    },
    {
     "file": "Office_Demo_Report_3",
-    "say": "أين التقرير، إذاً؟",
-    "note": "Asking the person sitting beside him.",
+    "say": "وين التقرير لكان؟",
+    "note": "Asking the team during the demo.",
     "ref": "Where is the report, then?",
     "group": "His clicks"
    },
    {
     "file": "Office_Demo_Sync",
-    "say": "وهل يقوم بالمزامنة حقاً؟",
-    "note": "Trying the sync button, to the person beside him.",
+    "say": "وبيعمل مزامنة، مو هيك؟",
+    "note": "Trying the sync button, testing the claim.",
     "ref": "And it syncs, does it?",
     "group": "His clicks"
    },
    {
     "file": "Office_Demo_Sync_2",
-    "say": "فلنجرّب المزامنة.",
+    "say": "خلّينا نجرّب المزامنة.",
     "note": "Trying the sync button, half to himself.",
     "ref": "Let's try the sync.",
     "group": "His clicks"
    },
    {
     "file": "Office_Demo_Delete",
-    "say": "كيف أتخلّص من شيءٍ ما؟",
-    "note": "Looking for the delete button, to the person beside him.",
+    "say": "كيف الواحد بيمحي شغلة؟",
+    "note": "Looking for the delete button.",
     "ref": "How do I get rid of something?",
     "group": "His clicks"
    },
    {
     "file": "Office_Demo_Delete_2",
-    "say": "من أين أحذف الأشياء؟",
+    "say": "وين زرّ الحذف؟",
     "note": "Looking for the delete button.",
     "ref": "Where do I delete things?",
     "group": "His clicks"
    },
    {
     "file": "Office_Demo_Diagnostic",
-    "say": "آخر شيءٍ قبل أن أغادر، الفحص الكامل.",
+    "say": "آخر شي قبل ما أطلع بدّي شوف الفحص الشامل.",
     "note": "The last day only, near the end of the demo.",
     "ref": "Last thing before I go, the full diagnostic.",
     "group": "His clicks"
    },
    {
     "file": "Office_Demo_Lost",
-    "say": "هيا. هل هو بطيءٌ هكذا دائماً؟",
+    "say": "معقول دايماً هيك بطيء؟",
     "note": "The screen shows an error. Muttered at the screen.",
     "ref": "Come on. Is it always this slow?",
     "group": "The demo errors"
    },
    {
     "file": "Office_Demo_Lost_2",
-    "say": "إنه لا يعمل أبداً يا رجل.",
-    "note": "The screen shows an error. To the person beside him.",
+    "say": "يا أخي ما عم يشتغل بالمرة.",
+    "note": "The screen shows an error. Exasperated, never rude.",
     "ref": "It is never working, man.",
     "group": "The demo errors"
    },
    {
     "file": "Office_Demo_CaughtSeat",
-    "say": "مرحباً؟ هل خرجتَ لشراء البيض والجبن؟",
-    "note": "His question to one of the crew got no answer in 15 seconds. Dry, a little fed up.",
+    "say": "ألو؟ طلعت تجيب قهوة؟",
+    "note": "His question to one of the crew got no answer in time. Dry, a little fed up.",
     "ref": "Hello? Did you pop out to get eggs and cheese?",
     "group": "Catching the crew"
    },
    {
     "file": "Office_Demo_CaughtSeat_2",
-    "say": "هل أنا أتحدث إلى نفسي هنا؟",
-    "note": "His question got no answer in 15 seconds, another time.",
+    "say": "عم بحكي مع حالي أنا؟",
+    "note": "His question got no answer in time, another time.",
     "ref": "Am I talking to myself here?",
     "group": "Catching the crew"
    },
    {
     "file": "Office_Demo_CaughtQuestion",
-    "say": "همم. سأدوّن ذلك.",
+    "say": "هي رح سجّلها عندي.",
     "note": "His question got a wrong answer (said after \"Come on, that wasn't it.\"). Cool, noting it.",
     "ref": "Hm. I'll write that down.",
     "group": "Catching the crew"
    },
    {
     "file": "Office_Demo_CaughtQuestion_2",
-    "say": "حسناً. تمّ التدوين.",
+    "say": "طيب، سجّلتها.",
     "note": "His question got a wrong answer (said after \"Hm. I don't think so.\").",
     "ref": "Okay. Noted.",
     "group": "Catching the crew"
    },
    {
     "file": "Office_Demo_Right",
-    "say": "جيد.",
+    "say": "منيح.",
     "note": "A good answer to his question. Satisfied enough, moving on.",
     "ref": "Fine.",
     "group": "Endings"
    },
    {
     "file": "Office_Demo_Right_2",
-    "say": "جيد. التالي.",
+    "say": "تمام، اللي بعده.",
     "note": "A good answer to his question.",
     "ref": "Good. Next.",
     "group": "Endings"
    },
    {
     "file": "Office_Demo_Right_3",
-    "say": "حسناً، لا بأس.",
+    "say": "بيمشي الحال.",
     "note": "A good answer to his question.",
     "ref": "Alright, fine.",
     "group": "Endings"
    },
    {
     "file": "Office_Demo_WalkOut",
-    "say": "حسناً. لقد رأيتُ ما يكفي، شكراً لكم.",
+    "say": "أخدت فكرة كافية، شكراً إلكم.",
     "note": "The third thing he caught. He stands up to leave. Polite, done.",
     "ref": "Okay. I've seen enough, thank you.",
     "group": "Endings"
    },
    {
     "file": "Office_Demo_WalkOut_2",
-    "say": "سأتوقف عند هذا الحد.",
+    "say": "خلّينا نوقّف هون.",
     "note": "The third thing he caught. He stands up to leave.",
     "ref": "I'm going to stop there.",
     "group": "Endings"
    },
    {
     "file": "Office_Demo_Done",
-    "say": "هكذا انتهت قائمتي.",
+    "say": "خلصت كل النقط اللي عندي.",
     "note": "The demo went through. He stands up.",
     "ref": "That's my list done.",
     "group": "Endings"
    },
    {
     "file": "Office_Demo_Done_2",
-    "say": "جيد. هذا كل ما كنتُ أحتاجه.",
+    "say": "ممتاز، هاد اللي كان لازمني.",
     "note": "The demo went through. He stands up.",
     "ref": "Good. That's all I needed.",
     "group": "Endings"
    },
    {
     "file": "Office_Overtime_Six",
-    "say": "إنها السادسة. سأكتفي بما لديكم.",
+    "say": "صارت الستة، رح آخد الموجود عندكم.",
     "note": "6 PM: he stands up from the table and ends the day.",
     "ref": "It's six. I will take what you have.",
     "group": "Endings"
@@ -6017,14 +6017,14 @@ window.VOICE_LINES = [
    {
     "file": "Office_Demo_ThroatClear",
     "say": "(يتنحنح بهدوء)",
-    "note": "One short clear, not a cough, just before he looks round.",
+    "note": "One short clear, not a cough, just before he looks round or calls someone in.",
     "ref": "(clears his throat, quietly)",
     "group": "Before he looks round"
    },
    {
     "file": "Office_Demo_ThroatClear_2",
     "say": "(يتنحنح بهدوء)",
-    "note": "Another take.",
+    "note": "Another take, slightly different from the first.",
     "ref": "(clears his throat, quietly)",
     "group": "Before he looks round"
    }
