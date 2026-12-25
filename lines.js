@@ -3447,8 +3447,8 @@ window.VOICE_LINES = [
    },
    {
     "file": "Security_Remark_S1",
-    "say": "الناس تحسب محد درى عنهم، بس كل شي مكشوف.",
-    "note": "Days 5-6. Almost to yourself.",
+    "say": "كل اللي هنا مراقبين، لازم أحد يراقبهم.",
+    "note": "Actor's recorded Riyadh / Najdi take (verbatim). Days 5-6. Almost to yourself.",
     "ref": "Everyone gets watched. Someone has to do the watching.",
     "group": "Remark"
    },
