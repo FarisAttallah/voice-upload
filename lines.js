@@ -3865,24 +3865,6 @@ window.VOICE_LINES = [
     "say": "Somethin's fixin' to happen tonight, y'all. Check the register before it starts.",
     "note": "",
     "group": "Event today"
-   },
-   {
-    "file": "Graveyard_Night7_Start",
-    "say": "Clock's shut tonight. Nothin' out here to aim for but y'all.",
-    "note": "Night 7, at dusk. Plain, like a schedule change.",
-    "group": "Night 7"
-   },
-   {
-    "file": "Graveyard_Night7_Fall",
-    "say": "Well, that's one completed. Sure appreciate everything you did out here.",
-    "note": "A player goes down; the lamp post's screen shows their staff number. Sincere.",
-    "group": "Night 7"
-   },
-   {
-    "file": "Graveyard_Night7_Last",
-    "say": "And there's our last one standin'. Well done. He'll see you now.",
-    "note": "One player left: the night ends. \"He\" is the boss.",
-    "group": "Night 7"
    }
   ],
   "freshFrom": "2026-11-06T00:00:00Z"
@@ -3895,7 +3877,7 @@ window.VOICE_LINES = [
   "lines": [
    {
     "file": "Graveyard_Visit_1a",
-    "say": "صباح الخير. طلعت نتيجة أول تقييم وقلت أحكيلكم عالسريع قبل ما أروّح.",
+    "say": "صباح الخير. طلعت نتيجة أول تقييم.",
     "note": "Visit 1 (dawn after night 2). In person for the first time, coffee in one hand. You walk in through the main gate while the ones still standing walk out past you; you never look at them.",
     "ref": "Mornin', y'all. Real quick before I head on out. First review's in.",
     "group": "Review scenes",
@@ -4096,7 +4078,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_End_K2",
-    "say": "خلص الشفت والبوابات عم تفتح، وسّعولهم الطريق.",
+    "say": "خلص الشفت والبوابات قاعدة بتفتح، وسّعولهم الطريق.",
     "note": "The gates open for the ones still standing to walk out.",
     "ref": "That's the shift. Gates are openin' up, so give 'em some room.",
     "group": "End"
@@ -4205,27 +4187,6 @@ window.VOICE_LINES = [
     "note": "",
     "ref": "Somethin's fixin' to happen tonight, y'all. Check the register before it starts.",
     "group": "Event today"
-   },
-   {
-    "file": "Graveyard_Night7_Start",
-    "say": "جهاز البصمة مطفّي الليلة وما ضلّ قدّامهم غيركم.",
-    "note": "Night 7, at dusk. Plain, like a schedule change.",
-    "ref": "Clock's shut tonight. Nothin' out here to aim for but y'all.",
-    "group": "Night 7"
-   },
-   {
-    "file": "Graveyard_Night7_Fall",
-    "say": "هيك واحد خلّص دوامه ويعطيك العافية على تعبك معنا.",
-    "note": "A player goes down; the lamp post's screen shows their staff number. Sincere.",
-    "ref": "Well, that's one completed. Sure appreciate everything you did out here.",
-    "group": "Night 7"
-   },
-   {
-    "file": "Graveyard_Night7_Last",
-    "say": "ما شاء الله عليك ضلّيت آخر واحد. بدّه يشوفك هسا.",
-    "note": "One player left: the night ends. \"He\" is the boss.",
-    "ref": "And there's our last one standin'. Well done. He'll see you now.",
-    "group": "Night 7"
    }
   ],
   "pull": false,
