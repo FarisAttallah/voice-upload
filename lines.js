@@ -3895,7 +3895,7 @@ window.VOICE_LINES = [
   "lines": [
    {
     "file": "Graveyard_Visit_1a",
-    "say": "صباح الخير يا شباب، عالماشي قبل ما أروّح، طلعت نتيجة أول تقييم.",
+    "say": "صباح الخير. طلعت نتيجة أول تقييم وقلت أحكيلكم عالسريع قبل ما أروّح.",
     "note": "Visit 1 (dawn after night 2). In person for the first time, coffee in one hand. You walk in through the main gate while the ones still standing walk out past you; you never look at them.",
     "ref": "Mornin', y'all. Real quick before I head on out. First review's in.",
     "group": "Review scenes",
@@ -3903,7 +3903,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_1b",
-    "say": "نجحتوا، حلو الحكي. الإدارة بتحب الشغل يبلّش على هداوة.",
+    "say": "نجحتوا، والإدارة بتحب البداية تكون على هداوة.",
     "note": "Visit 1. Reading from a card.",
     "ref": "Y'all passed. Good deal. Head office sure likes a quiet first one.",
     "group": "Review scenes",
@@ -3911,7 +3911,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_1c",
-    "say": "الليلة نفس الشغل، روحوا نامولكم شوي.",
+    "say": "روحوا ناموا منيح عشان الليلة نفس الشغل.",
     "note": "Visit 1. Leaving by the main gate, the way you came.",
     "ref": "Same again tonight. Go on and get some sleep, alright?",
     "group": "Review scenes",
@@ -3927,7 +3927,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_2b",
-    "say": "شغلات بسيطة، بس خلّوهم بعاد عن جهاز البصمة.",
+    "say": "كلها شغلات بسيطة والمهم تبعّدوهم عن جهاز البصمة.",
     "note": "Visit 2. Flat.",
     "ref": "Nothin' major. Just keep 'em off that clock.",
     "group": "Review scenes",
@@ -3935,7 +3935,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_2c",
-    "say": "طيب أنا ماشي، نفس الموعد الليلة.",
+    "say": "أنا ماشي وبشوفكم الليلة بنفس الموعد.",
     "note": "Visit 2. Then you walk back into the plots, not out of the gate.",
     "ref": "Alright, I'm headin' on. Same time tonight.",
     "group": "Review scenes",
@@ -3967,7 +3967,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_F_a",
-    "say": "صباح الخير، خلّيني أكون صريح معكم، التقييم ما زبط.",
+    "say": "صباح الخير، بصراحة التقييم ما زبط.",
     "note": "Any failed review. Quiet, not angry.",
     "ref": "Mornin'. Not gonna sugarcoat it, y'all. Review didn't pass.",
     "group": "Review scenes",
@@ -3983,7 +3983,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_F_c",
-    "say": "لا تشيلوا هم، المكان هون دايماً بساع الكل.",
+    "say": "لا تشيلوا هم لأنه المكان هون دايماً بساع الكل.",
     "note": "Any failed review. Leaving. Kind, which is the creepy part.",
     "ref": "Don't y'all worry. There's always plenty of room out here for folks.",
     "group": "Review scenes",
@@ -4005,98 +4005,98 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Practice_Revive",
-    "say": "في واحد وقع، روحله وخلّيك ماسكه لبين ما يقوم.",
+    "say": "روح عاللي وقع وضلّك ماسكه لبين ما يقوم.",
     "note": "Night 0, the practice's revive step. Coaching, not worried.",
     "ref": "Somebody's down. Go grab 'em and hold tight till they're up.",
     "group": "Practice"
    },
    {
     "file": "Graveyard_Practice_End",
-    "say": "حلو الحكي، هيك الشغل هون. بس وقت الجد الضغط بكون أكتر بكتير.",
+    "say": "حلو الحكي. هيك الشغل بس وقت الجد الضغط بكون أكتر بكتير.",
     "note": "Night 0, the practice is done.",
     "ref": "Good deal, that's the job. Real nights get a whole lot busier.",
     "group": "Practice"
    },
    {
     "file": "Graveyard_Start_C1",
-    "say": "يلا يا شباب، البوابات مسكّرة وجهاز البصمة شغّال. ورجوني همّتكم.",
+    "say": "البوابات مسكّرة وجهاز البصمة شغّال وبدنا همّتكم.",
     "note": "The screen adds the night number in front.",
     "ref": "Alright, y'all. Gates are locked, clock's runnin'. Let's get after it.",
     "group": "Start"
    },
    {
     "file": "Graveyard_Start_K1",
-    "say": "مسا الخير. كشف الليلة نازل عالسجل، طلّوا عليه.",
+    "say": "مسا الخير. شوفوا كشف الليلة عالسجل.",
     "note": "The screen adds the night number in front.",
     "ref": "Evenin', y'all. Roster's on the register. Give it a look, alright?",
     "group": "Start"
    },
    {
     "file": "Graveyard_Start_S1",
-    "say": "خلّيكم مع بعض الليلة، عن جد بتفرق معنا بالأرقام.",
+    "say": "خلّيكم مع بعض الليلة لأنه بيفرق معنا كتير بالأرقام.",
     "note": "The screen adds the night number in front.",
     "ref": "Now y'all stick together tonight. I mean it, helps the numbers.",
     "group": "Start"
    },
    {
     "file": "Graveyard_Rise_01",
-    "say": "أول قسم بلّش يطلع، استقبلوا المتأخرين وشدّوا عليهم شوي.",
+    "say": "أول قسم من المتأخرين بلّش يطلع. استقبلوهم وشدّوا عليهم.",
     "note": "",
     "ref": "First section's comin' up. Greet the late arrivals nice and firm.",
     "group": "Rise"
    },
    {
     "file": "Graveyard_Rise_03",
-    "say": "هيهم جايين. بعّدوهم عن جهاز البصمة، هاي كل الشغلة.",
+    "say": "هيهم جايين. كل اللي عليكم تبعّدوهم عن جهاز البصمة.",
     "note": "Dry.",
     "ref": "Here they come now. Keep 'em off that clock, that's the job.",
     "group": "Rise"
    },
    {
     "file": "Graveyard_Lull_01",
-    "say": "ريّحوا شوي، واللي وقع هسا بيرجع يوقف.",
+    "say": "خدوا نفس، واللي وقع هسا بيقوم.",
     "note": "Between waves, when someone was down: they get up now.",
     "ref": "Catch your breath, y'all. Anybody down, you're back on your feet.",
     "group": "Lull"
    },
    {
     "file": "Graveyard_ClockIn_01",
-    "say": "آخ، هي واحد لحق يبصّم ورح ينخصم من حساب الليلة.",
+    "say": "في واحد لحق يبصّم، والخصم دغري من حساب الليلة.",
     "note": "The night's first one. The screen shows the pay going down.",
     "ref": "Aw, shoot. One just clocked in. Comes right out of tonight's pay.",
     "group": "Clock in"
    },
    {
     "file": "Graveyard_ClockIn_02",
-    "say": "وهي كمان واحد بصّم، هيك حساب الليلة عم بيطير.",
+    "say": "كمان واحد بصّم، وحساب الليلة قاعد بيطير.",
     "note": "Never the night's first.",
     "ref": "Another one on the clock. We're bleedin' pay here, y'all.",
     "group": "Clock in"
    },
    {
     "file": "Graveyard_AllDown_01",
-    "say": "ما ضل حدا واقف. خلص، راحت علينا الليلة.",
+    "say": "ما ضل حدا واقف وراحت علينا الليلة.",
     "note": "The whole crew is down at once: the night is failed. Deflated, not angry.",
     "ref": "Whole crew's down. Well, that'll do it for tonight, y'all.",
     "group": "All down"
    },
    {
     "file": "Graveyard_Row",
-    "say": "خلّوا بالكم، الليلة في صف كامل طالع دفعة وحدة كإنهم فريق.",
+    "say": "انتبهوا، الليلة في صف كامل طالع دفعة وحدة كإنهم فريق.",
     "note": "Night 6, at dusk, after the greeting. Say \"كإنهم فريق\" as a throwaway: no weight on it.",
     "ref": "Heads up, y'all. Whole row's comin' up at once tonight. Like a crew.",
     "group": "Row"
    },
    {
     "file": "Graveyard_End_C1",
-    "say": "وهي الفجر طلع، حلو الحكي يا شباب. رجّعوا الكريكات مكانها.",
+    "say": "طلع الفجر، حلو الحكي. رجّعوا الكريكات مكانها.",
     "note": "",
     "ref": "And there's dawn. Good deal, y'all. Shovels back on the rack.",
     "group": "End"
    },
    {
     "file": "Graveyard_End_K2",
-    "say": "خلص الشفت. البوابات عم تفتح، وسّعولهم الطريق شوي.",
+    "say": "خلص الشفت والبوابات عم تفتح، وسّعولهم الطريق.",
     "note": "The gates open for the ones still standing to walk out.",
     "ref": "That's the shift. Gates are openin' up, so give 'em some room.",
     "group": "End"
@@ -4110,119 +4110,119 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Dawn_Review",
-    "say": "طلع الفجر، اليوم التقييم. لاقوني عند البوابة هيني جاي.",
+    "say": "طلع الفجر واليوم التقييم، لاقوني عند البوابة وهيني جاي.",
     "note": "Review mornings only (after nights 2, 4 and 6), in place of the dawn line. Tone follows the night.",
     "ref": "There's dawn. Review mornin', so meet me by the gatehouse. Headin' over.",
     "group": "Dawn"
    },
    {
     "file": "Graveyard_Remark_C1",
-    "say": "مين هاد اللي عالممر الشرقي؟ والله منوّر الكاميرا.",
+    "say": "اللي عالممر الشرقي منوّر الكاميرا.",
     "note": "Upbeat. The night's joke.",
     "ref": "Whoever's out on the east path, y'all are lookin' real good on camera.",
     "group": "Remark"
    },
    {
     "file": "Graveyard_Remark_K2",
-    "say": "لا تحكوا مع المتأخرين، هيك بس بتعطوهم وجه.",
+    "say": "لا تحكوا مع المتأخرين عشان ما تعطوهم وجه.",
     "note": "Tired. Dry.",
     "ref": "Don't chat with the late arrivals, y'all. Only encourages 'em.",
     "group": "Remark"
    },
    {
     "file": "Graveyard_Remark_S1",
-    "say": "والله الكل بالأخير بينزل اسمه بالكشف، أنا عن حالي تقبّلت الفكرة.",
+    "say": "الكل بالأخير بينزل اسمه بالكشف، وأنا تقبّلت الموضوع.",
     "note": "Forced cheer. Almost to yourself.",
     "ref": "Well, everybody winds up on that roster eventually. Made my peace with it.",
     "group": "Remark"
    },
    {
     "file": "Graveyard_NewContract_01",
-    "say": "بلّشنا بعقد جديد يا شباب، الأرقام كلها عالسجل.",
+    "say": "بلّشنا بعقد جديد وأرقامه كلها عالسجل.",
     "note": "The register shows the contract number, the target and the deadline.",
     "ref": "New contract's live, y'all. Numbers are posted up on the register.",
     "group": "New contract"
    },
    {
     "file": "Graveyard_NewReview_01",
-    "say": "عندنا تقييم جديد من الليلة، والرقم المطلوب بتلاقوه عالسجل عند البوابة.",
+    "say": "التقييم الجديد ببلّش الليلة والرقم المطلوب عالسجل عند البوابة.",
     "note": "",
     "ref": "Fresh review starts tonight. Target's on the register down at the gatehouse.",
     "group": "New review"
    },
    {
     "file": "Graveyard_ReviewDay_01",
-    "say": "الليلة التقييم، وعالفجر بشوف أرقامكم فشدّوا حيلكم.",
+    "say": "شدّوا حيلكم الليلة لأني بشوف أرقام التقييم عالفجر.",
     "note": "",
     "ref": "Review night, y'all. I'm readin' your numbers at dawn, so stay sharp.",
     "group": "Review day"
    },
    {
     "file": "Graveyard_LastDay_03",
-    "say": "آخر ليلة بالتقييم بتفرق معنا كتير، وأنا عارف إنكم قدّها.",
+    "say": "هاي آخر ليلة بالتقييم ومهمّة كتير، بس عارف إنكم قدّها.",
     "note": "",
     "ref": "Last night of the review. Big one, and I know y'all got this.",
     "group": "Last day"
    },
    {
     "file": "Graveyard_LastDay_04",
-    "say": "الحساب عالفجر وما ضلّلكم إشي، يلا خلّينا نسكّر الرقم.",
+    "say": "الرقم مطلوب عالفجر وما ضلّلكم إشي وبنسكّره.",
     "note": "",
     "ref": "Target's due at dawn and y'all are right there. Let's bring it home.",
     "group": "Last day"
    },
    {
     "file": "Graveyard_Behind_02",
-    "say": "متأخرين عن الجدول الليلة، خفّوا إيدكم شوي.",
+    "say": "خفّولي إيدكم الليلة لأنا تأخّرنا عالجدول.",
     "note": "",
     "ref": "We're runnin' a little behind tonight, y'all. Pick it up for me?",
     "group": "Behind"
    },
    {
     "file": "Graveyard_Behind_05",
-    "say": "ما بدّي أسمّي حدا، بس في واحد راجع بالكريك على أقل من مهله.",
+    "say": "بدون ما أحكي أسامي، في واحد راجع بالكريك على مهله.",
     "note": "Dry.",
     "ref": "Not namin' names, now. But somebody's walkin' that shovel back real slow.",
     "group": "Behind"
    },
    {
     "file": "Graveyard_NewThing_01",
-    "say": "في شغلة جديدة الليلة، كل التفاصيل بالتعميم اللي عالسجل.",
+    "say": "في شغلة جديدة الليلة وتفاصيلها كلها بالتعميم عالسجل.",
     "note": "",
     "ref": "Got somethin' new tonight. It's all in the memo on the register.",
     "group": "New thing"
    },
    {
     "file": "Graveyard_NewThing_03",
-    "say": "التعميم نزل، اقروه منيح قبل ما يطلع أول قسم.",
+    "say": "التعميم نزل وبدّي تقروه منيح قبل ما يطلع أول قسم.",
     "note": "",
     "ref": "Memo's posted up, y'all. Give it a good read before that first section.",
     "group": "New thing"
    },
    {
     "file": "Graveyard_EventToday_03",
-    "say": "شكله في إشي رح يصير الليلة، طلّوا عالسجل قبل ما نبلّش.",
+    "say": "طلّوا عالسجل قبل ما نبلّش لأنه في إشي رح يصير الليلة.",
     "note": "",
     "ref": "Somethin's fixin' to happen tonight, y'all. Check the register before it starts.",
     "group": "Event today"
    },
    {
     "file": "Graveyard_Night7_Start",
-    "say": "جهاز البصمة مطفّي الليلة، يعني ما ضلّ قدّامهم غيركم.",
+    "say": "جهاز البصمة مطفّي الليلة وما ضلّ قدّامهم غيركم.",
     "note": "Night 7, at dusk. Plain, like a schedule change.",
     "ref": "Clock's shut tonight. Nothin' out here to aim for but y'all.",
     "group": "Night 7"
    },
    {
     "file": "Graveyard_Night7_Fall",
-    "say": "واحد خلّص دوامه. والله يعطيك العافية على تعبك معنا.",
+    "say": "هيك واحد خلّص دوامه ويعطيك العافية على تعبك معنا.",
     "note": "A player goes down; the lamp post's screen shows their staff number. Sincere.",
     "ref": "Well, that's one completed. Sure appreciate everything you did out here.",
     "group": "Night 7"
    },
    {
     "file": "Graveyard_Night7_Last",
-    "say": "ما ضلّ غيرك، ما شاء الله عليك. بدّه يشوفك هسا.",
+    "say": "ما شاء الله عليك ضلّيت آخر واحد. بدّه يشوفك هسا.",
     "note": "One player left: the night ends. \"He\" is the boss.",
     "ref": "And there's our last one standin'. Well done. He'll see you now.",
     "group": "Night 7"
