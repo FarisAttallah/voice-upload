@@ -3943,7 +3943,7 @@ window.VOICE_LINES = [
    },
    {
     "file": "Graveyard_Visit_3a",
-    "say": "التقييم الأخير. نجحتوا. والله يا جماعة، إنتوا فريق قوي.",
+    "say": "التقييم الأخير. نجحتوا. عن جد ما قصّرتوا.",
     "note": "Visit 3 (dawn after night 6). Forced cheer. You walk in through the main gate with the card.",
     "ref": "Final review. Y'all passed. Tell you what, that's a strong crew.",
     "group": "Review scenes",
