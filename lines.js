@@ -1725,6 +1725,30 @@ window.VOICE_LINES = [
   "folder": "OfficeManager",
   "lines": [
    {
+    "file": "Office_Visit_Gather_Short",
+    "say": "Good evening. Review call in Room 1, please.",
+    "note": "Like your old take, but without \"Camera's on.\"",
+    "group": "New: shorter lines (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Start_C1_Short",
+    "say": "Busy day, so we'll get straight into it.",
+    "note": "Without the greeting. It plays right after your \"Good morning, everyone. I'm on another call, so camera's off today.\"",
+    "group": "New: shorter lines (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Client_In_01_Short",
+    "say": "Just to loop you in, the client's in Room 1.",
+    "note": "Only the first sentence. Let it end there, as if that is all there is to say.",
+    "group": "New: shorter lines (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Fail_First_lift_Short",
+    "say": "The lift is coming down for you.",
+    "note": "For somebody who plays alone, so nobody else is told to wait. Same tone as your old take.",
+    "group": "New: shorter lines (same microphone as before, please)"
+   },
+   {
     "file": "Office_Visit_Gather",
     "say": "Good evening. Review call in Room 1, please. Camera's on.",
     "note": "Every review call and every failed one: the same take every time, from the office's wall screens as the call opens. On day 6 you say it in person too.",
@@ -4832,6 +4856,18 @@ window.VOICE_LINES = [
   "folder": "Caller",
   "lines": [
    {
+    "file": "Office_Call3_05_Short",
+    "say": "Apparently he knows what we're up to. I don't know how, but he advised to stop anything stupid we're doing and to just hold on.",
+    "note": "Puzzled, a little relieved, like your old take. End on \"hold on\": he keeps the plan to himself.",
+    "group": "New: shorter lines (same microphone as before, please)"
+   },
+   {
+    "file": "Depot_Call3_04_Short",
+    "say": "Look, just do your best. I promise I'll be there, I'll get on your radio and talk you through it all.",
+    "note": "A promise, like your old take, but without \"and make it to the last day\".",
+    "group": "New: shorter lines (same microphone as before, please)"
+   },
+   {
     "file": "Diner_Call1_01",
     "say": "Hello? Is- is this the diner? The one on the corner, right? Listen to me. Very carefully.",
     "note": "Someone picked up. Unsure he has the right number.",
@@ -5630,6 +5666,12 @@ window.VOICE_LINES = [
   "who": "The client at TaMorgan Group, in Room 1 for the demo on all six days. He clicks through the new platform while the crew fakes it out of sight. Busy and a little impatient, never rude.",
   "folder": "OfficeClient",
   "lines": [
+   {
+    "file": "Office_Demo_Greet_Short",
+    "say": "Okay, let's see it.",
+    "note": "Sitting down across the table. Busy, not rude, like your old take. The meeting at ten is gone.",
+    "group": "New: shorter lines (same microphone as before, please)"
+   },
    {
     "file": "Office_Demo_Greet",
     "say": "Okay, let's see it. I've got another meeting at ten.",
