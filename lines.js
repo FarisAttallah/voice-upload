@@ -4226,14 +4226,14 @@ window.VOICE_LINES = [
   "lines": [
    {
     "file": "CallCentre_Visit_Gather",
-    "say": "Two minutes, everyone. Kindly take your headsets off.",
+    "say": "Headsets down, team. This won't take long.",
     "note": "Every review evening, failed included: one take, played every time, word for word.",
     "group": "Review scenes",
     "cutscene": true
    },
    {
     "file": "CallCentre_Review_1a",
-    "say": "Okay, so. Your first review has come back.",
+    "say": "Evening, team. Your first review came through.",
     "note": "Evening 2.",
     "group": "Review scenes",
     "cutscene": true
@@ -4332,7 +4332,7 @@ window.VOICE_LINES = [
    {
     "file": "CallCentre_Review_F_b",
     "say": "Kindly sit here. Head back against the glass, please.",
-    "note": "In the booth.",
+    "note": "After a failed review, to a chair (until the scene in the booth is built).",
     "group": "A failed review (cutscene)",
     "cutscene": true
    },
@@ -4507,6 +4507,18 @@ window.VOICE_LINES = [
     "say": "Kindly hold.",
     "note": "Stage 3, at most once an evening, in quiet, never in a shift.",
     "group": "Whisper"
+   },
+   {
+    "file": "CallCentre_Scare_Screen",
+    "say": "STAY ON THE LINE",
+    "note": "A scare: his face fills the player's own screen, grey and full of static, as a call begins. Flat and close, one breath, no shouting: he means it kindly and he is not blinking. Same microphone and the same distance as your other takes, please.",
+    "group": "New: two scares (same microphone as before, please)"
+   },
+   {
+    "file": "CallCentre_Scare_Booth",
+    "say": "THE BINDER SAYS STAY",
+    "note": "A scare: his face, dark, against the glass of the booth. Low and level, a little slower, as if he reads it out. No shouting. Same microphone and the same distance as your other takes, please.",
+    "group": "New: two scares (same microphone as before, please)"
    }
   ]
  },
@@ -4518,17 +4530,17 @@ window.VOICE_LINES = [
   "lines": [
    {
     "file": "CallCentre_Visit_Gather",
-    "say": "دقيقتين بس يا أصدقاء. شيلوا السمّاعات، من فضلكم.",
+    "say": "شيلوا السمّاعات يا أصدقاء. الموضوع ما يطوّل.",
     "note": "Every review evening, failed included: one take, played every time, word for word.",
-    "ref": "Two minutes, everyone. Kindly take your headsets off.",
+    "ref": "Headsets down, team. This won't take long.",
     "group": "Review scenes",
     "cutscene": true
    },
    {
     "file": "CallCentre_Review_1a",
-    "say": "طيب. وصلت نتيجة أول تقييم لكم.",
+    "say": "مساء الخير. وصلت نتيجة أول تقييم لكم.",
     "note": "Evening 2.",
-    "ref": "Okay, so. Your first review has come back.",
+    "ref": "Evening, team. Your first review came through.",
     "group": "Review scenes",
     "cutscene": true
    },
@@ -4639,7 +4651,7 @@ window.VOICE_LINES = [
    {
     "file": "CallCentre_Review_F_b",
     "say": "صديق، تعال اقعد هنا. رجّع راسك لورا على القزاز.",
-    "note": "In the booth.",
+    "note": "After a failed review, to a chair (until the scene in the booth is built).",
     "ref": "Kindly sit here. Head back against the glass, please.",
     "group": "A failed review (cutscene)",
     "cutscene": true
@@ -4843,6 +4855,20 @@ window.VOICE_LINES = [
     "note": "Stage 3, at most once an evening, in quiet, never in a shift.",
     "ref": "Kindly hold.",
     "group": "Whisper"
+   },
+   {
+    "file": "CallCentre_Scare_Screen",
+    "say": "خلّيك على الخط.",
+    "note": "A scare: his face fills the player's own screen, grey and full of static, as a call begins. Flat and close, one breath, no shouting: he means it kindly and he is not blinking. Same microphone and the same distance as your other takes, please.",
+    "ref": "STAY ON THE LINE",
+    "group": "New: two scares (same microphone as before, please)"
+   },
+   {
+    "file": "CallCentre_Scare_Booth",
+    "say": "المجلد يقول خلّيك.",
+    "note": "A scare: his face, dark, against the glass of the booth. Low and level, a little slower, as if he reads it out. No shouting. Same microphone and the same distance as your other takes, please.",
+    "ref": "THE BINDER SAYS STAY",
+    "group": "New: two scares (same microphone as before, please)"
    }
   ],
   "pull": false,
@@ -5647,6 +5673,78 @@ window.VOICE_LINES = [
     "group": "New: shorter lines (same microphone as before, please)"
    },
    {
+    "file": "Office_Demo_SeatQ_LogIn",
+    "say": "Which account did we just log into?",
+    "note": "To one of the crew out on the floor, without turning round. A real question, checking. Same microphone and the same distance as your other takes, please.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatQ_Report",
+    "say": "What quarter was that report for?",
+    "note": "To one of the crew out on the floor, without turning round. A real question, checking: the report that just came through the slot. Same microphone and the same distance as your other takes, please.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatQ_Sync",
+    "say": "Okay, what did we just sync?",
+    "note": "To one of the crew out on the floor, without turning round. A real question, checking: the sync. Same microphone and the same distance as your other takes, please.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatQ_Delete",
+    "say": "Which file did we just get rid of?",
+    "note": "To one of the crew out on the floor, without turning round. A real question, checking: the file he had deleted. Same microphone and the same distance as your other takes, please.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatQ_Approve",
+    "say": "Which stamp did that paper get?",
+    "note": "To one of the crew out on the floor, without turning round. A real question, checking: his stamped paper. Same microphone and the same distance as your other takes, please.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatQ_Send",
+    "say": "Where did that note go?",
+    "note": "To one of the crew out on the floor, without turning round. A real question, checking: the note sent down a tube. Same microphone and the same distance as your other takes, please.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatWrong",
+    "say": "Hm. I don't think so.",
+    "note": "A wrong answer. Not angry, unconvinced. Same microphone and the same distance as your other takes, please.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatWrong_2",
+    "say": "Come on, that wasn't it.",
+    "note": "A wrong answer, another time. A little tired of it. Same microphone and the same distance as your other takes, please.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_Approve",
+    "say": "This one needs a stamp. I've put it in the tray.",
+    "note": "To the crew, a paper of his in the tray. Brisk, in passing. Same microphone and the same distance as your other takes, please.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_Approve_2",
+    "say": "Can somebody approve this for me?",
+    "note": "The same, another day. Asking the room. Same microphone and the same distance as your other takes, please.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_Send",
+    "say": "Okay, I want this sent over to another team.",
+    "note": "To the crew, a note in his hand. Brisk, moving on. Same microphone and the same distance as your other takes, please.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_Send_2",
+    "say": "Can we send this on from here?",
+    "note": "The same, another day. Half a question, half an order. Same microphone and the same distance as your other takes, please.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
     "file": "Office_Demo_Greet",
     "say": "Okay, let's see it. I've got another meeting at ten.",
     "note": "Starting the demo, sitting down across the table. Busy, not rude.",
@@ -5834,6 +5932,90 @@ window.VOICE_LINES = [
   "who": "Spoken Damascene Syrian (شامي دمشقي) Arabic for Mr. Malaeb (the client at TaMorgan Group): busy, slightly impatient businessman, polite on the surface with dry sarcasm when annoyed. English lines underneath for reference. Saves separately without overwriting the English recordings.",
   "folder": "OfficeClient_Arabic",
   "lines": [
+   {
+    "file": "Office_Demo_SeatQ_LogIn",
+    "say": "على أي حساب سجّلنا دخول هلق؟",
+    "note": "To one of the crew out on the floor, without turning round. A real question, checking. Same microphone and the same distance as your other takes, please.",
+    "ref": "Which account did we just log into?",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatQ_Report",
+    "say": "هداك التقرير لأي ربع كان؟",
+    "note": "To one of the crew out on the floor, without turning round. A real question, checking: the report that just came through the slot. Same microphone and the same distance as your other takes, please.",
+    "ref": "What quarter was that report for?",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatQ_Sync",
+    "say": "طيب، شو اللي عملناله مزامنة هلق؟",
+    "note": "To one of the crew out on the floor, without turning round. A real question, checking: the sync. Same microphone and the same distance as your other takes, please.",
+    "ref": "Okay, what did we just sync?",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatQ_Delete",
+    "say": "أي ملف محينا هلق؟",
+    "note": "To one of the crew out on the floor, without turning round. A real question, checking: the file he had deleted. Same microphone and the same distance as your other takes, please.",
+    "ref": "Which file did we just get rid of?",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatQ_Approve",
+    "say": "أي ختم أخدت هديك الورقة؟",
+    "note": "To one of the crew out on the floor, without turning round. A real question, checking: his stamped paper. Same microphone and the same distance as your other takes, please.",
+    "ref": "Which stamp did that paper get?",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatQ_Send",
+    "say": "وين راحت هديك المذكرة؟",
+    "note": "To one of the crew out on the floor, without turning round. A real question, checking: the note sent down a tube. Same microphone and the same distance as your other takes, please.",
+    "ref": "Where did that note go?",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatWrong",
+    "say": "امم، ما بظن.",
+    "note": "A wrong answer. Not angry, unconvinced. Same microphone and the same distance as your other takes, please.",
+    "ref": "Hm. I don't think so.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_SeatWrong_2",
+    "say": "لا يا أخي، مو هاد الجواب.",
+    "note": "A wrong answer, another time. A little tired of it. Same microphone and the same distance as your other takes, please.",
+    "ref": "Come on, that wasn't it.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_Approve",
+    "say": "هي بدها ختم، حطّيتها بالدرج.",
+    "note": "To the crew, a paper of his in the tray. Brisk, in passing. Same microphone and the same distance as your other takes, please.",
+    "ref": "This one needs a stamp. I've put it in the tray.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_Approve_2",
+    "say": "في حدا يعتمدلي ياها؟",
+    "note": "The same, another day. Asking the room. Same microphone and the same distance as your other takes, please.",
+    "ref": "Can somebody approve this for me?",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_Send",
+    "say": "طيب، بدّي ابعت هي لفريق تاني.",
+    "note": "To the crew, a note in his hand. Brisk, moving on. Same microphone and the same distance as your other takes, please.",
+    "ref": "Okay, I want this sent over to another team.",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
+   {
+    "file": "Office_Demo_Send_2",
+    "say": "فينا نبعتها من هون؟",
+    "note": "The same, another day. Half a question, half an order. Same microphone and the same distance as your other takes, please.",
+    "ref": "Can we send this on from here?",
+    "group": "New: his questions to the crew (same microphone as before, please)"
+   },
    {
     "file": "Office_Demo_Greet",
     "say": "تمام، فرجوني شو عاملين لإنّو عندي اجتماع تاني عالعشرة.",
