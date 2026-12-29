@@ -158,80 +158,80 @@ window.VOICE_LINES = [
    },
    {
     "file": "Boss_Next2_01",
-    "say": "Come in. Mind the trays, yours are near the top.",
-    "note": "Over his shoulder, before he turns round. Dry, unbothered; he has never opened one",
+    "say": "Come in, come in. Mind the trays. Yours are somewhere near the top.",
+    "note": "Over his shoulder, before he turns round. Dry, unbothered; he has never opened one.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next2_02",
-    "say": "The office says you were very thorough. I watched some of it.",
-    "note": "You sit; he turns to you. Warm, meant as praise",
+    "say": "The office says you were thorough. I watched some of it, actually.",
+    "note": "You sit; he turns to you. Warm, meant as praise.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next2_03",
     "say": "Your next placement is a security firm. You'll be testing its doors.",
-    "note": "He pushes a tray aside to clear the desk. Plain",
+    "note": "He pushes a tray aside to clear the desk. Plain.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next2_04",
     "say": "Take your photos. Anything that isn't on the list stays shut.",
-    "note": "He slides the contract across. Friendly, but the last part is a rule",
+    "note": "He slides the contract across. Friendly, but the last part is a rule.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next2_05",
-    "say": "Same terms. You know where to sign by now.",
-    "note": "Taps the line. Routine, a little bored",
+    "say": "Same terms. You know where to sign by now. Just there, at the bottom.",
+    "note": "Taps the line. Routine, a little bored.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next2_06",
-    "say": "They're expecting you at the gate at eight. They'll know you.",
-    "note": "After the stamp, already back at his paperwork, not looking up. Said as reassurance",
+    "say": "They're expecting you at the gate at eight. They'll know who you are.",
+    "note": "After the stamp, already back at his paperwork, not looking up. Said as reassurance.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next3_01",
-    "say": "Come in. Your photos arrived. Lovely work.",
-    "note": "Holding one of the crew's prints of the diner. Pleased, like a proud teacher",
+    "say": "Come in. Your photos arrived. Lovely, lovely, lovely work.",
+    "note": "Holding one of the crew's prints of the diner. Pleased, like a proud teacher.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_02",
-    "say": "Most crews stop around here. The good ones take the next placement.",
-    "note": "Friendly advice, still to the photo; he looks up at you as it ends",
+    "say": "Most crews stop around here. The good ones, now, the good ones take the next placement.",
+    "note": "Friendly advice, still to the photo; he looks up at you as it ends.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_03",
-    "say": "Your next placement is the call centre. You'll be deciding things.",
-    "note": "He lays your photo before you and pushes the others aside. Plain, a little proud of it",
+    "say": "And this next placement is the call centre. You will be deciding a lot of things.",
+    "note": "He lays your photo before you and pushes the others aside. Plain, a little proud of it.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_04",
-    "say": "Follow the binder and you'll go far.",
+    "say": "Follow the binder, and you will go far. I promise.",
     "note": "He slides the contract across. Plain, as good advice.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_05",
-    "say": "Same terms. Initial here, and here.",
-    "note": "Taps two places on the contract. Routine",
+    "say": "Same terms. Initials here, and here.",
+    "note": "Taps two places on the contract. Routine.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_06",
     "say": "They're expecting you downstairs at nine. Your headset's on the desk.",
-    "note": "After the stamp, already back at his paperwork, not looking up",
+    "note": "After the stamp, already back at his paperwork, not looking up.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_OutOfScope",
     "say": "Out of scope.",
-    "note": "Through a car radio, after static and a dial tone. Dry, unhurried, a quiet room far away. Then the line hangs up",
+    "note": "Through a car radio, after static and a dial tone. Dry, unhurried, a quiet room far away. Then the line hangs up.",
     "group": "Call centre, evening 5: on the car radio"
    }
   ]
@@ -394,80 +394,80 @@ window.VOICE_LINES = [
    },
    {
     "file": "Boss_Next2_01",
-    "say": "Come in. Mind the trays, yours are near the top.",
-    "note": "Over his shoulder, before he turns round. Dry, unbothered; he has never opened one",
+    "say": "Come in, come in. Mind the trays. Yours are somewhere near the top.",
+    "note": "Over his shoulder, before he turns round. Dry, unbothered; he has never opened one.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next2_02",
-    "say": "The office says you were very thorough. I watched some of it.",
-    "note": "You sit; he turns to you. Warm, meant as praise",
+    "say": "The office says you were thorough. I watched some of it, actually.",
+    "note": "You sit; he turns to you. Warm, meant as praise.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next2_03",
     "say": "Your next placement is a security firm. You'll be testing its doors.",
-    "note": "He pushes a tray aside to clear the desk. Plain",
+    "note": "He pushes a tray aside to clear the desk. Plain.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next2_04",
     "say": "Take your photos. Anything that isn't on the list stays shut.",
-    "note": "He slides the contract across. Friendly, but the last part is a rule",
+    "note": "He slides the contract across. Friendly, but the last part is a rule.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next2_05",
-    "say": "Same terms. You know where to sign by now.",
-    "note": "Taps the line. Routine, a little bored",
+    "say": "Same terms. You know where to sign by now. Just there, at the bottom.",
+    "note": "Taps the line. Routine, a little bored.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next2_06",
-    "say": "They're expecting you at the gate at eight. They'll know you.",
-    "note": "After the stamp, already back at his paperwork, not looking up. Said as reassurance",
+    "say": "They're expecting you at the gate at eight. They'll know who you are.",
+    "note": "After the stamp, already back at his paperwork, not looking up. Said as reassurance.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next3_01",
-    "say": "Come in. Your photos arrived. Lovely work.",
-    "note": "Holding one of the crew's prints of the diner. Pleased, like a proud teacher",
+    "say": "Come in. Your photos arrived. Lovely, lovely, lovely work.",
+    "note": "Holding one of the crew's prints of the diner. Pleased, like a proud teacher.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_02",
-    "say": "Most crews stop around here. The good ones take the next placement.",
-    "note": "Friendly advice, still to the photo; he looks up at you as it ends",
+    "say": "Most crews stop around here. The good ones, now, the good ones take the next placement.",
+    "note": "Friendly advice, still to the photo; he looks up at you as it ends.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_03",
-    "say": "Your next placement is the call centre. You'll be deciding things.",
-    "note": "He lays your photo before you and pushes the others aside. Plain, a little proud of it",
+    "say": "And this next placement is the call centre. You will be deciding a lot of things.",
+    "note": "He lays your photo before you and pushes the others aside. Plain, a little proud of it.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_04",
-    "say": "Follow the binder and you'll go far.",
+    "say": "Follow the binder, and you will go far. I promise.",
     "note": "He slides the contract across. Plain, as good advice.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_05",
-    "say": "Same terms. Initial here, and here.",
-    "note": "Taps two places on the contract. Routine",
+    "say": "Same terms. Initials here, and here.",
+    "note": "Taps two places on the contract. Routine.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_06",
     "say": "They're expecting you downstairs at nine. Your headset's on the desk.",
-    "note": "After the stamp, already back at his paperwork, not looking up",
+    "note": "After the stamp, already back at his paperwork, not looking up.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_OutOfScope",
     "say": "Out of scope.",
-    "note": "Through a car radio, after static and a dial tone. Dry, unhurried, a quiet room far away. Then the line hangs up",
+    "note": "Through a car radio, after static and a dial tone. Dry, unhurried, a quiet room far away. Then the line hangs up.",
     "group": "Call centre, evening 5: on the car radio"
    }
   ],
@@ -658,14 +658,14 @@ window.VOICE_LINES = [
     "file": "Boss_Next2_01",
     "say": "تفضّل. انتبه لصواني الأوراق، أوراقكم قريبةٌ من الأعلى.",
     "note": "Over his shoulder, before he turns round. Dry, unbothered.",
-    "ref": "Come in. Mind the trays, yours are near the top.",
+    "ref": "Come in, come in. Mind the trays. Yours are somewhere near the top.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next2_02",
     "say": "أخبرونا في المكتب أنكم كنتم في غاية الدقة. لقد شاهدتُ جانباً من ذلك.",
     "note": "You sit; he turns to you. Warm, meant as praise.",
-    "ref": "The office says you were very thorough. I watched some of it.",
+    "ref": "The office says you were thorough. I watched some of it, actually.",
     "group": "Scene 2: after the office"
    },
    {
@@ -686,49 +686,49 @@ window.VOICE_LINES = [
     "file": "Boss_Next2_05",
     "say": "الشروط نفسها. أنت تعرف مكان التوقيع الآن.",
     "note": "Taps the line. Routine, a little bored.",
-    "ref": "Same terms. You know where to sign by now.",
+    "ref": "Same terms. You know where to sign by now. Just there, at the bottom.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next2_06",
     "say": "إنهم بانتظاركم عند البوابة في الثامنة. سيعرفونكم.",
     "note": "After signing, already back at his paperwork, not looking up. Said as reassurance.",
-    "ref": "They're expecting you at the gate at eight. They'll know you.",
+    "ref": "They're expecting you at the gate at eight. They'll know who you are.",
     "group": "Scene 2: after the office"
    },
    {
     "file": "Boss_Next3_01",
     "say": "تفضّل. لقد وصلت صوركم. عملٌ رائع.",
     "note": "Holding one of the crew's prints of the diner. Pleased, like a proud teacher.",
-    "ref": "Come in. Your photos arrived. Lovely work.",
+    "ref": "Come in. Your photos arrived. Lovely, lovely, lovely work.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_02",
     "say": "معظم الفِرَق تتوقف عند هذا الحد. أما الجيدة فتقبل التعيين التالي.",
     "note": "You sit. Friendly advice.",
-    "ref": "Most crews stop around here. The good ones take the next placement.",
+    "ref": "Most crews stop around here. The good ones, now, the good ones take the next placement.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_03",
     "say": "تعيينك التالي في مركز الاتصال. ستتخذون فيه القرارات.",
     "note": "He slides the prints aside. Plain, a little proud of it.",
-    "ref": "Your next placement is the call centre. You'll be deciding things.",
+    "ref": "And this next placement is the call centre. You will be deciding a lot of things.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_04",
     "say": "التزموا بالدليل وستصلون بعيداً.",
     "note": "He slides the contract across. Plain, as good advice.",
-    "ref": "Follow the binder and you'll go far.",
+    "ref": "Follow the binder, and you will go far. I promise.",
     "group": "Scene 3: after the depot"
    },
    {
     "file": "Boss_Next3_05",
     "say": "الشروط نفسها. وقّع بالأحرف الأولى هنا، وهنا.",
     "note": "Taps two places on the contract. Routine.",
-    "ref": "Same terms. Initial here, and here.",
+    "ref": "Same terms. Initials here, and here.",
     "group": "Scene 3: after the depot"
    },
    {
