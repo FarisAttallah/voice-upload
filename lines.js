@@ -2447,14 +2447,6 @@ window.VOICE_LINES = [
     "cutscene": true
    },
    {
-    "file": "Office_Visit_3a",
-    "say": "التقييم التاني وصل وبرضو عدّيتوه.",
-    "note": "Day 4. Your camera is on for the first time: it shows the crew's own meeting room from a corner of its ceiling, the chair at the head of the table empty.",
-    "ref": "Second review is in. You've passed again.",
-    "group": "Review scenes",
-    "cutscene": true
-   },
-   {
     "file": "Office_Visit_3c",
     "say": "فاضل يومين ونفتح موضوع التثبيت.",
     "note": "Day 4. The carrot, the boss's \"permanent position\".",
@@ -2812,6 +2804,13 @@ window.VOICE_LINES = [
     "note": "About 35 s into the lobby's 60 s, only if a seat is still empty. Flat, not a threat; a fact about the clock.",
     "ref": "We are starting in a minute. We're going to start with or without the full team.",
     "group": "Visit"
+   },
+   {
+    "file": "Office_Visit_3a",
+    "say": "التقييم التاني وصل وبرضو عدّيتوه.",
+    "note": "Day 4. Your camera is on for the first time: it shows the crew's own meeting room from a corner of its ceiling, the chair at the head of the table empty.",
+    "ref": "Second review is in. You've passed again.",
+    "group": "Later: not needed yet, please leave these for last"
    }
   ],
   "pull": false,
@@ -4316,44 +4315,9 @@ window.VOICE_LINES = [
     "cutscene": true
    },
    {
-    "file": "CallCentre_Review_F_pick",
-    "say": "Come up to the booth, please.",
-    "note": "To the picked player, their screen amber.",
-    "group": "A failed review (cutscene)",
-    "cutscene": true
-   },
-   {
-    "file": "CallCentre_Review_F_pick_again",
-    "say": "Come up again, please.",
-    "note": "A repeat pick.",
-    "group": "A failed review (cutscene)",
-    "cutscene": true
-   },
-   {
     "file": "CallCentre_Review_F_b",
     "say": "Kindly sit here. Head back against the glass, please.",
     "note": "After a failed review, to a chair (until the scene in the booth is built).",
-    "group": "A failed review (cutscene)",
-    "cutscene": true
-   },
-   {
-    "file": "CallCentre_Fail_Tape",
-    "say": "Thank you for holding. Kindly stay on the line.",
-    "note": "In the headset: his younger recording. Flat, like a recorded phone message.",
-    "group": "A failed review (cutscene)",
-    "cutscene": true
-   },
-   {
-    "file": "CallCentre_Fail_Ext",
-    "say": "Extension assigned.",
-    "note": "In the headset, after the click: the same tape voice.",
-    "group": "A failed review (cutscene)",
-    "cutscene": true
-   },
-   {
-    "file": "CallCentre_Review_F_done",
-    "say": "Okay. You can go down now.",
-    "note": "Lifting the headset off.",
     "group": "A failed review (cutscene)",
     "cutscene": true
    },
@@ -4467,12 +4431,6 @@ window.VOICE_LINES = [
     "group": "Last day"
    },
    {
-    "file": "CallCentre_LastDay_04",
-    "say": "Files only today. Do the needful, and bring the COMPLETE ones to me.",
-    "note": "Day 6.",
-    "group": "Last day"
-   },
-   {
     "file": "CallCentre_NewThing_01",
     "say": "New calls from today. Their binder is on the island.",
     "note": "A new kind of call.",
@@ -4485,28 +4443,10 @@ window.VOICE_LINES = [
     "group": "New thing"
    },
    {
-    "file": "CallCentre_Edition_01",
-    "say": "Red files sheet has come. Old copies in the bin, please.",
-    "note": "Day 6, the midday refresh.",
-    "group": "Edition"
-   },
-   {
     "file": "CallCentre_Doorway",
     "say": "This way, please. Mind the step.",
     "note": "Evening 5, the yard hut's doorway, to the diner manager.",
     "group": "Doorway"
-   },
-   {
-    "file": "CallCentre_Whisper_01",
-    "say": "Caller waiting.",
-    "note": "Stage 3, at most once an evening, in quiet, never in a shift.",
-    "group": "Whisper"
-   },
-   {
-    "file": "CallCentre_Whisper_02",
-    "say": "Kindly hold.",
-    "note": "Stage 3, at most once an evening, in quiet, never in a shift.",
-    "group": "Whisper"
    },
    {
     "file": "CallCentre_Scare_Screen",
@@ -4519,6 +4459,60 @@ window.VOICE_LINES = [
     "say": "THE BINDER SAYS STAY",
     "note": "A scare: his face, dark, against the glass of the booth. Low and level, a little slower, as if he reads it out. No shouting. Same microphone and the same distance as your other takes, please.",
     "group": "New: two scares (same microphone as before, please)"
+   },
+   {
+    "file": "CallCentre_LastDay_04",
+    "say": "Files only today. Do the needful, and bring the COMPLETE ones to me.",
+    "note": "Day 6.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Edition_01",
+    "say": "Red files sheet has come. Old copies in the bin, please.",
+    "note": "Day 6, the midday refresh.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Review_F_pick",
+    "say": "Come up to the booth, please.",
+    "note": "To the picked player, their screen amber.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Review_F_pick_again",
+    "say": "Come up again, please.",
+    "note": "A repeat pick.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Fail_Tape",
+    "say": "Thank you for holding. Kindly stay on the line.",
+    "note": "In the headset: his younger recording. Flat, like a recorded phone message.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Fail_Ext",
+    "say": "Extension assigned.",
+    "note": "In the headset, after the click: the same tape voice.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Review_F_done",
+    "say": "Okay. You can go down now.",
+    "note": "Lifting the headset off.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Whisper_01",
+    "say": "Caller waiting.",
+    "note": "Stage 3, at most once an evening, in quiet, never in a shift.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Whisper_02",
+    "say": "Kindly hold.",
+    "note": "Stage 3, at most once an evening, in quiet, never in a shift.",
+    "group": "Later: not needed yet, please leave these for last"
    }
   ]
  },
@@ -4633,50 +4627,10 @@ window.VOICE_LINES = [
     "cutscene": true
    },
    {
-    "file": "CallCentre_Review_F_pick",
-    "say": "صديق، تعال فوق للكابينة، من فضلك.",
-    "note": "To the picked player, their screen amber.",
-    "ref": "Come up to the booth, please.",
-    "group": "A failed review (cutscene)",
-    "cutscene": true
-   },
-   {
-    "file": "CallCentre_Review_F_pick_again",
-    "say": "صديق، تعال فوق مرة ثانية، من فضلك.",
-    "note": "A repeat pick.",
-    "ref": "Come up again, please.",
-    "group": "A failed review (cutscene)",
-    "cutscene": true
-   },
-   {
     "file": "CallCentre_Review_F_b",
     "say": "صديق، تعال اقعد هنا. رجّع راسك لورا على القزاز.",
     "note": "After a failed review, to a chair (until the scene in the booth is built).",
     "ref": "Kindly sit here. Head back against the glass, please.",
-    "group": "A failed review (cutscene)",
-    "cutscene": true
-   },
-   {
-    "file": "CallCentre_Fail_Tape",
-    "say": "شكراً لانتظارك. من فضلك، خلّيك على الخط.",
-    "note": "In the headset: his younger recording. Flat, like a recorded phone message.",
-    "ref": "Thank you for holding. Kindly stay on the line.",
-    "group": "A failed review (cutscene)",
-    "cutscene": true
-   },
-   {
-    "file": "CallCentre_Fail_Ext",
-    "say": "تمّ تخصيص الرقم الداخلي.",
-    "note": "In the headset, after the click: the same tape voice.",
-    "ref": "Extension assigned.",
-    "group": "A failed review (cutscene)",
-    "cutscene": true
-   },
-   {
-    "file": "CallCentre_Review_F_done",
-    "say": "خلاص يا صديق. تقدر تنزل.",
-    "note": "Lifting the headset off.",
-    "ref": "Okay. You can go down now.",
     "group": "A failed review (cutscene)",
     "cutscene": true
    },
@@ -4808,13 +4762,6 @@ window.VOICE_LINES = [
     "group": "Last day"
    },
    {
-    "file": "CallCentre_LastDay_04",
-    "say": "اليوم ملفات بس. قوموا باللازم، وجيبوا لي اللي عليه ختم «مكتمل».",
-    "note": "Day 6.",
-    "ref": "Files only today. Do the needful, and bring the COMPLETE ones to me.",
-    "group": "Last day"
-   },
-   {
     "file": "CallCentre_NewThing_01",
     "say": "فيه مكالمات جديدة من اليوم. مجلدها على الطاولة الوسطى.",
     "note": "A new kind of call.",
@@ -4829,32 +4776,11 @@ window.VOICE_LINES = [
     "group": "New thing"
    },
    {
-    "file": "CallCentre_Edition_01",
-    "say": "وصلت ورقة الملفات الحمراء. القديمة في السلة، من فضلكم.",
-    "note": "Day 6, the midday refresh.",
-    "ref": "Red files sheet has come. Old copies in the bin, please.",
-    "group": "Edition"
-   },
-   {
     "file": "CallCentre_Doorway",
     "say": "تفضّل يا صديق، من هنا. انتبه للدرجة.",
     "note": "Evening 5, the yard hut's doorway, to the diner manager (one man).",
     "ref": "This way, please. Mind the step.",
     "group": "Doorway"
-   },
-   {
-    "file": "CallCentre_Whisper_01",
-    "say": "فيه متصل يستنّى.",
-    "note": "Stage 3, at most once an evening, in quiet, never in a shift.",
-    "ref": "Caller waiting.",
-    "group": "Whisper"
-   },
-   {
-    "file": "CallCentre_Whisper_02",
-    "say": "لحظة من فضلك.",
-    "note": "Stage 3, at most once an evening, in quiet, never in a shift.",
-    "ref": "Kindly hold.",
-    "group": "Whisper"
    },
    {
     "file": "CallCentre_Scare_Screen",
@@ -4869,6 +4795,69 @@ window.VOICE_LINES = [
     "note": "A scare: his face, dark, against the glass of the booth. Low and level, a little slower, as if he reads it out. No shouting. Same microphone and the same distance as your other takes, please.",
     "ref": "THE BINDER SAYS STAY",
     "group": "New: two scares (same microphone as before, please)"
+   },
+   {
+    "file": "CallCentre_LastDay_04",
+    "say": "اليوم ملفات بس. قوموا باللازم، وجيبوا لي اللي عليه ختم «مكتمل».",
+    "note": "Day 6.",
+    "ref": "Files only today. Do the needful, and bring the COMPLETE ones to me.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Edition_01",
+    "say": "وصلت ورقة الملفات الحمراء. القديمة في السلة، من فضلكم.",
+    "note": "Day 6, the midday refresh.",
+    "ref": "Red files sheet has come. Old copies in the bin, please.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Review_F_pick",
+    "say": "صديق، تعال فوق للكابينة، من فضلك.",
+    "note": "To the picked player, their screen amber.",
+    "ref": "Come up to the booth, please.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Review_F_pick_again",
+    "say": "صديق، تعال فوق مرة ثانية، من فضلك.",
+    "note": "A repeat pick.",
+    "ref": "Come up again, please.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Fail_Tape",
+    "say": "شكراً لانتظارك. من فضلك، خلّيك على الخط.",
+    "note": "In the headset: his younger recording. Flat, like a recorded phone message.",
+    "ref": "Thank you for holding. Kindly stay on the line.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Fail_Ext",
+    "say": "تمّ تخصيص الرقم الداخلي.",
+    "note": "In the headset, after the click: the same tape voice.",
+    "ref": "Extension assigned.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Review_F_done",
+    "say": "خلاص يا صديق. تقدر تنزل.",
+    "note": "Lifting the headset off.",
+    "ref": "Okay. You can go down now.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Whisper_01",
+    "say": "فيه متصل يستنّى.",
+    "note": "Stage 3, at most once an evening, in quiet, never in a shift.",
+    "ref": "Caller waiting.",
+    "group": "Later: not needed yet, please leave these for last"
+   },
+   {
+    "file": "CallCentre_Whisper_02",
+    "say": "لحظة من فضلك.",
+    "note": "Stage 3, at most once an evening, in quiet, never in a shift.",
+    "ref": "Kindly hold.",
+    "group": "Later: not needed yet, please leave these for last"
    }
   ],
   "pull": false,
@@ -6230,74 +6219,6 @@ window.VOICE_LINES = [
   "pull": false,
   "lang": "ar",
   "dir": "rtl"
- },
- {
-  "key": "office-colleagues",
-  "name": "Office Colleagues",
-  "who": "TaMorgan's colleagues, who catch you in the corridor for a chat you don't have time for.",
-  "folder": "OfficeColleagues",
-  "lines": [
-   {
-    "file": "Office_Ambush_01",
-    "say": "Hey! Got a minute?",
-    "note": "Stepping out at a corridor corner and walking beside a colleague. Chatty, friendly, in no hurry.",
-    "group": "Ambush"
-   },
-   {
-    "file": "Office_Ambush_02",
-    "say": "Quick one. Did you get my email?",
-    "note": "Stepping out at a corridor corner and walking beside a colleague. Chatty, friendly, in no hurry.",
-    "group": "Ambush"
-   },
-   {
-    "file": "Office_Ambush_03",
-    "say": "Walk with me. It's about Friday.",
-    "note": "Stepping out at a corridor corner and walking beside a colleague. Chatty, friendly, in no hurry.",
-    "group": "Ambush"
-   },
-   {
-    "file": "Office_Ambush_04",
-    "say": "Did you sign the birthday card?",
-    "note": "Stepping out at a corridor corner and walking beside a colleague. Chatty, friendly, in no hurry.",
-    "group": "Ambush"
-   },
-   {
-    "file": "Office_Ambush_05",
-    "say": "Have you got a pen I can borrow?",
-    "note": "Stepping out at a corridor corner and walking beside a colleague. Chatty, friendly, in no hurry.",
-    "group": "Ambush"
-   },
-   {
-    "file": "Office_Ambush_06",
-    "say": "Is the printer working for you?",
-    "note": "Stepping out at a corridor corner and walking beside a colleague. Chatty, friendly, in no hurry.",
-    "group": "Ambush"
-   },
-   {
-    "file": "Office_Ambush_Bye_01",
-    "say": "No worries. Catch you later.",
-    "note": "Peeling away down the corridor. Friendly, a little put out.",
-    "group": "Ambush"
-   },
-   {
-    "file": "Office_Ambush_Bye_02",
-    "say": "Fine. I'll send you a calendar invite.",
-    "note": "Peeling away down the corridor. Friendly, a little put out.",
-    "group": "Ambush"
-   },
-   {
-    "file": "Office_Ambush_More_01",
-    "say": "Great. So, here's the thing.",
-    "note": "Still walking beside them, not taking the hint. Keen.",
-    "group": "Ambush"
-   },
-   {
-    "file": "Office_Ambush_More_02",
-    "say": "Oh, and one more thing.",
-    "note": "Still walking beside them, not taking the hint. Keen.",
-    "group": "Ambush"
-   }
-  ]
  },
  {
   "key": "office-player",
