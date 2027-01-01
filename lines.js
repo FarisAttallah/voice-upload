@@ -846,6 +846,585 @@ window.VOICE_LINES = [
   "dir": "rtl"
  },
  {
+  "key": "boss-3",
+  "name": "Boss 3 English",
+  "who": "The head of Brightside Staffing, face to face in his office. The whole part, from the first day to the last.",
+  "folder": "Boss3",
+  "lines": [
+   {
+    "file": "Boss_01",
+    "say": "Ah. Come in, come in. Close the door, please.",
+    "note": "The door opens. Warm, welcoming.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_02",
+    "say": "Sit, sit. You're the new temp. Congratulations: you've been selected.",
+    "note": "The new temp sits down. Warm, congratulatory.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_03",
+    "say": "Welcome to Brightside Staffing. We place people wherever people are needed.",
+    "note": "Smooth, corporate pride.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_04",
+    "say": "That's all we do. It keeps us very busy.",
+    "note": "Optional. Light, modest.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_05",
+    "say": "Your first placement is a diner. Customers come in, customers are served.",
+    "note": "Simple, unhurried.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_06",
+    "say": "You and your crew take the orders, cook, plate and serve.",
+    "note": "Plain, matter-of-fact.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_07",
+    "say": "Every few days, we'll review what you earned against a target.",
+    "note": "Calm, reassuring.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_08",
+    "say": "Meet the target, and you stay. Miss it, and your file is updated.",
+    "note": "Even tone, pleasant all the way through.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_09",
+    "say": "Don't mind the cameras. They're for your development.",
+    "note": "Optional. Reassuring, in passing.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_10",
+    "say": "Crews who finish their placements may be considered for a permanent position.",
+    "note": "The carrot. Encouraging.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_11",
+    "say": "Like mine.",
+    "note": "Optional. Pats his chair, smiling.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_12",
+    "say": "Now. Your contract. Just sign at the bottom.",
+    "note": "Slides the contract across the desk.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_13",
+    "say": "Wonderful. Welcome to the family.",
+    "note": "After signing. Warm, pleased.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_14",
+    "say": "Your shift starts now. Don't keep the customers waiting.",
+    "note": "Brisk, polite send-off.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_Wait_01",
+    "say": "Take your time. We're timing it.",
+    "note": "No signature after a while. Light, dry.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_Wait_02",
+    "say": "The pen works. I checked.",
+    "note": "Still no signature. Mildly amused.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_NotNow",
+    "say": "Of course. The offer stands. It always stands.",
+    "note": "The player picks \"Not now\". Polite, unbothered.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_Next1_01",
+    "say": "Ah. Come in. Don't mind that. It's just the diner.",
+    "note": "He swivels round and switches off the wall screen. Light, a little caught out.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_02",
+    "say": "Every review passed. Head office is delighted.",
+    "note": "You sit. Pleased for you.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_03",
+    "say": "Everyone gets reviewed. It's just how we look after people.",
+    "note": "Hands together, smiling. Kindly, like a reassurance.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_04",
+    "say": "Your next placement is an office. Lovely place. Nobody there has ever left.",
+    "note": "He slides the contract across. A big smile, as good news.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_05",
+    "say": "Your file's up to date. Lovely photo, by the way.",
+    "note": "Taps the crew's folder. Friendly, in passing.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_06",
+    "say": "Same terms as before. Sign, and off you go.",
+    "note": "Routine, easygoing.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_07",
+    "say": "They're expecting you at half eight.",
+    "note": "Already back at his paperwork, not looking up.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_NextWait",
+    "say": "Your next placement isn't ready yet. We'll call you.",
+    "note": "Polite, closing the meeting.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next2_01",
+    "say": "Come in, come in. Mind the trays. Yours are somewhere near the top.",
+    "note": "Over his shoulder, before he turns round. Dry, unbothered.",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_02",
+    "say": "The office says you were thorough. I watched some of it, actually.",
+    "note": "You sit; he turns to you. Warm, meant as praise.",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_03",
+    "say": "Your next placement is a security firm. You'll be testing its doors.",
+    "note": "He pushes a tray aside to clear the desk. Plain.",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_04",
+    "say": "Take your photos. Anything that isn't on the list stays shut.",
+    "note": "He slides the contract across. Friendly, but the last part is a rule.",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_05",
+    "say": "Same terms. You know where to sign by now. Just there, at the bottom.",
+    "note": "Taps the line. Routine, a little bored.",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_06",
+    "say": "They're expecting you at the gate at eight. They'll know who you are.",
+    "note": "After signing, already back at his paperwork, not looking up. Said as reassurance.",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next3_01",
+    "say": "Come in. Your photos arrived. Lovely, lovely, lovely work.",
+    "note": "Holding one of the crew's prints of the diner. Pleased, like a proud teacher.",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_02",
+    "say": "Most crews stop around here. The good ones, now, the good ones take the next placement.",
+    "note": "You sit. Friendly advice.",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_03",
+    "say": "And this next placement is the call centre. You will be deciding a lot of things.",
+    "note": "He slides the prints aside. Plain, a little proud of it.",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_04",
+    "say": "Follow the binder, and you will go far. I promise.",
+    "note": "He slides the contract across. Plain, as good advice.",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_05",
+    "say": "Same terms. Initials here, and here.",
+    "note": "Taps two places on the contract. Routine.",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_06",
+    "say": "They're expecting you downstairs at nine. Your headset's on the desk.",
+    "note": "After signing, already back at his paperwork, not looking up.",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_OutOfScope",
+    "say": "Out of scope.",
+    "note": "Through a car radio, after static and a dial tone. Dry, unhurried, a quiet room far away.",
+    "group": "Call centre, evening 5: on the car radio"
+   },
+   {
+    "file": "Boss_Last_01",
+    "say": "Ah. Come in, come in. Great work out there, and at that hour.",
+    "note": "They come in from the park at dawn, earth on their boots. Warm, like the first day.",
+    "group": "The last scene: the morning after the memorial park"
+   },
+   {
+    "file": "Boss_Last_02",
+    "say": "I stayed up to watch.",
+    "note": "They sit. Said in passing, and he means it kindly.",
+    "group": "The last scene: the morning after the memorial park"
+   },
+   {
+    "file": "Boss_Last_03",
+    "say": "Now. The permanent position. It comes with an office, and your own temps.",
+    "note": "He opens the folder. Good news he has kept for last.",
+    "group": "The last scene: the morning after the memorial park"
+   },
+   {
+    "file": "Boss_Last_04",
+    "say": "Same terms as before. We've just left off the end date.",
+    "note": "He slides the contract across. Routine, as in every scene before.",
+    "group": "The last scene: the morning after the memorial park"
+   },
+   {
+    "file": "Boss_Last_05",
+    "say": "Your name's on the door. You're expecting someone at nine.",
+    "note": "After the stamp, already back at his paperwork, not looking up.",
+    "group": "The last scene: the morning after the memorial park"
+   }
+  ],
+  "pull": false
+ },
+ {
+  "key": "boss-3-ar",
+  "name": "Boss 3 Arabic",
+  "who": "The head of Brightside Staffing in spoken Saudi (Hijazi) Arabic: warm, unhurried, a little too friendly. The English lines are underneath for reference.",
+  "folder": "Boss3_Arabic",
+  "lines": [
+   {
+    "file": "Boss_01",
+    "say": "ادخل، ادخل، تفضّل... وقفّل الباب من وراك.",
+    "note": "The door opens. Warm, welcoming.",
+    "ref": "Ah. Come in, come in. Close the door, please.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_02",
+    "say": "استريح، استريح. أنت الموظف المؤقت الجديد، صحيح؟ مبروك، ألف ألف مبروك... اخترناك.",
+    "note": "The new temp sits down. Warm, congratulatory.",
+    "ref": "Sit, sit. You're the new temp. Congratulations: you've been selected.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_03",
+    "say": "حيّاك الله في برايتسايد للتوظيف. إحنا نوظّف الناس ونحطّهم في الأماكن اللي محتاجة لهم.",
+    "note": "Smooth, corporate pride.",
+    "ref": "Welcome to Brightside Staffing. We place people wherever people are needed.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_04",
+    "say": "وهذي خلاصة كل ما نسوّيه في المكتب. الموضوع هذا يعني... يشغلنا شويّة صراحة.",
+    "note": "Optional. Light, modest.",
+    "ref": "That's all we do. It keeps us very busy.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_05",
+    "say": "أوّل تعيين لك حيكون في مطعم. الزبون يدخل، الزبون يُخدَم.",
+    "note": "Simple, unhurried.",
+    "ref": "Your first placement is a diner. Customers come in, customers are served.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_06",
+    "say": "أنت وفريق العمل، وظيفتكم تاخذوا الطلبات، تطبخوا الأكل، تجهّزوا الأكل وتقدّموا الأكل.",
+    "note": "Plain, matter-of-fact.",
+    "ref": "You and your crew take the orders, cook, plate and serve.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_07",
+    "say": "كل كم يوم حنراجع أرقامكم، وحنقارنها أكيد بالأهداف.",
+    "note": "Calm, reassuring.",
+    "ref": "Every few days, we'll review what you earned against a target.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_08",
+    "say": "حقّقتوا الهدف، مكانكم هنا، على عيني وعلى راسي. ما حقّقتوا الهدف... ملفكم يتحدّث.",
+    "note": "Even tone, pleasant all the way through.",
+    "ref": "Meet the target, and you stay. Miss it, and your file is updated.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_09",
+    "say": "لا لا، لا تشيل همّ الكاميرات. هي بغرض التطوير فقط.",
+    "note": "Optional. Reassuring, in passing.",
+    "ref": "Don't mind the cameras. They're for your development.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_10",
+    "say": "والفِرَق اللي تنهي تعييناتها، لعلّها تترشّح... تترشّح لمنصب دائم.",
+    "note": "The carrot. Encouraging.",
+    "ref": "Crews who finish their placements may be considered for a permanent position.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_11",
+    "say": "زي... منصبي.",
+    "note": "Optional. Pats his chair, smiling.",
+    "ref": "Like mine.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_12",
+    "say": "وهذا العقد. لو تقدر بس توقّع في الأسفل.",
+    "note": "Slides the contract across the desk.",
+    "ref": "Now. Your contract. Just sign at the bottom.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_13",
+    "say": "ممتاز! أهلاً فيك بين أهلك وإخوانك.",
+    "note": "After signing. Warm, pleased.",
+    "ref": "Wonderful. Welcome to the family.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_14",
+    "say": "شغلك يبدأ الآن. هيّا عجّل، الزباين منتظرينك.",
+    "note": "Brisk, polite send-off.",
+    "ref": "Your shift starts now. Don't keep the customers waiting.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_Wait_01",
+    "say": "أبد، خذ راحتك... بس الموضوع مستعجل.",
+    "note": "No signature after a while. Light, dry.",
+    "ref": "Take your time. We're timing it.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_Wait_02",
+    "say": "والله القلم فيه حبر. أنا تأكّدت قبل شويّة.",
+    "note": "Still no signature. Mildly amused.",
+    "ref": "The pen works. I checked.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_NotNow",
+    "say": "حيّاك الله في أي وقت. العرض... العرض حيبقى موجود.",
+    "note": "The player picks \"Not now\". Polite, unbothered.",
+    "ref": "Of course. The offer stands. It always stands.",
+    "group": "The intro scene"
+   },
+   {
+    "file": "Boss_Next1_01",
+    "say": "حيّاك يا هلا، تفضّل! لا لا، لا تشيل همّ الموضوع ذا، هذا بس... المطعم.",
+    "note": "He swivels round and switches off the wall screen. Light, a little caught out.",
+    "ref": "Ah. Come in. Don't mind that. It's just the diner.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_02",
+    "say": "نجحتوا في كل مرحلة وكل مراجعة. الإدارة جداً مبسوطة من أدائكم.",
+    "note": "You sit. Pleased for you.",
+    "ref": "Every review passed. Head office is delighted.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_03",
+    "say": "شوف، الجميع بلا استثناء تحت المراجعة. وبالطريقة هذي، نهتمّ في الناس اللي عندنا.",
+    "note": "Hands together, smiling. Kindly, like a reassurance.",
+    "ref": "Everyone gets reviewed. It's just how we look after people.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_04",
+    "say": "التعيين الثاني حيكون في مكتب. المكان جداً رائع... لدرجة إنه ما حد قد غادر هذا المكتب.",
+    "note": "He slides the contract across. A big smile, as good news.",
+    "ref": "Your next placement is an office. Lovely place. Nobody there has ever left.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_05",
+    "say": "ملفك تمّ تحديثه بالكامل. وكمان لو تقدر تسمح لي... الصورة جميلة.",
+    "note": "Taps the crew's folder. Friendly, in passing.",
+    "ref": "Your file's up to date. Lovely photo, by the way.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_06",
+    "say": "نفس الشروط. وقّع، وبالتوفيق.",
+    "note": "Routine, easygoing.",
+    "ref": "Same terms as before. Sign, and off you go.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next1_07",
+    "say": "يلا بالتوفيق. هم مستنّينك الساعة 8 ونص.",
+    "note": "Already back at his paperwork, not looking up.",
+    "ref": "They're expecting you at half eight.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_NextWait",
+    "say": "التعيين الجاي ما هو جاهز، بس حنتّصل عليك أول ما يجهز.",
+    "note": "Polite, closing the meeting.",
+    "ref": "Your next placement isn't ready yet. We'll call you.",
+    "group": "Scene 1: after the diner"
+   },
+   {
+    "file": "Boss_Next2_01",
+    "say": "حيّاك حيّاك، بالله بس انتبه وأنت جاي. الملفات موجودة وأظن حقّتك أعلى وحدة فيهم.",
+    "note": "Over his shoulder, before he turns round. Dry, unbothered.",
+    "ref": "Come in, come in. Mind the trays. Yours are somewhere near the top.",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_02",
+    "say": "أنا وصلني كلام إنه الشغل ممتاز، في غاية الدقة. وأنا شفته بعيني كمان.",
+    "note": "You sit; he turns to you. Warm, meant as praise.",
+    "ref": "The office says you were thorough. I watched some of it, actually.",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_03",
+    "say": "التعيين الجاي في شركة أمن. الشغل عبارة عن اختبار الأبواب... حتفهم.",
+    "note": "He pushes a tray aside to clear the desk. Plain.",
+    "ref": "Your next placement is a security firm. You'll be testing its doors.",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_04",
+    "say": "يلا، خذ الصور. وأي شيء ما هو في القائمة... مغلق.",
+    "note": "He slides the contract across. Friendly, but the last part is a rule.",
+    "ref": "Take your photos. Anything that isn't on the list stays shut.",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_05",
+    "say": "نفس الشروط. يلا، وأنت عارف فين التوقيع. توكّلنا على الله.",
+    "note": "Taps the line. Routine, a little bored.",
+    "ref": "Same terms. You know where to sign by now. Just there, at the bottom.",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next2_06",
+    "say": "هم منتظرينك على الساعة 8 عند البوابة. أول ما توصل قول لهم «أبو زهرة» أرسلك... حيعرفوا.",
+    "note": "After signing, already back at his paperwork, not looking up. Said as reassurance.",
+    "ref": "They're expecting you at the gate at eight. They'll know who you are.",
+    "group": "Scene 2: after the office"
+   },
+   {
+    "file": "Boss_Next3_01",
+    "say": "حيّاك، حيّاك. الصور وصلت. ممتاز، ممتاز، ممتاز.",
+    "note": "Holding one of the crew's prints of the diner. Pleased, like a proud teacher.",
+    "ref": "Come in. Your photos arrived. Lovely, lovely, lovely work.",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_02",
+    "say": "معظم الفِرَق وقّفت هنا، هذا حدّهم. بس الناس الجيّدة تروح للمرحلة الجاية ويتمّ تعيينهم مرّة أخرى.",
+    "note": "You sit. Friendly advice.",
+    "ref": "Most crews stop around here. The good ones, now, the good ones take the next placement.",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_03",
+    "say": "والتعيين الجاي في مركز الاتصال. وهنا نشوف إذا قدّ المسؤولية، لأنك حتتّخذ قرارات.",
+    "note": "He slides the prints aside. Plain, a little proud of it.",
+    "ref": "And this next placement is the call centre. You will be deciding a lot of things.",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_04",
+    "say": "التزم بالدليل هذا، وحتروح بعيد.",
+    "note": "He slides the contract across. Plain, as good advice.",
+    "ref": "Follow the binder, and you will go far. I promise.",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_05",
+    "say": "الشروط نفسها. وقّع هنا، ووقّع هنا.",
+    "note": "Taps two places on the contract. Routine.",
+    "ref": "Same terms. Initials here, and here.",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_Next3_06",
+    "say": "يلا، في انتظاركم الساعة 9 تحت. حتلاقي سمّاعاتك على المكتب جاهزة لك.",
+    "note": "After signing, already back at his paperwork, not looking up.",
+    "ref": "They're expecting you downstairs at nine. Your headset's on the desk.",
+    "group": "Scene 3: after the depot"
+   },
+   {
+    "file": "Boss_OutOfScope",
+    "say": "خارج النطاق.",
+    "note": "Through a car radio, after static and a dial tone. Dry, unhurried, a quiet room far away.",
+    "ref": "Out of scope.",
+    "group": "Call centre, evening 5: on the car radio"
+   },
+   {
+    "file": "Boss_Last_01",
+    "say": "حيّاك، حيّاك، تفضّل. شغلك برّا كان ممتاز، وفي ساعة متأخّرة زي كذا كمان.",
+    "note": "They come in from the park at dawn, earth on their boots. Warm, like the first day.",
+    "ref": "Ah. Come in, come in. Great work out there, and at that hour.",
+    "group": "The last scene: the morning after the memorial park"
+   },
+   {
+    "file": "Boss_Last_02",
+    "say": "أنا سهرت عشان أتفرّج.",
+    "note": "They sit. Said in passing, and he means it kindly.",
+    "ref": "I stayed up to watch.",
+    "group": "The last scene: the morning after the memorial park"
+   },
+   {
+    "file": "Boss_Last_03",
+    "say": "طيّب. المنصب الدائم. يجي معاه مكتب، وموظفين مؤقتين تحت يدّك.",
+    "note": "He opens the folder. Good news he has kept for last.",
+    "ref": "Now. The permanent position. It comes with an office, and your own temps.",
+    "group": "The last scene: the morning after the memorial park"
+   },
+   {
+    "file": "Boss_Last_04",
+    "say": "نفس الشروط اللي قبل. بس شلنا تاريخ الانتهاء.",
+    "note": "He slides the contract across. Routine, as in every scene before.",
+    "ref": "Same terms as before. We've just left off the end date.",
+    "group": "The last scene: the morning after the memorial park"
+   },
+   {
+    "file": "Boss_Last_05",
+    "say": "اسمك على الباب. وأنت مستنّي واحد الساعة 9.",
+    "note": "After the stamp, already back at his paperwork, not looking up.",
+    "ref": "Your name's on the door. You're expecting someone at nine.",
+    "group": "The last scene: the morning after the memorial park"
+   }
+  ],
+  "pull": false,
+  "lang": "ar",
+  "dir": "rtl"
+ },
+ {
   "key": "diner-manager",
   "name": "The Diner Manager",
   "who": "The diner's manager, over the ceiling speaker, and in person on review evenings.",
