@@ -2395,7 +2395,7 @@ window.VOICE_LINES = [
  {
   "key": "diner-wife",
   "name": "The Woman with the Photo",
-  "who": "A woman who comes into the diner looking for her husband. Six short lines, then two sounds with no words. About 10 minutes.",
+  "who": "A woman who comes into the diner looking for her husband. Six short lines. About 5 minutes.",
   "folder": "DinerWife",
   "lines": [
    {
@@ -2433,27 +2433,13 @@ window.VOICE_LINES = [
     "say": "Please, just tell me where he...",
     "note": "Don't finish the sentence. You hear a voice you know and stop dead. Twice in one recording.",
     "group": "1. The lines, in order"
-   },
-   {
-    "file": "Diner_Wife_Gasp",
-    "say": "One breath in, about to call his name",
-    "note": "You look up and open your mouth to call him, and nothing comes out. Three times in one recording, with a gap after each.",
-    "group": "2. No words",
-    "sound": true
-   },
-   {
-    "file": "Diner_Wife_Choke",
-    "say": "Choking, 5 to 8 seconds",
-    "note": "No air gets in: small dry sounds from the throat, weaker each time, then nothing. Act it with a loose throat, never hold your breath for real, and stop if it hurts or you feel dizzy. Twice in one recording.",
-    "group": "2. No words",
-    "sound": true
    }
   ]
  },
  {
   "key": "diner-wife-ar",
   "name": "The Woman with the Photo (Arabic)",
-  "who": "A woman who comes into the diner looking for her husband, in everyday Levantine Arabic. Six short lines, then two sounds with no words. Change a word if you'd say it another way. English lines underneath for reference. About 10 minutes.",
+  "who": "A woman who comes into the diner looking for her husband, in everyday Levantine Arabic. Six short lines. Change a word if you'd say it another way. English lines underneath for reference. About 5 minutes.",
   "folder": "DinerWife_Arabic",
   "lines": [
    {
@@ -2497,22 +2483,6 @@ window.VOICE_LINES = [
     "note": "Don't finish the sentence. You hear a voice you know and stop dead. Twice in one recording.",
     "ref": "Please, just tell me where he...",
     "group": "1. The lines, in order"
-   },
-   {
-    "file": "Diner_Wife_Gasp",
-    "say": "شهقة وحدة، كأنك رح تناديه",
-    "note": "You look up and open your mouth to call him, and nothing comes out. Three times in one recording, with a gap after each.",
-    "ref": "One breath in, about to call his name",
-    "group": "2. No words",
-    "sound": true
-   },
-   {
-    "file": "Diner_Wife_Choke",
-    "say": "اختناق، من 5 لـ 8 ثواني",
-    "note": "No air gets in: small dry sounds from the throat, weaker each time, then nothing. Act it with a loose throat, never hold your breath for real, and stop if it hurts or you feel dizzy. Twice in one recording.",
-    "ref": "Choking, 5 to 8 seconds",
-    "group": "2. No words",
-    "sound": true
    }
   ],
   "pull": false,
