@@ -6907,5 +6907,118 @@ window.VOICE_LINES = [
     "group": "Player"
    }
   ]
+ },
+ {
+  "key": "crew-screams",
+  "name": "The Crew Member (screams)",
+  "who": "One of the crew on a bad night, with a hand held under a blade. A few begging words in English and in Arabic, then breathing and screams with no words. About 15 minutes.",
+  "folder": "Crew_Screams",
+  "lines": [
+   {
+    "file": "Crew_Beg_01",
+    "say": "No, no, no, wait, wait...",
+    "note": "The manager has just taken hold of your wrist. Start low and get faster. Keep going for about 5 seconds and don't finish the sentence: the blade cuts you off, and we do that part. Twice in one recording.",
+    "group": "1. Begging, in English"
+   },
+   {
+    "file": "Crew_Beg_02",
+    "say": "Please, please, don't...",
+    "note": "You say it up to his face. You know him, and he has always been nice to you. Quieter than the first one, close to tears. About 5 seconds, twice in one recording.",
+    "group": "1. Begging, in English"
+   },
+   {
+    "file": "Crew_Beg_03",
+    "say": "Wait, wait, hold on...",
+    "note": "You still think you can talk your way out of it. Almost polite, then panic as the lever goes up. About 5 seconds, twice in one recording.",
+    "group": "1. Begging, in English"
+   },
+   {
+    "file": "Crew_Beg_Ar_01",
+    "say": "لا، لا، لا، استنّى، استنّى...",
+    "note": "Like the English one: start low, get faster, don't finish. Say it the way you would at home, and change a word if another one comes out by itself. Twice in one recording.",
+    "ref": "No, no, no, wait, wait...",
+    "group": "2. Begging, in Arabic",
+    "lang": "ar",
+    "dir": "rtl"
+   },
+   {
+    "file": "Crew_Beg_Ar_02",
+    "say": "أرجوك، أرجوك، لا...",
+    "note": "Quiet, up to his face, close to tears. Your own words are welcome here too. Twice in one recording.",
+    "ref": "Please, please, don't...",
+    "group": "2. Begging, in Arabic",
+    "lang": "ar",
+    "dir": "rtl"
+   },
+   {
+    "file": "Crew_Beg_Ar_03",
+    "say": "لحظة، لحظة، بس لحظة...",
+    "note": "Almost polite, then panic as the lever goes up. Twice in one recording.",
+    "ref": "Wait, wait, hold on...",
+    "group": "2. Begging, in Arabic",
+    "lang": "ar",
+    "dir": "rtl"
+   },
+   {
+    "file": "Crew_Breath_Fast",
+    "say": "Fast, scared breathing, about 10 seconds",
+    "note": "He is counting, \"One, two\", and you have stopped begging. Come closer for this one, about 30 cm from the phone.",
+    "group": "3. Breathing, before and at the blade",
+    "sound": true
+   },
+   {
+    "file": "Crew_Breath_In",
+    "say": "One sharp breath in",
+    "note": "The blade is down and the pain hasn't arrived yet. Three times in one recording, with a gap after each. About 30 cm from the phone.",
+    "group": "3. Breathing, before and at the blade",
+    "sound": true
+   },
+   {
+    "file": "Crew_Scream_Teeth",
+    "say": "A scream held in behind your teeth",
+    "note": "Step back to a metre again. Your jaw is shut and it gets out anyway. Three times in one recording, 1 to 2 seconds each.",
+    "group": "4. Screams, no words",
+    "sound": true
+   },
+   {
+    "file": "Crew_Scream_Short_01",
+    "say": "A short scream, 1 to 2 seconds",
+    "note": "A car door has just slammed on your hand. It can crack or go hoarse, that's better than a clean one. Twice in one recording, and rest in between.",
+    "group": "4. Screams, no words",
+    "sound": true
+   },
+   {
+    "file": "Crew_Scream_Short_02",
+    "say": "A short scream, bigger than the last one",
+    "note": "The same car door, harder. If the page says it was too loud, take a step back and do it again. Twice in one recording.",
+    "group": "4. Screams, no words",
+    "sound": true
+   },
+   {
+    "file": "Crew_Scream_Sob",
+    "say": "A scream that breaks into a sob, 2 to 3 seconds",
+    "note": "You look down and see your hand. Three times in one recording. Rest as long as you like between them.",
+    "group": "4. Screams, no words",
+    "sound": true
+   },
+   {
+    "file": "Crew_Breath_After",
+    "say": "Shaky breathing, about 10 seconds",
+    "note": "Do this right after the last scream, while you're still out of breath. He is wrapping your hand. About 30 cm from the phone.",
+    "group": "5. Breathing, after",
+    "sound": true
+   }
+  ],
+  "pull": false,
+  "loud": true,
+  "tips": [
+   "Put the phone about a metre away, at the height of your mouth, and don't hold it. The breathing ones are closer, about 30 cm.",
+   "Drink water and warm up your voice first. Go down the page in order, so the big screams come near the end.",
+   "If the page says a scream was too loud, step further back and do it again. Scream just as hard.",
+   "Still too loud at two metres? Record with your phone's own recorder app and press Upload a file.",
+   "The softest room you have: a bedroom with the curtains shut, or a wardrobe full of clothes. A parked car works too. Tell the neighbours first.",
+   "If your throat tickles or hurts, stop for the day. What you saved stays saved.",
+   "Several tries in one recording are fine. Leave about two seconds of silence between them."
+  ]
  }
 ];

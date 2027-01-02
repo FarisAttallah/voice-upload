@@ -190,7 +190,7 @@ kbd { font: 600 12px/1 var(--display); border: 1px solid var(--rule); padding: 2
 <script src="config.js?v=428a3dfe21"></script>
 <script>
 "use strict";
-const LINES_FALLBACK = "lines.js?v=fbdc72b628";
+const LINES_FALLBACK = "lines.js?v=20a621772a";
 let ACTORS = window.VOICE_LINES || [];
 let lastLinesSig = "";
 let lastLinesCheck = 0;
@@ -289,6 +289,7 @@ async function toWav(arrayBuffer) {
 }
 function levelWarning(w) {
   if (w.seconds < 0.4) return "That take is very short. Was the whole line in it?";
+  if (w.peak >= 0.995 && state.actor && state.actor.loud) return "Too loud: it distorted. Step further back from the phone and do it again, just as hard.";
   if (w.peak >= 0.995) return "Too loud: it clipped. Move back a little or speak a bit softer.";
   if (w.peak < 0.06) return "Very quiet. Move a little closer to the microphone.";
   return "";
@@ -414,14 +415,15 @@ function showActor(a, only) {
     </div>
     <div class="drop" id="drop">Already recorded your lines? Name each file like the line, for example <b class="file">${esc(lines[0].file)}.wav</b>, then drop them all here (or press Upload files). Each one finds its own line.</div>
     <div class="results" id="results" aria-live="polite"></div>
-    <details class="how">
+    <details class="how"${a.tips ? " open" : ""}>
       <summary>How to get a good recording</summary>
-      <ul>
+      <ul>${a.tips ? a.tips.map((t) => `
+        <li>${esc(t)}</li>`).join("") : `
         <li>The quietest, softest room you have. A wardrobe full of clothes is perfect.</li>
         <li>Phone or microphone a hand's width (15 to 20 cm) from your mouth, the same distance every time. Speak slightly across it, not straight into it.</li>
         <li>Leave about half a second of silence before and after the line.</li>
         <li>Try a line two or three times and keep the best. Keep the same volume and energy for every line.</li>
-        <li>Headphones help you hear the playback clearly. Turn off music and fans.</li>
+        <li>Headphones help you hear the playback clearly. Turn off music and fans.</li>`}
       </ul>
     </details>
     <div class="filters" role="group" aria-label="Show"${subset && lines.length === 1 ? " hidden" : ""}>
@@ -493,14 +495,18 @@ function applyFilter() {
   updateProgress();
 }
 
+// A line's own language first (a page in two languages), then its page's. `sound`: something to do with the voice, so no quotation marks.
+const isRtl = (l) => (l.dir || (state.actor && state.actor.dir)) === "rtl";
+const langOf = (l) => l.lang || (state.actor && state.actor.lang) || "ar";
+
 function renderLine(l, msg, kind) {
   const el = $("L-" + l.file);
   if (!el) return;
   const t = state.takes.get(l.file);
   const busy = state.busy.has(l.file);
-  const rtl = state.actor && state.actor.dir === "rtl";
-  const langAttr = rtl ? ` dir="rtl" lang="${esc(state.actor.lang || "ar")}"` : "";
-  const quoted = rtl ? `«${esc(l.say)}»` : `“${esc(l.say)}”`;
+  const rtl = isRtl(l);
+  const langAttr = rtl ? ` dir="rtl" lang="${esc(langOf(l))}"` : "";
+  const quoted = l.sound ? esc(l.say) : rtl ? `«${esc(l.say)}»` : `“${esc(l.say)}”`;
   el.className = "line" + (l.cutscene ? " cutscene" : "") + (t ? " saved" : "");
   el.innerHTML = `
     <div class="top"><span class="tags"><span class="file">${esc(l.file)}</span>${l.cutscene ? `<span class="chip cut">Cutscene</span>` : ""}</span>
@@ -668,17 +674,17 @@ function showStep() {
     $("recBtn").hidden = true; $("reviewRow").hidden = true; $("stepRow").hidden = true; $("boothHint").hidden = true;
     return;
   }
-  const rtl = state.actor && state.actor.dir === "rtl";
+  const rtl = isRtl(l);
   $("boothWhere").textContent = (booth.mode === "session" ? `${state.actor.name} · line ${booth.i + 1} of ${booth.list.length}` : `${state.actor.name} · ${l.group}`) + (l.cutscene ? " · CUTSCENE" : "");
   $("boothFile").textContent = l.file;
   if (rtl) {
     sayEl.setAttribute("dir", "rtl");
-    sayEl.setAttribute("lang", state.actor.lang || "ar");
+    sayEl.setAttribute("lang", langOf(l));
     sayEl.textContent = "«" + l.say + "»";
   } else {
     sayEl.removeAttribute("dir");
     sayEl.removeAttribute("lang");
-    sayEl.textContent = "“" + l.say + "”";
+    sayEl.textContent = l.sound ? l.say : "“" + l.say + "”";
   }
   if (l.ref) {
     refEl.innerHTML = `<b>EN</b>“${esc(l.ref)}”`;
