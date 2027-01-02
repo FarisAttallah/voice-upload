@@ -2393,6 +2393,133 @@ window.VOICE_LINES = [
   "dir": "rtl"
  },
  {
+  "key": "diner-wife",
+  "name": "The Woman with the Photo",
+  "who": "A woman who comes into the diner looking for her husband. Six short lines, then two sounds with no words. About 10 minutes.",
+  "folder": "DinerWife",
+  "lines": [
+   {
+    "file": "Diner_Wife_01",
+    "say": "Hi, sorry. Has anyone seen this man? He works here.",
+    "note": "You've just come in off the street, a bit out of breath, with his photo in your hand. Still polite. Nobody at the first table looks up.",
+    "group": "1. The lines, in order"
+   },
+   {
+    "file": "Diner_Wife_02",
+    "say": "Sir, please. Just look at the picture.",
+    "note": "The next table. Louder, and closer to him. He keeps eating.",
+    "group": "1. The lines, in order"
+   },
+   {
+    "file": "Diner_Wife_03",
+    "say": "Hello? I'm standing right here! Can nobody hear me?",
+    "note": "To the whole room, and really shout it. Put the phone about a metre away for this one.",
+    "group": "1. The lines, in order"
+   },
+   {
+    "file": "Diner_Wife_04",
+    "say": "You work here, right? That's my husband.",
+    "note": "One of the staff has looked at you, the first person who has. Quick and hopeful, back to a normal voice.",
+    "group": "1. The lines, in order"
+   },
+   {
+    "file": "Diner_Wife_05",
+    "say": "He sent me this on his first day. Then he stopped coming home.",
+    "note": "You hold up the photo. You've told this to a lot of people already, and you're trying not to cry.",
+    "group": "1. The lines, in order"
+   },
+   {
+    "file": "Diner_Wife_06",
+    "say": "Please, just tell me where he...",
+    "note": "Don't finish the sentence. You hear a voice you know and stop dead. Twice in one recording.",
+    "group": "1. The lines, in order"
+   },
+   {
+    "file": "Diner_Wife_Gasp",
+    "say": "One breath in, about to call his name",
+    "note": "You look up and open your mouth to call him, and nothing comes out. Three times in one recording, with a gap after each.",
+    "group": "2. No words",
+    "sound": true
+   },
+   {
+    "file": "Diner_Wife_Choke",
+    "say": "Choking, 5 to 8 seconds",
+    "note": "No air gets in: small dry sounds from the throat, weaker each time, then nothing. Act it with a loose throat, never hold your breath for real, and stop if it hurts or you feel dizzy. Twice in one recording.",
+    "group": "2. No words",
+    "sound": true
+   }
+  ]
+ },
+ {
+  "key": "diner-wife-ar",
+  "name": "The Woman with the Photo (Arabic)",
+  "who": "A woman who comes into the diner looking for her husband, in everyday Levantine Arabic. Six short lines, then two sounds with no words. Change a word if you'd say it another way. English lines underneath for reference. About 10 minutes.",
+  "folder": "DinerWife_Arabic",
+  "lines": [
+   {
+    "file": "Diner_Wife_01",
+    "say": "مرحبا، بس سؤال. حدا شاف هالزلمة؟ بيشتغل هون.",
+    "note": "You've just come in off the street, a bit out of breath, with his photo in your hand. Still polite. Nobody at the first table looks up.",
+    "ref": "Hi, sorry. Has anyone seen this man? He works here.",
+    "group": "1. The lines, in order"
+   },
+   {
+    "file": "Diner_Wife_02",
+    "say": "يا عمّي، الله يخليك، بس اطلّع بالصورة.",
+    "note": "The next table. Louder, and closer to him. He keeps eating.",
+    "ref": "Sir, please. Just look at the picture.",
+    "group": "1. The lines, in order"
+   },
+   {
+    "file": "Diner_Wife_03",
+    "say": "ألو؟ أنا واقفة هون! ما حدا سامعني؟",
+    "note": "To the whole room, and really shout it. Put the phone about a metre away for this one.",
+    "ref": "Hello? I'm standing right here! Can nobody hear me?",
+    "group": "1. The lines, in order"
+   },
+   {
+    "file": "Diner_Wife_04",
+    "say": "إنتو بتشتغلوا هون، صح؟ هيدا جوزي.",
+    "note": "One of the staff has looked at you, the first person who has. Quick and hopeful, back to a normal voice.",
+    "ref": "You work here, right? That's my husband.",
+    "group": "1. The lines, in order"
+   },
+   {
+    "file": "Diner_Wife_05",
+    "say": "بعتلي ياها أول يوم شغل، وبعدين بطّل يرجع عالبيت.",
+    "note": "You hold up the photo. You've told this to a lot of people already, and you're trying not to cry.",
+    "ref": "He sent me this on his first day. Then he stopped coming home.",
+    "group": "1. The lines, in order"
+   },
+   {
+    "file": "Diner_Wife_06",
+    "say": "بس قولولي وين...",
+    "note": "Don't finish the sentence. You hear a voice you know and stop dead. Twice in one recording.",
+    "ref": "Please, just tell me where he...",
+    "group": "1. The lines, in order"
+   },
+   {
+    "file": "Diner_Wife_Gasp",
+    "say": "شهقة وحدة، كأنك رح تناديه",
+    "note": "You look up and open your mouth to call him, and nothing comes out. Three times in one recording, with a gap after each.",
+    "ref": "One breath in, about to call his name",
+    "group": "2. No words",
+    "sound": true
+   },
+   {
+    "file": "Diner_Wife_Choke",
+    "say": "اختناق، من 5 لـ 8 ثواني",
+    "note": "No air gets in: small dry sounds from the throat, weaker each time, then nothing. Act it with a loose throat, never hold your breath for real, and stop if it hurts or you feel dizzy. Twice in one recording.",
+    "ref": "Choking, 5 to 8 seconds",
+    "group": "2. No words",
+    "sound": true
+   }
+  ],
+  "pull": false,
+  "lang": "ar",
+  "dir": "rtl"
+ },
+ {
   "key": "office-manager",
   "name": "The Office Manager",
   "who": "TaMorgan Group's manager, on the wall screen with the camera off.",
